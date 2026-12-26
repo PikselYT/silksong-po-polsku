@@ -63,9 +63,10 @@ W grze, w **Mody** w menu głównym albo w **Opcje > Mody** (działa też z menu
 | Opcja | Co robi |
 |---|---|
 | **Spolszczenie** | włącza i wyłącza polskie teksty |
-| **Nazwy własne** | *Po polsku*: Muszlowy Las, Dzwonna Bestia. *Oryginalne*: Shellwood, Bell Beast, a reszta zdania dalej po polsku |
+| **Nazwy własne** | *Po polsku*: Skorupi Bór, Dzwonna Bestia. *Oryginalne*: Shellwood, Bell Beast, a reszta zdania dalej po polsku |
+| **Szybkie przełączanie** | klawisz **F3** w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu |
 
-Zmiana działa od następnego wyświetlonego tekstu, bez restartu gry.
+Zmiana w zakładce działa od następnego wyświetlonego tekstu, bez restartu gry. Klawisz F3 działa od razu: podmienia kwestię, która jest na ekranie, i wszystkie następne, więc łatwo porównać tłumaczenie z oryginałem. Inny klawisz ustawisz w pliku `BepInEx\config\pikselyt.silksong.pl.cfg` (pole `Klawisz`).
 
 ## Znalazłeś błąd w tłumaczeniu?
 
@@ -79,6 +80,18 @@ KLUCZ|Tekst z nazwą {Fort Łupieżców=Scourer’s Fort}. <page>Następne okno 
 ```
 
 W nawiasie jest najpierw polska nazwa, potem oryginalna. Znaczniki w ostrych nawiasach muszą zostać bez zmian.
+
+## Inne polskie spolszczenia
+
+Nie jesteśmy jedyni i dobrze, im więcej Silksonga po polsku, tym lepiej.
+
+**[Spolszczenie zespołu NO DEER ALLOWED](https://hydall.github.io/Silksong-PL/)** to ręczne tłumaczenie podstawowej gry, robione i ogrywane przez ludzi. Działa na Windowsie, Linuksie i macOS, a polski pojawia się w nim jako zwykły język w opcjach gry. Ma świetne, pomysłowe nazwy własne i bardzo naturalną polszczyznę. Jeśli chcesz przejść podstawkę w tłumaczeniu pisanym przez ludzi, zacznij od niego.
+
+Porównaliśmy oba tłumaczenia tekst po tekście (stan na grudzień 2026, ich wersja 1.3.1) i sporo się z tego nauczyliśmy. Po tej lekturze poprawiliśmy u siebie między innymi angielskie wykrzykniki, „muszle” w miejscach, gdzie chodziło o skorupy robaków, oraz zbyt dosłowne nazwy krain. Nazwy i teksty są nasze, nie kopiowaliśmy cudzych, ale inspirację uczciwie odnotowujemy.
+
+Czym się różnimy: nasze spolszczenie obejmuje też dodatek Sea of Sorrow, nie podmienia plików gry i pozwala jednym przełącznikiem wrócić do oryginalnych nazw własnych.
+
+Znasz inne polskie spolszczenie Silksonga albo Hollow Knighta? Daj znać w [Issues](https://github.com/PikselYT/silksong-po-polsku/issues), dopiszemy.
 
 ## Kiedy coś nie działa
 
