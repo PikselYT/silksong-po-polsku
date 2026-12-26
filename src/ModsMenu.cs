@@ -34,6 +34,9 @@ namespace SilksongPL
         /// <summary>Nazwa zakładki. Zależy od języka, więc jest sprawdzana po każdej zmianie ustawień.</summary>
         public static Func<string> Title = () => "Mods";
 
+        /// <summary>Wołane po każdej zmianie opcji w zakładce, żeby napisy na ekranie od razu ją pokazały.</summary>
+        public static Action Changed;
+
         /// <summary>Ekran zakładki, null dopóki menu gry się nie wczyta.</summary>
         public static MenuScreen Screen { get; private set; }
         /// <summary>Przycisk zakładki w opcjach.</summary>
@@ -92,7 +95,8 @@ namespace SilksongPL
                 if (!rows.TryGetValue(__instance, out Option o)) return;
                 o.Set(__instance.selectedOptionIndex);
                 RefreshTitles();
-                if (GameManager.SilentInstance) GameManager.SilentInstance.RefreshLocalization();
+                if (Changed != null) Changed();
+                else if (GameManager.SilentInstance) GameManager.SilentInstance.RefreshLocalization();
             }
         }
 

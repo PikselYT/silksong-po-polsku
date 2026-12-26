@@ -75,13 +75,22 @@ namespace SilksongPL
         /// <summary>Przełącza spolszczenie i od razu odświeża to, co jest na ekranie.</summary>
         public static void Toggle()
         {
-            var box = boxField?.GetValue(null) as DialogueBox;
-            var mesh = box ? meshField.GetValue(box) as TMP_Text : null;
-            bool open = box && (bool)openField.GetValue(box);
-            string shown = mesh ? mesh.text : null;
-
             PolishText.SetEnabled(!PolishText.Enabled);
             ModsMenu.Refresh();
+            RefreshShown();
+        }
+
+        /// <summary>
+        /// Po każdej zmianie ustawień (klawiszem albo w zakładce Mody) doprowadza napisy na ekranie do nowego stanu:
+        /// to, co gra odświeża sama, potem wszystkie pozostałe napisy na scenie i otwarte okno dialogu.
+        /// </summary>
+        public static void RefreshShown()
+        {
+            var box = boxField?.GetValue(null) as DialogueBox;
+            var mesh = box && meshField != null ? meshField.GetValue(box) as TMP_Text : null;
+            bool open = box && openField != null && (bool)openField.GetValue(box);
+            string shown = mesh ? mesh.text : null;
+
             if (GameManager.SilentInstance) GameManager.SilentInstance.RefreshLocalization();
             try { LastSwitchedTexts = SwitchTexts(mesh); }
             catch (Exception e) { Log.Error("nie da się przełączyć napisów na ekranie: " + e); }
@@ -97,13 +106,15 @@ namespace SilksongPL
         private static int SwitchTexts(TMP_Text dialogue)
         {
             if (places == null) FindPlaces();
+            // wiersze zakładki Mody mają własne napisy, których nie wolno brać za teksty gry
+            Transform own = ModsMenu.Screen ? ModsMenu.Screen.transform : null;
             int switched = 0;
             foreach (TMP_Text t in FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 if (t != dialogue && InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
             foreach (TMPro.TMP_Text t in FindObjectsByType<TMPro.TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 if (InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
             foreach (UnityEngine.UI.Text t in FindObjectsByType<UnityEngine.UI.Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-                if (InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
+                if (!(own && t.transform.IsChildOf(own)) && InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
             return switched;
         }
 

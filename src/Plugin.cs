@@ -35,6 +35,7 @@ namespace SilksongPL
             ModsMenu.AddOption("Szybkie przełączanie", "Klawisz w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.",
                 new[] { "Wyłączone", "Klawisz " + hotkey.Value }, () => LiveSwitch.HotkeyEnabled ? 1 : 0, i => LiveSwitch.SetHotkeyEnabled(i == 1));
             ModsMenu.Title = () => PolishText.Enabled ? "Mody" : "Mods";
+            ModsMenu.Changed = LiveSwitch.RefreshShown;
             ModsMenu.Install(harmony);
             Log.Info("wczytano tekstów: " + PolishText.Count);
         }
