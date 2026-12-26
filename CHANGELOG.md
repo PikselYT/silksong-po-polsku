@@ -1,5 +1,10 @@
 # Zmiany
 
+## 2.0.1 (2026-12-26)
+- Zakładka z ustawieniami nazywa się po polsku „Mody" (przy wyłączonym spolszczeniu „Mods").
+- Poprawiona piosenka Shermy pod kościaną bramą.
+- Pełna instrukcja instalacji i nowe zrzuty ekranu w README.
+
 ## 2.0.0 (2026-12-26)
 - Cała podstawowa część gry po polsku, razem z menu, ekwipunkiem, dziennikiem i osiągnięciami (łącznie ponad 6200 tekstów).
 - Mods także w menu głównym.

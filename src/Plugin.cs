@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace SilksongPL
 {
-    [BepInPlugin(Id, "Silksong po polsku", "2.0.0")]
+    [BepInPlugin(Id, "Silksong po polsku", "2.0.1")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Id = "pikselyt.silksong.pl";
@@ -26,6 +26,7 @@ namespace SilksongPL
                 new[] { "Wyłączone", "Włączone" }, () => PolishText.Enabled ? 1 : 0, i => PolishText.SetEnabled(i == 1));
             ModsMenu.AddOption("Nazwy własne", "Miejsca, postacie i przedmioty, na przykład Muszlowy Las albo Shellwood.",
                 new[] { "Po polsku", "Oryginalne" }, () => PolishText.OriginalNames ? 1 : 0, i => PolishText.SetOriginalNames(i == 1));
+            ModsMenu.Title = () => PolishText.Enabled ? "Mody" : "Mods";
             ModsMenu.Install(harmony);
             Log.Info("wczytano tekstów: " + PolishText.Count);
         }

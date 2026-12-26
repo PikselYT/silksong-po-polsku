@@ -6050,7 +6050,7 @@ SHERMA_BELLBEAST_REPEAT|No dalej, bestio, daj głos, nie żałuj! Śpiewaj ze mn
 SHERMA_BELLHART_MEET|Ależ to cudowne miejsce! Złote dzwony, spokój strudzonym! Ha ha ha!<hpage>W tej osadzie jest już bezpiecznie, mały pielgrzymie. Może tu zamieszkasz?<hpage>Dobrze ci poszło, że dotarłeś aż tutaj, a dalsze drogi będą tylko groźniejsze.<page>Och, na pewno są groźne! Ale chętnie pójdę każdą ścieżką, na której czekają takie cuda jak ten, czerwona panno!
 SHERMA_BELLHART_REPEAT|Niedługo ruszam, tylko porządnie odpocznę. Za lasem czeka ostatnia wspinaczka, a potem nareszcie dojdziemy do {Cytadeli=Citadel}!<page>Kto z nas pierwszy dotrze do {Wielkiej Bramy=Grand Gate}? Jeśli ja, to poczekam na ciebie i wejdziemy razem!
 SHERMA_BELLHART_WAKE|O, ej, witaj! Musiałem zasnąć, jak tylko tu dotarłem!<page>Droga pielgrzyma na pewno męczy, ale dobry odpoczynek sam w sobie jest nagrodą!
-SHERMA_BONEGATE_MEET|Usłysz modlitwę, pieśni mej słuchaj,<br>Ścieżka przede mną, lecz jest pewna skucha:<br>Nie zmieszczę się tędy, o bramo z kości,<br>Więc zbudź się i pomóż... och?
+SHERMA_BONEGATE_MEET|Usłysz modlitwę i śpiew mój szczery,<br>Bo na mej ścieżce widzę bariery:<br>Nie zmieszczę się tędy, o bramo z kości,<br>Więc zbudź się i pomóż... och?
 SHERMA_BONEGATE_MEET_2|<hpage>Czemu śpiewasz, mały? Ta koścista brama to chyba marna publiczność.
 SHERMA_BONEGATE_MEET_2a|Och, no pewnie, że śpiewam! Jestem Sherma, pielgrzym tak jak ty. Słyszę wezwanie wielkiej {Cytadeli=Citadel}, jak każda pobożna dusza.
 SHERMA_BONEGATE_MEET_3|Ale popatrz tylko! Ledwo zaczyna się nasza święta podróż, a już mamy próbę. Ta ogromna brama stoi nam na drodze.<page>Otworzy ją tylko święta modlitwa i pieśń! W tym królestwie muzyka porusza nawet potężną kość!

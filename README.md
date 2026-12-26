@@ -7,30 +7,58 @@
   <img alt="Windows" src="https://img.shields.io/badge/system-Windows-0078d4">
 </p>
 
-<p align="center"><img src="docs/dialog.jpg" alt="Okno dialogu w grze z polskim tekstem" width="760"></p>
+<p align="center"><img src="docs/mszysta-grota.jpg" alt="Pierwsza lokacja w grze z polskim tytułem Mszysta Grota" width="760"></p>
 
 Mod tłumaczy **całą grę i dodatek**, ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, menu, ekwipunek oraz nazwy lokacji, bossów i przedmiotów. Po angielsku zostaje tylko lista twórców.
 
-<p align="center"><img src="docs/ekwipunek.jpg" alt="Ekwipunek w grze po polsku" width="760"></p>
+| | |
+|---|---|
+| ![Sherma śpiewa pod kościaną bramą](docs/dialog.jpg) | ![Rozmowa z Córką Kuźni](docs/corka-kuzni.jpg) |
+| ![Spotkanie z karawaną pcheł](docs/pchla-karawana.jpg) | ![Menu główne po polsku z przyciskiem Mody](docs/menu-glowne.jpg) |
+
+Zrzuty pochodzą z początku gry.
 
 Font dialogów w grze nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
 
 ## Instalacja
 
-1. Pobierz **`SilksongPL-<wersja>.zip`** z [najnowszego wydania](https://github.com/PikselYT/silksong-po-polsku/releases/latest) i rozpakuj w dowolnym miejscu.
-2. Zamknij grę i kliknij dwukrotnie **`Zainstaluj.bat`**. Instalator znajdzie grę (Steam albo GOG), a jeśli trzeba, wgra też [BepInEx](https://github.com/BepInEx/BepInEx), czyli program wczytujący mody.
-   > Jeśli Windows pokaże niebieskie okno, kliknij *Więcej informacji*, potem *Uruchom mimo to*. Instalator to zwykły skrypt, można go przeczytać w `install.ps1`.
-3. Uruchom grę i ustaw **język angielski** (*Options > Game > Language*). Mod podmienia angielskie teksty, przy innym języku nic nie robi.
+**Samo wypakowanie paczki nie wystarczy**, po nim trzeba jeszcze uruchomić instalator. Całość trwa około minuty.
 
-Masz już BepInEx 5? Weź `SilksongPL-<wersja>-sam-plugin.zip` i rozpakuj go do folderu gry.
+1. **Pobierz** `SilksongPL-<wersja>.zip` z [najnowszego wydania](https://github.com/PikselYT/silksong-po-polsku/releases/latest) (sekcja *Assets* na dole strony).
+2. **Wypakuj całe archiwum** do dowolnego folderu, na przykład na pulpit: prawy przycisk myszy, *Wyodrębnij wszystkie*. Nie musi to być folder gry. Nie uruchamiaj instalatora z wnętrza zipa, bo nie znajdzie potrzebnych plików.
+3. **Zamknij grę**, jeśli jest włączona.
+4. **Kliknij dwukrotnie `Zainstaluj.bat`.** Otworzy się okno, w którym instalator po kolei:
+   - znajdzie grę w wersji Steam albo GOG, a jeśli mu się nie uda, poprosi o wskazanie folderu z plikiem `Hollow Knight Silksong.exe`,
+   - wgra [BepInEx](https://github.com/BepInEx/BepInEx), czyli program wczytujący mody (jest w paczce). Jeśli już go masz, zostawi go bez zmian,
+   - skopiuje spolszczenie do `BepInEx\plugins\SilksongPL` w folderze gry.
 
-**Odinstalowanie:** `Odinstaluj.bat`. Mod nie zmienia plików gry ani zapisów.
+   Kiedy zobaczysz *Gotowe!*, naciśnij Enter. Wypakowany folder możesz usunąć albo zostawić, żeby mieć pod ręką `Odinstaluj.bat`.
+5. **Uruchom grę** tak jak zawsze, przez Steam, GOG albo skrót.
+6. **Ustaw język angielski**: *Options > Game > Language > English*. Mod podmienia angielskie teksty, więc przy innym języku nic nie zmieni.
+
+Gotowe: menu jest po polsku, a w menu głównym pojawia się przycisk **Mody**.
+
+> **Windows pokazuje niebieskie okno?** Kliknij *Więcej informacji*, potem *Uruchom mimo to*. Instalator to zwykły skrypt, można go przeczytać w `install.ps1`.
+>
+> **Instalator pisze, że Windows nie pozwala zapisywać w folderze gry?** Kliknij `Zainstaluj.bat` prawym przyciskiem i wybierz *Uruchom jako administrator*.
+
+### Masz już BepInEx 5
+
+Tylko wtedy wystarczy samo wypakowanie. Pobierz `SilksongPL-<wersja>-sam-plugin.zip` i wypakuj go do folderu gry, tego z plikiem `Hollow Knight Silksong.exe`.
+
+### Aktualizacja
+
+Zrób to samo z nowszą paczką, nie trzeba niczego wcześniej usuwać. Ustawienia zostają, ale plik `spolszczenie.txt` jest nadpisywany, więc własne poprawki skopiuj wcześniej w inne miejsce.
+
+### Odinstalowanie
+
+Zamknij grę i kliknij dwukrotnie `Odinstaluj.bat`. Jeśli BepInEx wgrał ten instalator i nie masz innych modów, zapyta, czy usunąć też jego. Mod nie zmienia plików gry ani zapisów.
 
 ## Ustawienia
 
-W grze, w **Mods** w menu głównym albo w **Opcje > Mods** (działa też z menu pauzy):
+W grze, w **Mody** w menu głównym albo w **Opcje > Mody** (działa też z menu pauzy). Przy wyłączonym spolszczeniu zakładka nazywa się *Mods*.
 
-<p align="center"><img src="docs/menu.png" alt="Zakładka Mods w opcjach gry" width="660"></p>
+<p align="center"><img src="docs/menu.png" alt="Zakładka Mody w opcjach gry" width="660"></p>
 
 | Opcja | Co robi |
 |---|---|
@@ -54,8 +82,8 @@ W nawiasie jest najpierw polska nazwa, potem oryginalna. Znaczniki w ostrych naw
 
 ## Kiedy coś nie działa
 
-* **Teksty są po angielsku**: sprawdź język gry i opcję *Spolszczenie* w zakładce *Mods*.
-* **Nie ma zakładki Mods**: uruchom `Zainstaluj.bat` jeszcze raz. Jeśli nie pomoże, zgłoś błąd i dołącz `BepInEx\LogOutput.log` z folderu gry.
+* **Teksty są po angielsku**: sprawdź język gry i opcję *Spolszczenie* w zakładce *Mody*.
+* **Nie ma przycisku Mody**: samo wypakowanie paczki nie wystarczy, uruchom `Zainstaluj.bat`. Jeśli nie pomoże, zgłoś błąd i dołącz `BepInEx\LogOutput.log` z folderu gry.
 * **Antywirus ostrzega przed `winhttp.dll`**: to część BepInEx, przez którą wczytują się mody. Sumę kontrolną oficjalnego archiwum znajdziesz w [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 * **Przestało działać po aktualizacji gry**: sprawdź, czy jest nowsza wersja moda.
 

@@ -4,7 +4,7 @@ Ta paczka jest dla osób, które mają już w grze BepInEx 5. Bez niego pobierz 
 
   1. Zamknij grę.
   2. Rozpakuj archiwum do folderu gry (tego z plikiem Hollow Knight Silksong.exe).
-  3. Uruchom grę po angielsku. Ustawienia są w menu głównym, w Mods.
+  3. Uruchom grę po angielsku. Ustawienia są w menu głównym, w zakładce Mody.
 
 Odinstalowanie: usuń folder BepInEx\plugins\SilksongPL.
 Strona projektu: https://github.com/PikselYT/silksong-po-polsku

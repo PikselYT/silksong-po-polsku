@@ -2,11 +2,11 @@
 
 INSTALACJA
   1. Zamknij grę.
-  2. Kliknij dwukrotnie Zainstaluj.bat (jeśli Windows pokaże niebieskie okno: "Więcej informacji", potem "Uruchom mimo to").
+  2. Wypakuj całe archiwum i kliknij dwukrotnie Zainstaluj.bat (jeśli Windows pokaże niebieskie okno: "Więcej informacji", potem "Uruchom mimo to").
   3. Uruchom grę i ustaw język angielski (Options > Game > Language).
 
 USTAWIENIA W GRZE
-  Options > Mods: włączanie spolszczenia i wybór, czy nazwy własne mają być po polsku.
+  Mody w menu głównym: włączanie spolszczenia i wybór, czy nazwy własne mają być po polsku.
 
 ODINSTALOWANIE
   Kliknij dwukrotnie Odinstaluj.bat.

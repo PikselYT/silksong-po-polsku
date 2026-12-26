@@ -11,7 +11,7 @@ using UnityEngine.UI;
 namespace SilksongPL
 {
     /// <summary>
-    /// Zakładka „Mods" w opcjach gry. Wiersze i ekran są kopiami tych z „Game Options", więc wyglądają
+    /// Zakładka „Mody" (po angielsku „Mods") w opcjach gry. Wiersze i ekran są kopiami tych z „Game Options", więc wyglądają
     /// i działają jak reszta menu (klawiatura, mysz, pad), także z menu pauzy.
     /// Na czas otwarcia zakładki jej ekran zastępuje w UIManager ekran „Game Options":
     /// dzięki temu gra sama obsługuje przejścia, cofanie i wznowienie rozgrywki.
@@ -29,12 +29,16 @@ namespace SilksongPL
         private static UIManager builtFor;
         private static MenuScreen gameOptions, optionsScreen;
         private static bool openingFromMain;
+        private static readonly List<Text> titles = new List<Text>();
+
+        /// <summary>Nazwa zakładki. Zależy od języka, więc jest sprawdzana po każdej zmianie ustawień.</summary>
+        public static Func<string> Title = () => "Mods";
 
         /// <summary>Ekran zakładki, null dopóki menu gry się nie wczyta.</summary>
         public static MenuScreen Screen { get; private set; }
-        /// <summary>Przycisk „Mods" w opcjach.</summary>
+        /// <summary>Przycisk zakładki w opcjach.</summary>
         public static MenuButton Button { get; private set; }
-        /// <summary>Przycisk „Mods" w menu głównym.</summary>
+        /// <summary>Przycisk zakładki w menu głównym.</summary>
         public static MenuButton MainButton { get; private set; }
 
         /// <summary>Dodaje wiersz do zakładki. Wołać z Awake pluginu, zanim wczyta się menu.</summary>
@@ -56,7 +60,7 @@ namespace SilksongPL
             {
                 if (builtFor == __instance || __instance != UIManager.instance) return;
                 try { Build(__instance); }
-                catch (Exception e) { Log.Error("nie da się dodać zakładki Mods: " + e); }
+                catch (Exception e) { Log.Error("nie da się dodać zakładki z modami: " + e); }
             }
         }
 
@@ -87,6 +91,7 @@ namespace SilksongPL
             {
                 if (!rows.TryGetValue(__instance, out Option o)) return;
                 o.Set(__instance.selectedOptionIndex);
+                RefreshTitles();
                 if (GameManager.SilentInstance) GameManager.SilentInstance.RefreshLocalization();
             }
         }
@@ -118,16 +123,23 @@ namespace SilksongPL
             foreach (var row in rows) if (row.Key) row.Key.selectedOptionIndex = row.Value.Get();
         }
 
+        private static void RefreshTitles()
+        {
+            foreach (Text t in titles) if (t) t.text = Title();
+        }
+
         private static void Build(UIManager ui)
         {
             rows.Clear();
+            titles.Clear();
             builtFor = ui;
             gameOptions = ui.gameOptionsMenuScreen;
             optionsScreen = ui.optionsMenuScreen;
             BuildScreen(ui);
             BuildButton(ui);
             if (ui.mainMenuButtons && ui.mainMenuButtons.optionsButton) BuildMainButton(ui.mainMenuButtons);
-            Log.Info("zakładka Mods dodana do opcji");
+            RefreshTitles();
+            Log.Info("zakładka z modami dodana do opcji");
         }
 
         private static void BuildScreen(UIManager ui)
@@ -139,7 +151,8 @@ namespace SilksongPL
             screen.name = "ModsMenuScreen";
             screen.SetActive(false);
             Remove<GameMenuOptions>(screen);
-            SetText(screen.transform.Find("Title"), "Mods");
+            Remove<AutoLocalizeTextUI>(screen.transform.Find("Title").gameObject);
+            titles.Add(screen.transform.Find("Title").GetComponent<Text>());
 
             Transform content = screen.transform.Find("Content");
             Transform pattern = content.Find("HudSetting");
@@ -223,7 +236,7 @@ namespace SilksongPL
         private static void SetLabel(MenuButton button)
         {
             foreach (var localized in button.GetComponentsInChildren<AutoLocalizeTextUI>(true)) UnityEngine.Object.DestroyImmediate(localized);
-            button.GetComponentInChildren<Text>(true).text = "Mods";
+            titles.Add(button.GetComponentInChildren<Text>(true));
         }
 
         /// <summary>Kopia przycisku ma jeszcze akcję oryginału, więc zostaje tylko nasza.</summary>

@@ -149,5 +149,5 @@ try {
 
 Write-Host ""
 Write-Host "Gotowe!" -ForegroundColor Green
-Write-Host "Ustaw w grze język angielski. Spolszczenie włączysz i wyłączysz w Options > Mods."
+Write-Host "Ustaw w grze język angielski. Spolszczenie włączysz i wyłączysz w menu głównym, w zakładce Mody."
 Done 0
