@@ -1,0 +1,14 @@
+﻿SPOLSZCZENIE DODATKU SEA OF SORROW (Hollow Knight: Silksong)
+
+INSTALACJA
+  1. Zamknij grę.
+  2. Kliknij dwukrotnie Zainstaluj.bat (jeśli Windows pokaże niebieskie okno: "Więcej informacji", potem "Uruchom mimo to").
+  3. Uruchom grę i ustaw język angielski (Options > Game > Language).
+
+USTAWIENIA W GRZE
+  Options > Mods: włączanie spolszczenia i wybór, czy nazwy własne mają być po polsku.
+
+ODINSTALOWANIE
+  Kliknij dwukrotnie Odinstaluj.bat.
+
+Strona projektu: https://github.com/PikselYT/silksong-po-polsku

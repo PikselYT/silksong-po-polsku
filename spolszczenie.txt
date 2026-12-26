@@ -1,0 +1,772 @@
+# Spolszczenie dodatku Sea of Sorrow. KLUCZ|tekst; <page> i <hpage> to kolejne okna rozmowy (hpage = mówi Hornet).
+# {polska nazwa=oryginalna nazwa}: gra pokazuje jedną z nich, zależnie od ustawienia w menu.
+AREA_PIRATE_FLAGSHIP|Dauntilus
+ARMADA_TRAVEL_DLG|<hpage>{Błękitnokrwiści=Bluebloods} również szukają tego miejsca. Pewnie przetnę im drogę już na kursie. <hpage>Czeka mnie ciężka bitwa i mogę długo nie wrócić. Zanim wyruszę, powinnam upewnić się, że jestem gotowa.
+ARMADA_TRAVEL_DLG_CURSED|<hpage>Póki ten pasożyt wije się w mojej skorupie i wysysa ze mnie siły, nie wolno mi wyruszać. <hpage>To wyzwanie byłoby wielkie nawet w pełni sił. Osłabiona, najpewniej mu nie podołam.
+ARMADA_TRAVEL_PROMPT|Popłynąć na {Skałę Wylęgu=Hatchery Rock}?
+BAY_ARMADA|{Skała Wylęgu=Hatchery Rock}
+BAY_ARMADA_MAIN|{Błękitnokrwistych=Armada}
+BAY_ARMADA_SUPER|{Armada=Blueblood}
+BAY_ASSAULT_OUTRO_1|A więc złodziejka wciąż żyje! Żeby morza postanowiły cię oszczędzić? Nie przyjmuję tego do wiadomości! <page>Musiałaś umknąć ich wyrokowi, wyśliznąć się jakimś podstępem.<hpage>To robaki z tego miasteczka wyciągnęły mnie ze słonego grobu. Miło będzie odwdzięczyć się im i patrzeć, jak cierpisz.
+BAY_ASSAULT_OUTRO_2|<page>Ha! Masz się więc za bohaterkę, lądołazko? Za wybawicielkę tych przemoczonych mieszczuchów?<page>Wiedz, że twój trud jest na nic! Ta marna mieścina nie ma skarbu, po który warto by sięgnąć, ani śladu pradawnej mocy, za którą dziś gonimy.<page>Wzywa nas ostatnia zdobycz i ruszamy po nią! Po siłę, która wstrząśnie dnem tych mórz i wybawi nas od smutku!
+BAY_BLUEISLAND|Gamorga
+BAY_BLUEISLAND_MAIN|Gamorga
+BAY_BLUEISLAND_SUPER|Przeklęta burzami
+BAY_BLUE_ANGEL_MAIN|Plasmidia
+BAY_BLUE_WHALE_BC_MAIN|Plasmalax
+BAY_BLUE_WHALE_BC_SUB|Autor: John Weaver
+BAY_BLUE_WHALE_MAIN|Plasmalax
+BAY_BOATBUG_MAIN|{Przewoźniczka=Boatbug}
+BAY_BOATBUG_NPC_01|Gdy w brzuchu ci burczy, za wędkę się bierz...
+BAY_BOATBUG_NPC_02|Nadzieja to słony dla wszystkich jest trunek...
+BAY_BOATBUG_NPC_03|Rozłup skorupę! Zapłać za kurs!
+BAY_BOATBUG_NPC_04|Kołyska i grób, wędrowna ta fala!
+BAY_BOATBUG_NPC_CELL_01|Dokoła same haki!
+BAY_BOATBUG_NPC_CELL_02|I nigdy spoczynku!
+BAY_BOATBUG_NPC_CELL_03|Tam wolność czeka, daleko na falach...
+BAY_BOATBUG_NPC_CELL_04|Musimy przetrwać...
+BAY_BRIG_BUG_MAIN|Garp
+BAY_CATCHER_01|Zarzucać!.. Łowić!..
+BAY_CATCHER_02|Ciągnijcie sieci...
+BAY_CATCHER_03|Z tych wód zrodzeni...
+BAY_CATCHER_04|Do fal wracamy...
+BAY_CHAPEL_MAIN|{Żeglarza=Seafarer}
+BAY_CHAPEL_SEAFARER_01|...Bezkresna obietnica...
+BAY_CHAPEL_SEAFARER_02|...Głęboka solanka...
+BAY_CHAPEL_SEAFARER_03|...Tajemnice i zgroza...
+BAY_CHAPEL_SEAFARER_04|...Wolność... Zachwyt...
+BAY_CHAPEL_SUPER|Kaplica
+BAY_CLAM|{Kłapiąca Zatoczka=Clambite Cove}
+BAY_CLAM_MAIN|{Kłapiąca Zatoczka=Clambite Cove}
+BAY_CREATURE_01|Czekaj i uderz...
+BAY_CREATURE_02|Śledź prądy...
+BAY_CREATURE_03|Płyń daleko...
+BAY_CREATURE_04|Nurkuj głęboko...
+BAY_CREATURE_05|Czekaj...
+BAY_CREATURE_06|Uderz tam, gdzie miękko...
+BAY_DEEPCAVE|{Zatopione Głębie=Drowned Depths}
+BAY_DEEPCAVE_MAIN|{Głębie=Depths}
+BAY_DEEPCAVE_SUPER|{Zatopione=Drowned}
+BAY_DEEP_CREATURE_01|Migotliwe światło...
+BAY_DEEP_CREATURE_02|Rozkołysana zieleń...
+BAY_DEEP_CREATURE_03|Cisza i spokój...
+BAY_DEEP_CREATURE_04|Nasze jaskinie!
+BAY_DEFEAT_ANGEL_DESC|Pokonaj Plasmidię
+BAY_DEFEAT_ANGEL_NAME|Córka głębin
+BAY_DEFEAT_BLUEBLOOD_DESC|Pokonaj kapitana {Błękitnokrwistego=Blueblooda}
+BAY_DEFEAT_BLUEBLOOD_NAME|Korsarka
+BAY_FORT|{Fort Łupieżców=Scourer’s Fort}
+BAY_FORT_MAIN|{Łupieżców=Fort}
+BAY_FORT_MENU|{Fort Łupieżców=Scourer’s Fort}
+BAY_FORT_SIMPLE_GATE|Ciężka brama z prostym zamkiem.
+BAY_FORT_SUPER|{Fort=Scourer’s}
+BAY_GENERIC|{Podmorze=Undersea}
+BAY_GET_MEMENTO_DESC|Otrzymaj {Pamiątkę Wędkarza=Reeler’s Memento}
+BAY_GET_MEMENTO_NAME|Mistrzyni wędki
+BAY_GET_SUB_DESC|Zdobądź {Falopływ=Seaswimmer}
+BAY_GET_SUB_NAME|Podróżniczka
+BAY_GREETER_AFTER_ASSAULT|O rety! Na moją biedną skorupę! {Błękitnokrwiści=Bluebloods} uderzyli nawet na nas!<page>Ale żeby z bliska zobaczyć żywego robaka, co im sprosta! Aleś ty zawzięta, panno. I całe nasze szczęście, żeś zjawiła się na czas.<hpage>Łupieżcy na razie spokornieli, ale wciąż jest ich wielu, a ich kapitan nie stracił sił.<hpage>Dla dobra całej zatoki: jeśli jeszcze kiedyś stanę z nim twarzą w twarz, zakończę jego rządy na zawsze.
+BAY_GREETER_AFTER_ASSAULT_REPEAT|A to straszne zbiry! Ci {Błękitnokrwiści=Bluebloods} i te ich haki wszystkich nas wykończą.<page>Gdybyś kiedyś wzięła się za nich na dobre, panno, będziemy trzymać za ciebie kciuki, choćby i sprawa wyglądała beznadziejnie.
+BAY_GREETER_AFTER_ASSAULT_REPEAT2|Ci {Błękitnokrwiści=Bluebloods} i te ich haki wszystkich nas wykończą.<page>Gdybyś kiedyś wzięła się za nich na dobre, panno, będziemy trzymać za ciebie kciuki, choćby i sprawa wyglądała beznadziejnie.
+BAY_GREETER_AIRSHIP_RUMOUR|Obiło mi się o uszy, że w {Słonej Skorupie=Salty Shell} mamroczą o kolejnych {Błękitnokrwistych=Bluebloods} w tarapatach. Może to przez tę twoją wielką wygraną z kapitanem i jego flotą?<page>Nikt nie znał szczegółów, ale jak chcesz wiedzieć więcej, to zajrzyj do Skorupy i popytaj, co w trawie piszczy.
+BAY_GREETER_BOATBUG_MISSING|Oj! A cóż to? Gdzie nasza {Przewoźniczka=Boatbug}? Widziałem, jak z tobą wypływała, i co? Ty na brzegu, a jej ani widu!<hpage>Mogę powiedzieć tyle, że razem dotarłyśmy do brzegów Gamorgi. Pod wyspą zdobyłam własny statek i miałam nadzieję, że wasza {Przewoźniczka=Boatbug} czeka tu cała i zdrowa. <page>Nadzieja! Nadzieja to nic! Mniej warta od soli! Założę się o co chcesz, że dawno nie żyje! Taka duża skorupa to przynajmniej niezła uczta dla morskich padlinożerców.
+BAY_GREETER_BOATBUG_MISSING_LATE|Oj, lądołazko! Widziałem ten twój szykowny statek. Ty wciąż się tu kręcisz, tam i z powrotem, a naszej {Przewoźniczki=Boatbug} ani śladu!<page>Pewnie trafiłyście na coś tak wściekłego, że nawet jej twarda skorupa pękła? Nie żebym cię winił! Tak się rwała na łupieżców i sztormy. Śmierci szukała, ot co.<hpage>Mogę powiedzieć tyle, że razem dotarłyśmy bezpiecznie do brzegów Gamorgi i sądziłam, że po powrocie zastanę ją całą i zdrową.<hpage>Niestety, tak się nie stało. W czasie naszych krótkich podróży okazała się zaradnym robakiem i mam nadzieję, że wciąż żyje.<page>Nadzieja! Nadzieja to nic! Mniej warta od soli! Założę się o co chcesz, że dawno nie żyje! Taka duża skorupa to przynajmniej niezła uczta dla morskich padlinożerców.
+BAY_GREETER_BOATBUG_RETURNED|Widzisz, panno? Nasza {Przewoźniczka=Boatbug} wróciła żywa! Uciekła z samego serca gniazda łupieżców, dasz wiarę?<page>Myślałem, że po ostatnim rejsie będzie się bała fal, ale sądząc po nowym szyldzie, już ją niesie ku kolejnej przygodzie.<page> Twarda z niej sztuka, ale każdemu szczęście kiedyś się kończy. Módlmy się, żeby jej jeszcze trochę posłużyło.
+BAY_GREETER_CAPTAIN_DEFEATED|<hpage>Panie, ścigałam flotę łupieżców daleko na otwarte wody i starłam się z ich kapitanem na szczycie poszarpanej wyspy.<hpage>Skarb, którego szukali, okazał się kłamstwem, ale kapitan padł i {Błękitnokrwiści=Bluebloods} nie będą was więcej nękać.<page>Ano, wiedzieliśmy. Wiatr niósł iskry, gdy płonął ten wielki okręt kapitana. Od razu było jasne, że to twoja robota.<page>Dokonałaś czegoś niesamowitego, lądołazko. Niedobitki pewnie jeszcze gdzieś tam są, ale bez wodza szybko rozniesie ich po morzu. <page>Pomyśleć tylko, chwila wytchnienia... Dałaś ją nam wszystkim. Masz naszą wdzięczność.
+BAY_GREETER_CAPTAIN_DEFEATED_REPEAT|Wpadaj, kiedy chcesz, żeglarko. Te fale jakby spokojniejsze, gdy jesteś w pobliżu.
+BAY_GREETER_DELIVERY|<hpage>Panie, przywożę zapasy od kurierów z Bellhart. Oby pomogły tobie i tym, którzy zostali w waszym miasteczku.<page>Ech, co za dobroć, i to od lądołazki! <page>Myśleliśmy, że nie ma już żywego robaka, co by się przedarł z takim ratunkiem przez całe to zabójcze błocko w jaskiniach nad naszym brzegiem.
+BAY_GREETER_DELIVERY_POST|Te zapasy bardzo pomogą nam, biednym skorupom, co jeszcze stoją na nogach. A na twoje długie wędrówki, lądołazko, weź parę błyskotek i nasze podziękowania!
+BAY_GREETER_GIFT|Czekaj no, lądołazko! Posłuchasz chwilkę? Pomogłaś nam, robakom z zatoki, więcej, niż mogliśmy marzyć. Może i więcej, niż zasługujemy. <hpage>Twoje miasteczko ocaliło mnie kiedyś od mrocznego końca pod falami. Cieszę się, że mogę się odwdzięczyć.<page>Ano, tę wdzięczność widziałem nieraz, i to z bliska! Rzecz w tym, że odkąd wyrzuciło cię na brzeg, całe miasteczko to czuje: coś się odmienia, idą inne czasy, a ciemność jakby nie taka ciemna.<page>My tu zwykle każdy sobie, ale ostatnio zebraliśmy się wszyscy razem, żeby ci coś podarować. Ładnie żeśmy to uszyli. Mistrzowie z nas żadni, ale to robota od serca i z uczciwych szponów.<page>Niby drobiazg, ale mamy nadzieję, że znajdziesz na niego jakieś przytulne miejsce.
+BAY_GREETER_MAIN|Brack
+BAY_GREETER_MEET|O, jest i ona! Już na nogach. Ależ masz twardą skorupę! <hpage>Witaj, panie. Czy to tobie mam dziękować za ratunek?<page>Mnie i paru moim kompanom, panno. Wypatrzyliśmy cię tuż przy brzegu, całą oblepioną solą, ale z resztką życia w środku!<page>Po kształcie i po tym, z jaką siłą się budziłaś, od razu widać, żeś nie z morza. Skąd na ciebie taki pech?<hpage>Naraziłam się bandzie zatwardziałych robaków, które spotkałam na pobliskich wodach. To ich szpony mnie związały i rzuciły w głębiny. <page>Aaa! To {Błękitnokrwiści=Bluebloods}! Najdziksza załoga łupieżców, jaka pływała po {Podmorzu=Undersea}. I grasują tak blisko naszego brzegu!<page>Skoro choć przez chwilę stałaś z nimi twarzą w twarz, to cud nad cudami, że żyjesz, panno. Coś ich rozjuszyło, napadają i plądrują. Żaden wodniak nie jest już bezpieczny. <hpage>Ta banda skradła zdobycz, na której bardzo mi zależy. Zrobię, co w mojej mocy, by ją odzyskać, choćbym miała się przez nich przerąbać.<page>Uff! Toś sobie wzięła ciężar na barki. Do tego trzeba więcej niż jednego robaka, a jak mnie pytasz, to i więcej niż armii...<page>Ale nie mnie gasić cudze życzenia. Nasze okrutne królestwo samo to załatwi.
+BAY_GREETER_MEET_GENERIC|Ahoj, panno! Miło, że przyszłaś się przywitać. Widziałem, jak się oswajasz z naszym brzegiem.<hpage>Witaj, panie. Jakiś czas temu ocknęłam się w waszym miasteczku, gdy banda łupieżców wrzuciła mnie w głębiny. Potem wezwały mnie pilne sprawy, ale zastanawiałam się, komu dziękować za ratunek.<page>Ano mnie! I paru nieśmiałym kompanom, co się tu chowają po kątach. Wyciągnęliśmy cię z wody całą oblepioną solą, ale z resztką życia w środku!<page>Po kształcie i po tym, z jaką siłą się budziłaś, od razu widać, żeś nie z morza.<page>Ale co tam! W naszej zatoce każdy porządny robak jest mile widziany. Tylko wiedz, że jak szukasz tu bezpieczeństwa, to możesz się naszukać.
+BAY_GREETER_REPEAT|Ciężkie czasy na tych morzach, panno. Jak chcesz popłynąć dalej, pogadaj z naszą {Przewoźniczką=Boatbug} na końcu pomostu. Ona jedna jeszcze się nie boi fal.
+BAY_GREETER_REPEAT_NO_BOATBUG|To ponure morze niewiele daje w zamian za wszystko, czym nas straszy. Jak masz rozum, lądołazko, nie zabawisz tu długo.
+BAY_GREETER_TALK1|Chcesz szukać tych łupieżców, panno? No to najpierw musisz ich wytropić.<page>Powiadają, że mają kryjówkę hen, gdzieś za falami.<page> Może na pobliskich wyspach znajdzie się jakiś ślad, o ile masz dość bystre oko, żeby go wypatrzyć?
+BAY_GREETER_TALK2|Ci {Błękitnokrwiści=Bluebloods} dawniej trzymali się z dala od naszych brzegów. Siedzieli we własnym gronie, daleko na otwartych wodach.<page>Ale to już przeszłość! Wszyscy ruszyli na łowy. Coś ich musiało obudzić i rozjuszyć. <page>O co by im nie chodziło w tym szaleństwie, my, proste wodniaki, lepiej nie zgadujmy. Bezpieczniej schować się głęboko w skorupie i liczyć, że samo przejdzie, co?
+BAY_GREETER_TALK_SETH|Na końcu pomostu kręci się jeszcze jeden nowy z górnych jaskiń. Mówi, że zszedł tu podobną drogą jak ty, jakąś ciasną szczeliną wysoko nad zatoką.<page>Przez moment najedliśmy się strachu, bo tak od niechcenia trzyma w szponie tę ostrą szpilę! Ale okazał się bardzo sympatyczny.<page>Z tego, co mówi ten wojownik, chyba się nawet znacie? W sumie nic dziwnego. Wy, wojacy, jesteście rzadcy. Lepiej, żebyście zostali sojusznikami niż wrogami.
+BAY_GREETER_WISHWALL|Jak masz tu trochę zabawić, to obok jest ściana życzeń. Może byś użyczyła tej swojej siły paru smutnym wodniakom? O ile to nie za wiele.
+BAY_GULL_01|Szybować, szybować...
+BAY_GULL_02|Te szczyty... wszystkie nasze...
+BAY_GULL_03|Te jaja... niech się wyklują...
+BAY_GULL_04|Wiatr nas unosi...
+BAY_GULL_05|Precz! Precz! Tylko my...
+BAY_GULL_06|Nasze gniazda! Nasze żarcie! Nasze!
+BAY_GULL_BOSS_01|Mój wiatr! Moje morze!
+BAY_GULL_BOSS_02|Mam dzieci bez liku!
+BAY_GULL_BOSS_03|Zgnieść każdą skorupę!
+BAY_GULL_BOSS_04|Żreć i rosnąć!
+BAY_GULL_BOSS_MAIN|Abersham
+BAY_GULL_BOSS_SUB|{Nienasycony=The Insatiable}
+BAY_HERMIT_NPC_01|Sztormy i łupieżcy...
+BAY_HERMIT_NPC_02|Siedź cicho i miej nadzieję...
+BAY_HERMIT_NPC_03|Te gniewne fale...
+BAY_HERMIT_NPC_04|Gdzie miejsce dla uczciwych robaków?...
+BAY_LAB_KEYHOLE_INSPECT|Zżarty przez sól mechanizm z dużą dziurką od klucza.
+BAY_LINECASTER_CYCLE_STATE|Zmień przynętę
+BAY_LINECASTER_DESC|Kołowrotek z przynętą do łowienia i zbierania wodnych stworzeń.<br><br>Do zarzucania zużywa {Jedwab=Silk} właściciela.
+BAY_LINECASTER_NAME|{Wędka=Linecaster}
+BAY_LIST_TITLE|{PODMORZE=UNDERSEA}
+BAY_LOCATION_ARMADA|{Skała Wylęgu=Hatchery Rock}
+BAY_LOCATION_BLUEISLAND|Gamorga
+BAY_LOCATION_CLAM|{Kłapiąca Zatoczka=Clambite Cove}
+BAY_LOCATION_DEEPCAVE|{Zatopione Głębie=Drowned Depths}
+BAY_LOCATION_FORT|{Fort Łupieżców=Scourer’s Fort}
+BAY_LOCATION_MANSION|{Dwór Solnobrzeg=Saltbreak Manor}
+BAY_LOCATION_PILLARS|{Skalne Filary=The Pillars}
+BAY_LOCATION_RAFT|{Tratwa Wędkarzy=Reelers’ Raft}
+BAY_LOCATION_REEF|{Ostra Rafa=Sharpshoal Reef}
+BAY_LOCATION_TAVERN|{Słona Skorupa=The Salty Shell}
+BAY_LOCATION_TOWN|{Zatoka Pharloom=Pharloom Bay}
+BAY_LOCATION_TWINS|{Wyspy Bliźniacze=Twin Isles}
+BAY_MANSION|{Dwór Solnobrzeg=Saltbreak Manor}
+BAY_MANSION_ATTENDANT_MAIN|Scratch
+BAY_MANSION_ATTENDANT_SUPER|{Solny Sługa=Saltservant}
+BAY_MANSION_MAIN|{Dwór Solnobrzeg=Saltbreak Manor}
+BAY_MOLLUSC_MAIN|Murlit
+BAY_MOLLUSC_SUPER|{Kwaśna=Sour}
+BAY_ORDERS|-nim zadmie dwunasty róg, posłać:<br>Czterdzieści miar, sieci na osiem uderzeń, pełnych,<br>Osiemdziesiąt miar pereł, bez skazy.<br>Przysięga lenna, wszyscy pod-
+BAY_PILLARS|{Skalne Filary=The Pillars}
+BAY_PILLARS_MAIN|{Filary=Pillars}
+BAY_PILLARS_SUPER|{Skalne=The}
+BAY_PIRATE_BOSS_01|...Wszystko dla ciebie, drogie dziecko...
+BAY_PIRATE_BOSS_02|...Przysięgam, wciąż przysięgam!
+BAY_PIRATE_BOSS_03|...Obietnica niezłamana!
+BAY_PIRATE_BOSS_04|...Fale wolne od klątwy!
+BAY_PIRATE_BOSS_KELP_01|...Chwała...
+BAY_PIRATE_BOSS_KELP_02|...Zgubiona...
+BAY_PIRATE_BOSS_KELP_03|...Wzburzone...
+BAY_PIRATE_BOSS_KELP_04|...Morza...
+BAY_PIRATE_BOSS_MAIN|{Błękitnokrwisty=Blueblood}
+BAY_PIRATE_BOSS_SUPER|Kapitan
+BAY_PIRATE_GENERIC_01|Nad falą i pod nią, tu morze nasz dom...
+BAY_PIRATE_GENERIC_02|Przez burzę i szkwał nas niesie, i grom!
+BAY_PIRATE_GENERIC_03|Zbudzimy, złupimy, spalimy, co stoi!
+BAY_PIRATE_GENERIC_04|Odbite są forty, gród w ogień się stroi!
+BAY_PIRATE_GENERIC_05|Na czarnych odmętach drży każdy i czeka...
+BAY_PIRATE_GENERIC_06|Jak sztorm spadają łupieżcy z daleka!
+BAY_PIRATE_KELP_01|Którędy droga?...
+BAY_PIRATE_KELP_02|Byliśmy tak blisko!
+BAY_PIRATE_KELP_03|Na dnie, tak głęboko...
+BAY_PIRATE_KELP_04|Znajdziemy go!
+BAY_PIRATE_KELP_MAIN|{Grozoszpon=Dreadclaw}
+BAY_RAFT|{Tratwa Wędkarzy=Reelers’ Raft}
+BAY_REEF|{Ostra Rafa=Sharpshoal Reef}
+BAY_REEF_MAIN|{Rafa=Reef}
+BAY_REEF_SUPER|{Ostra=Sharpshoal}
+BAY_SHIP_MAIN|Dauntilus
+BAY_SHIP_SUPER|Okręt
+BAY_SHOPKEEPER_01|Do mnie, do mnie! Skorupinki!
+BAY_SHOPKEEPER_02|Skarb jest mój! Cap, cap!
+BAY_SHOPKEEPER_03|Wstrętne haki! Ostre, ostre!
+BAY_SHOPKEEPER_04|Wszystko moje! Farcik, farcik!
+BAY_SHOPKEEP_MAIN|Squill
+BAY_SHOPKEEP_SIMPLE_KEY|Piękna ta skorupinka, a jaka wytworna! Prądy ją tu dawno temu przyniosły. Żeby jeszcze przyniosły i zamek...
+BAY_SHOP_CALL_UP|<hpage>Handlarko, wynurzysz się jeszcze, żeby ze mną pohandlować?<page>Uuuch... jak dotrzymasz słowa, mała bestyjko, to pokażę ci skorupinki...<page>Dalej przysięgasz? Nigdy mnie nie zjesz? No to możemy się powymieniać!
+BAY_SHOP_CAPTAIN_DEFEATED|No, no! Szukam ja sobie skorupinek i zbieram przy tym ploteczki. Gadają, że tego okropnego króla hakowników morze połknęło za wszystkie grzechy!<page>Nareszcie wysłuchało moich słodziutko śpiewanych modłów! Przepadnij, panie haków, i niech wszystkie skorupinki z morza przyjdą do mnie, jak się należy!<hpage>Kapitana istotnie już nie ma, a jego łupieżcy poszli w rozsypkę. Twoje wyprawy w morze powinny być teraz bezpieczniejsze, pani.<page>A jak! I na pewno te hakowniki nagubiły mi w solance mnóstwo ślicznych skorupinek do pozbierania. No to załatwmy interesy raz-dwa, dobrze?
+BAY_SHOP_CAPTAIN_DEFEATED_REPEAT|Aaach, masz chrapkę na moje skorupinki, mała bestyjko? Mam ich w bród, odkąd przepędzono te wstrętne hakowniki!
+BAY_SHOP_ITEM_DESC_LOCKET|Ładna, okrąglutka skorupinka. Aż się błyszczy, a ciężka od wspomnień.
+BAY_SHOP_ITEM_DESC_SHARDBUNDLE|Pęczek małych odłamków, zawinięty ciaśniutko. Ale niektóre są ostre, więc uważaj, żeby cię nie dziabnęły w czułe miejsce.
+BAY_SHOP_ITEM_DESC_TREASURETRACKER|Bardzo zmyślna skorupinka, dzieło dawnych wodniaków, co szukali skarbów. Jak chcesz mieć więcej stukadełek albo własnych skorupinek, to cichutko zabrzęczy i cię do nich zaprowadzi.
+BAY_SHOP_MEET|<hpage>Widzę cię, czaisz się tam w wodzie. Zechcesz się wynurzyć i ze mną porozmawiać?<page>Uaaach... bestyjka! Znalazła mnie!<page>Przyszłaś mnie porwać...  i pożreć! Litości, mały, głodny potworze!<hpage>Nie zamierzam cię krzywdzić ani jeść. Handlujesz tu, prawda? Chcę tylko obejrzeć twoje towary, nic więcej.<page>Moje towary... to ty chcesz zobaczyć moje skorupinki? Moje najdroższe skorupinki?<page>Jak obiecasz, że nigdy mnie nie nadgryziesz, nie ugryziesz i nie połkniesz... jak przysięgniesz, to wymienię się z tobą moimi ślicznymi skorupinkami!
+BAY_SHOP_POST_ASSAULT|Iiiaaach... czy te okropne hakowniki wciąż tam są? Ooooch, miejcie litość nad moją biedną skórą, wy rozszalałe bestie!<hpage>Nie lękaj się, pani. Łupieżców przepędzono i nie sądzę, by prędko wrócili.<page>To moje skorupinki są bezpieczne? Naprawdę?<page>No to wszystko dobrze! Pokazać ci je? Moje śliczne, najdroższe skorupinki?
+BAY_SHOP_REPEAT|Prądy przynoszą mi najróżniejsze skorupinki, a przynoszą. Jak uczciwie się wymienisz, będą twoje!
+BAY_SHOP_RETURN|Wróciłaś, mój ty kolczasty jeżowcu? Oooch, masz chrapkę na moje skorupinki!<page>Bądź dla mnie miła, przynieś różańce, a skorupinki będą twoje!
+BAY_SHOP_ROSARY_STRING|Zwiążmy te twoje stukadełka ładnie i bezpiecznie. Zostaw je luzem, a zaraz wysypią się do morza!
+BAY_SMEEBUG_MAIN|Meego
+BAY_SUBMERSIBLE|{Falopływ=Seaswimmer}
+BAY_SUB_MAP_TITLE|{PODMORZE=UNDERSEA}
+BAY_TAVERN|{Słona Skorupa=The Salty Shell}
+BAY_TAVERN_BARTENDER_MAIN|Gurly
+BAY_TAVERN_DICE_MAIN|Gree i Gammel
+BAY_TAVERN_LOOKOUT_01|Dalekie światło, ostatnie spojrzenie druha...
+BAY_TAVERN_LOOKOUT_02|Zimny wiatr, ostatni szept druha...
+BAY_TAVERN_LOOKOUT_03|Skorupy na dnie, bez światła, bez ciepła...
+BAY_TAVERN_LOOKOUT_04|Fale... wciąż oddają nam naszą niedolę...
+BAY_TAVERN_LOOKOUT_MAIN|Peep
+BAY_TAVERN_MAIN|{Słona Skorupa=The Salty Shell}
+BAY_TAVERN_RESIDENT_01|Odeszły wszystkie dobre druhy...
+BAY_TAVERN_RESIDENT_02|Zgarbione skorupy, smętne i zmęczone...
+BAY_TAVERN_RESIDENT_03|Milczące towarzystwo lepsze niż żadne...
+BAY_TAVERN_RESIDENT_04|Tylko tych paru smutnych zostało...
+BAY_THREAD_MEMORY_FORT_01|...My, szlachetni strażnicy...
+BAY_THREAD_MEMORY_FORT_02|...Upadliśmy tak nisko...
+BAY_THREAD_MEMORY_FORT_03|...Pamiętany już tylko ból...
+BAY_THREAD_MEMORY_FORT_04|...Nasze światło zabrały fale...
+BAY_TOWN|{Zatoka Pharloom=Pharloom Bay}
+BAY_TOWN_MAIN|{Zatoka Pharloom=Pharloom Bay}
+BAY_TREASUREISLAND|{Skała Wylęgu=Hatchery Rock}
+BAY_TREASURE_ISLAND_MAIN|{Skała Wylęgu=Hatchery Rock}
+BAY_TWINS|{Wyspy Bliźniacze=Twin Isles}
+BAY_TWINS_MAIN|{Wyspy Bliźniacze=Twin Isles}
+BLUE_ISLAND_INSPECT_MAP|Gruba tkanina z mapą Gamorgi.
+BLUE_ISLAND_MAP_GET_MSG|Mapa Gamorgi
+BLUE_SCIENTIST_LAB_DISCOVERED|<hpage>Na czarnym morzu, po drugiej stronie królestwa, trafiłam na laboratorium, które badało substancję zwaną przez ciebie Plasmium. <hpage>Sądząc po podobnym sprzęcie, to stamtąd cię wysłano, byś prowadził badania dalej?<page>Byłaś w pierwszej placówce? To doprawdy wielki zaszczyt! Wstęp tam mieli tylko najbardziej uczeni z nas. <hpage>To miejsce i tamtejsze doświadczenia należą do dawno minionych czasów, a twoje wyglądają na ledwie rozpoczęte.<page>Chyba nie twierdzisz, że się guzdrzemy?! Prawdziwa wiedza wymaga czasu! Owszem, pierwsze iskry sukcesu dawno już zgasły, ale znalezienie równie odpowiedniego miejsca to nie była chwila.<page>Zanim trafiliśmy z Zango na te doskonałe, suche, zakurzone jaskinie, przeszukaliśmy we dwóch całe królestwo.
+BLUE_SCIENTIST_LAB_DISCOVERED_ACT3|<hpage>Na czarnym morzu, po drugiej stronie królestwa, trafiłam na laboratorium badające Plasmium, które pożera te jaskinie i twoją skorupę. <hpage>Widziałam tam rozległe doświadczenia na stworzeniu wydobytym z głębin i jeszcze kogoś, robaka podobnego do ciebie, całkowicie pochłoniętego przez tę substancję.<page>...Asystent? Odwiedziłeś mistrza?... On też pragnął stać się tą cudowną rzeczą. Najpierw dla niej... potem dla wszystkich.<page>Jeśli choć jeden zdoła się nią stać... źródłem... wkrótce wszyscy będą ocaleni...
+BLUE_SCIENTIST_MEET|Oho? Nowa twarz! Mam nadzieję, że nie przyszłaś przeszkadzać? W tych krętych tunelach prowadzę przełomowe badania i nie mogę się rozpraszać!<page>Nie spotkałaś może Zango, mojego asystenta? Taki leniwy? Niski, niechlujny, na oko mało godny zaufania?<hpage>Nie, panie. Ciekawi mnie jednak sprzęt, który tu masz, i niebieski płyn w środku. Co cię tak pochłania?<page>Ach, tak! Więc i ciebie intryguje ta cudowna substancja! Cud nad cudami, cud, który można dotknąć!<page>Plasmium! Naturalny eliksir, który nie ma sobie równych! Goi rany i wzmacnia skorupy! Podejrzewam, że rzuca wyzwanie samej śmierci!<hpage>Plasmium, powiadasz? Spotkałam już coś takiego albo substancję zadziwiająco podobną...<page>Wykluczone! Szara i jałowa ziemia stałego lądu nigdy nie wydałaby czegoś tak wyjątkowego, to fakt niepodważalny.<page>Plasmium odkrył mój mistrz na najdalszym krańcu Pharloom, ukryte głęboko w słonych wodach. Na jego polecenie przywiozłem je do tych jaskiń, by zbadać, jak rozwija się w obcym miejscu.<page>A teraz muszę wracać do pracy! O ile nie interesuje cię moje bezcenne Plasmium i nie znajdziesz mojego wagarującego asystenta, zostaw mnie, proszę, w spokoju!
+BLUE_SCIENTIST_MEET_AFTER_ISLAND|Oho? Nowa twarz! Mam nadzieję, że nie przyszłaś przeszkadzać? W tych krętych tunelach prowadzę przełomowe badania i nie mogę się rozpraszać!<page>Przysłano cię w zastępstwie za Zango, mojego zaginionego asystenta? To był leń i pierwszy lepszy robak przydałby mi się bardziej.<hpage>Nie jestem niczyim zastępstwem, panie. Ciekawi mnie jednak sprzęt, który tu masz, i niebieski płyn w środku.<hpage>Niedawno widziałam podobny daleko, po drugiej stronie królestwa. Zwano go tam Plasmium, choć sama znałam go kiedyś pod inną nazwą.<page>Ach, tak! Więc wiesz o tej cudownej substancji! Cud nad cudami, cud, który można dotknąć!<page>Plasmium! Naturalny eliksir, który nie ma sobie równych! Goi rany i wzmacnia skorupy! Podejrzewam, że rzuca wyzwanie samej śmierci!<page>Na polecenie mojego mistrza przywiozłem je do tych jaskiń, by zbadać, jak rozwija się w obcym miejscu.<page>A teraz muszę wracać do pracy! O ile nie interesuje cię moje bezcenne Plasmium i nie znajdziesz mojego wagarującego asystenta, zostaw mnie, proszę, w spokoju!
+BLUE_SCIENTIST_MEET_AFTER_ISLAND_ACT3|Ooooch... Asystencie? To ty?... Wróciłeś nareszcie, przyjacielu?<hpage>Panie, twój stan mnie niepokoi. Spotkałam już coś takiego jak ta substancja, która pożera te jaskinie i twoją skorupę. <hpage>Na czarnym morzu, po drugiej stronie królestwa, trafiłam na laboratorium oddane jej badaniom. Zwano ją tam Plasmium, choć sama znałam ją kiedyś pod inną nazwą.<page>Plasmium?.. Tak... Asystencie...  Stajemy się czymś cudownym. Substancja, nasze wielkie badania... Zrobiliśmy postępy.<hpage>Widziałam, co się dzieje z robakami takimi jak ty, gdy ta moc weźmie je w całości. To nie jest tak cudowne, jak sądzisz. Radzę ci jak najszybciej się jej pozbyć.<page>Mylisz się... Asystencie... Badania muszą trwać. Sprawa jest zbyt wielka. Wkrótce... stanę się źródłem.
+BLUE_SCIENTIST_OFFER_ZANGO|<hpage>Ciekawi mnie sprzęt, który tu masz, i niebieski płyn w środku. Co cię tak pochłania?<page>Ach, tak! Więc i ciebie intryguje ta cudowna substancja! Cud nad cudami, cud, który można dotknąć!<page>Plasmium! Naturalny eliksir, który nie ma sobie równych! Goi rany i wzmacnia skorupy! Podejrzewam, że rzuca wyzwanie samej śmierci!<hpage>Plasmium, powiadasz? Spotkałam już coś takiego albo substancję zadziwiająco podobną...<page>Wykluczone! Szara i jałowa ziemia stałego lądu nigdy nie wydałaby czegoś tak wyjątkowego, to fakt niepodważalny!<page>Plasmium odkrył mój mistrz na najdalszym krańcu Pharloom, ukryte głęboko w słonych wodach. Na jego polecenie przywiozłem je do tych jaskiń, by zbadać, jak rozwija się w obcym miejscu.<page>Może i ciebie, tak jak mnie, oczarował piękny blask Plasmium? Zgodzisz się więc pomóc mi w badaniach?
+BOATBUG_ACCEPT|Jak sobie życzysz. Wskakuj do łodzi i w drogę!
+BOATBUG_BLUE|Źle mi się robi od tego miejsca. Ta bańka przynajmniej mnie chroni, ale nie siedź tam za długo.<page>Tyle trudu, żeby tu dopłynąć... Oby znalazło się w środku coś, co było warte zachodu.
+BOATBUG_BLUEISLAND_READY|Z tą bańką, którą znalazłaś, mamy szansę przemknąć pod piorunami i dobić do Gamorgi.<page>Łatwo nie będzie, ale ja w to wchodzę, jeśli ty też. Daj słowo i ruszamy.
+BOATBUG_BLUEISLAND_SETUP|<hpage>Przygotuj bańkę, {Przewoźniczko=Boatbug}. Chcę wreszcie odkryć, co kryją te burze.<page>Tak jest! Odważna z ciebie sztuka, zwłaszcza jak na lądołazkę. Od takiej odwagi aż mi sól skwierczy w brzuchu!<page>Szybko się uwinę i możemy płynąć. W rejsie słuchaj rozkazów kapitanki i nie narzekaj, jak ci trochę przypali skorupę! Har, har!
+BOATBUG_BLUE_CANNOT_TRAVEL|Czekaj, panno! Nie mogę tam płynąć, nie teraz. Burze szaleją wokół tego miejsca, rozerwałyby mi łódź na strzępy.<page>Jak tak bardzo chcesz zobaczyć, co jest w środku, popytaj w {Słonej Skorupie=Salty Shell}. <page>Siedzi tam sporo starych wodniaków i głowę daję, że któryś zna drogę.
+BOATBUG_BLUE_CANNOT_TRAVEL_QUEST_ACCEPTED|Czekaj, panno! Nie mogę tam płynąć, nie teraz. Burze szaleją wokół tego miejsca, rozerwałyby mi łódź na strzępy.<page>Najpierw znajdź nam bezpieczną drogę, wtedy się zastanowię.
+BOATBUG_CAPTAIN_DEFEATED|Lądołazko! Całe miasteczko o tym gada. Czyli naprawdę to zrobiłaś? Sama jedna powaliłaś tego strasznego kapitana?<hpage>Ich wódz nie żyje, ale zostały niedobitki. Kilku pilnuje fortecy, jak sama widziałaś z bliska, inni krążą po otwartych wodach. Radzę ci zachować czujność w rejsach.<page>Nie zamartwiaj się. Będę mieć oczy szeroko otwarte i trzymać się blisko! Ostatnio tylko ty jedna każesz się wozić tak daleko.
+BOATBUG_CLAM|Robaki już tu nie zaglądają, na te wysokie skały. Głównie przez te ostre, kolczaste muszle, co obrosły każdą szczelinę.<page>Ale są tu i perły, tylko czekają, żeby je znaleźć, jak ci się chce podważać.<page>Uważaj tylko na siebie! Kto chce pereł, musi otwierać małże, a niektóre niechętnie rozstają się z łupem.
+BOATBUG_DECLINE|Czyli zostajesz na lądzie?
+BOATBUG_DISCOVERED_BLUE|<hpage>{Przewoźniczko=Boatbug}, wypatrzyłam w oddali wyspę, gęsto spowitą trzaskającymi burzami. Co o niej wiesz?<page>Aaa! Czyli widziałaś ponurą Gamorgę. Te wieczne burze spaliły już niejedną łódź. A wszystko przez opowieści o skarbach na jej brzegach.<page>Jak chcesz odkryć jej tajemnice, to prosty robak ci nie pomoże, nie z taką odkrytą łodzią. W mig zostałby z nas obu popiół.<page>Ale jak naprawdę ci na tym zależy, to może popytaj w {Słonej Skorupie=Salty Shell}?<page>Siedzi tam sporo starych wodniaków i głowę daję, że któryś zna drogę.
+BOATBUG_DISCOVERED_FORT|<hpage>Przez lunetę na drugim końcu tej rafy zobaczyłam wielką, ufortyfikowaną wyspę. Jej długie światła przebijają mrok.<page>No proszę! Czyli ją znalazłaś! To musi być gniazdo {Błękitnokrwistych=Bluebloods}.<page>Wiedzieliśmy, że gdzieś tam jest, ale nikt nie miał odwagi szukać tak otwarcie jak ty.<page>Za dobrą cenę mogę cię zabrać, ale będziemy musiały podpływać bardzo ostrożnie.
+BOATBUG_DISCOVERED_MANSION|<hpage>Ze szczytu gniazda łupieżców dostrzegłam stary dwór, daleko, zagubiony w deszczu. Wyglądał na opuszczony, ale odwiedzę go, jeśli będzie warto.<page>Na wszystkie przypływy! To musi być dawny dom Zyke’ów, tych, co kiedyś strzegli naszych mórz. Wodniaki szukają tego miejsca, odkąd pamiętam.<page>Cała rodzina dawno wymarła, ale o jej przepychu krążą plotki do dziś. Kto wie, jakie cudeńka zgromadzili przed upadkiem.<page>To długi rejs i musisz mi wskazać drogę, ale zabiorę cię, jeśli cena będzie dobra.<page>Tylko że na taką wyprawę trzeba by najpierw zabrać z zatoki solidny zapas prowiantu.
+BOATBUG_DISCOVERED_RAFT|<hpage>Robak z gniazda na górze opowiedział mi o załodze, której łódź przetrwała kiedyś burze wokół Gamorgi.<hpage>Ich tratwa dryfuje teraz tuż przy wyspie. Obiecałam pomóc im, jak tylko zdołam.<page>Ano, mogę cię zabrać, panno, i to z ochotą. Niedobrze, jak wodniaki zostają bez pomocy.<page>Jak chcesz ich szukać, to najpierw szybki postój w zatoce. Kto wypływa nieprzygotowany, ten oddaje czarnej wodzie kolejną łódź.
+BOATBUG_DISCOVERED_REEF|<hpage>{Przewoźniczko=Boatbug}, wspięłam się na szczyt tych wysp i zobaczyłam w oddali długą rafę. Wciąż świeci się na niej kilka świateł. <page>A tak. Każdy wodniak zna rafę. Kiedyś mieszkali tam najtwardsi wędkarze. Dawno ucichła i ostatnio nikt nie śmie tam pływać.<page>Z zatoki mogłabym cię zabrać, jak chcesz, ale ostrzegam: ta rafa nie jest bezpieczna dla robaków przy zdrowych zmysłach.
+BOATBUG_EMPTY_SHOP_SIGN|Nasza {Przewoźniczka=Boatbug} zaginęła! Kto znajdzie ciało biedaczki, niech da mi znać, żebym mógł wszystko jak należy przygotować.<br>- Brack
+BOATBUG_FORT|Bliżej niż do tej cichej jaskini nie mam odwagi wiosłować. Właściwy fort jest tam na górze, pewnie aż roi się od tych zbirów.<page>Będę tu czekać i życzyć ci szczęścia, gdy ty będziesz stawiać czoła ich hakom.
+BOATBUG_GAME_CANCEL|Hej! Mnie tam twoja pieśń się podoba, ale spłoszyłaś Flinny!<page>Wracajmy na razie do zatoki. Szkoda tracić czas, skoro nie ma już czego łowić.
+BOATBUG_GAME_END|Co to był za widok! Wracajmy do zatoki i zobaczmy, cośmy złowiły.
+BOATBUG_GAME_INTRO|Czuję, że to dobre miejsce. Sieci gotowe, a Flinny zaraz zaczną latać. Pora, żeby twoje ostrze zrobiło swoje!
+BOATBUG_GAME_INTRO_FIRST|To dobre miejsce. Może sama to czujesz? Daj im chwilę, a Flinny zlecą się tu całą chmarą.<page>Ty je zestrzeliwuj i napełniaj nasze sieci. Tylko szybko. Długo tu nie zabawią, a szkoda zmarnować dobre mięso.
+BOATBUG_GAME_PRE_ACCEPT|No to w drogę, lądołazko! Płyniemy nałapać ładnych sztuk!
+BOATBUG_GAME_PRE_DECLINE|<hpage>Na razie muszę odmówić, {Przewoźniczko=Boatbug}. Jeśli czas pozwoli, jeszcze to przemyślę.<page>Jasne. Nie ma sprawy, lądołazko. Flinny na tych morzach zawsze na ciebie poczekają.
+BOATBUG_GAME_PRE_FINISH_0|A to co? Nie złapałaś ani jednego Flinna?!<page>Pewnie, piękne to robaki, ale nam teraz bardzo potrzeba jedzenia. Nie możemy wypływać tylko po to, żeby na nie popatrzeć.
+BOATBUG_GAME_PRE_FINISH_1|Te sieci coś pustawe, lądołazko. Za tak marny połów nie dam ci wielu różańców.<page>Ale nie rozpaczaj! Może potrzeba ci tylko wprawy. Jeszcze zrobimy z ciebie łowczynię Flinnów.
+BOATBUG_GAME_PRE_FINISH_2|Porządny połów, lądołazko! Te Flinny na dłuższy czas napełnią brzuchy robakom z zatoki.<page>Za taką pomoc należy się uczciwa zapłata. Bierz te różańce i pamiętaj, że zawsze możesz ze mną wypłynąć.
+BOATBUG_GAME_PRE_FINISH_3|Ale tego jest! Trafił nam się potężny połów! Sieci aż pękają. Każdy robak w zatoce by nam zazdrościł.<page>Urodzona z ciebie łowczyni, lądołazko! Weź różańce za robotę, tyle, ile mogę dać. Te Flinny nakarmią nas na długo.
+BOATBUG_GAME_PRE_FINISH_SPECIAL|Imponujący z ciebie robak, lądołazko, wiesz o tym? Z takiego połowu nawet moja mama byłaby dumna.<page>Za całą tę pomoc nanizałam ci taki drobiazg. My, robaki z zatoki, lubimy wieszać na łodziach takie ozdoby z najładniejszych muszelek. Może trochę ustroi i twój statek?
+BOATBUG_GAME_PRE_FIRST|<hpage>Witaj znowu, {Przewoźniczko=Boatbug}. Cieszę się, że wróciłaś z tej plugawej nory łupieżców.<page>Ahoj, lądołazko! Prądy były dla mnie łaskawe i odniosły mnie do domu bez jednego guza.<page>Tylko wyobraź sobie, wracam, a tu nowy kłopot. Odkąd stoi tu ten twój szykowny statek, nikt już nie potrzebuje moich rejsów.<page>I byłby problem, ale na szczęście w zatoce zawsze jest coś do roboty, więc wzięłam się za to, czego nam trzeba najbardziej! Wracam do dawnego fachu mojej mamy: łapania latających Flinnów.<page>Piękne z nich robaki i dobry posiłek dla pustych brzuchów. Mama była kiedyś najlepszą łowczynią Flinnów w całej zatoce, ale chyba ją przebiję. Tym bardziej, jeśli zechcesz mi pomóc?<hpage>Mogę pomóc, ale nie znam tego zajęcia. Co miałabym robić?<page>Dla kogoś z twoim talentem to prościzna. Ja mam nosa do miejsc, a ty masz ostrze do cięcia. Może właśnie tworzymy idealną parę?<page>To jak, lądołazko? Wypływamy? Dostaniesz różańce, a jak połów będzie dość ciężki, to i coś więcej.
+BOATBUG_GAME_PRE_PROMPT|Wypłynąć na {Podmorze=Undersea}?
+BOATBUG_GAME_PRE_REPEAT|To jak będzie, lądołazko? Flinny ciągle latają. Masz ochotę znów połowić? Dostaniesz różańce, a jak połów będzie dość ciężki, to i coś więcej.
+BOATBUG_GAME_PRE_REPEAT_POST|To jak będzie, lądołazko? Masz ochotę znów połowić? Flinny ciągle latają, a ty masz do tego wrodzony talent.<page>Zapłacę już tylko różańcami, ale czy tych można mieć za dużo?
+BOATBUG_LIGHTNING_SHIELD_PROMPT|Oddać {Piorunową Bańkę=Lightning Bulb}?
+BOATBUG_LIGHTNING_SHIELD_REFUSE|Zatrzymaj bańkę, jeśli wolisz. Ale bez niej przez tę burzę nie popłynę.
+BOATBUG_MANSION|Rzadko miewam powód, żeby płynąć aż tak daleko.<page>W tym dworze na górze pewnie wciąż są jakieś skarby, ale coś kiedyś powaliło Zyke’ów razem z całym ich rodem.<page>Na otwartym morzu dość już {Nawiedzenia=Haunting} i łupieżców. Modlę się, żebyś nie odkopała tam jeszcze jednej klątwy.
+BOATBUG_OFFER|Ahoj, lądołazko! Jak chcesz przepłynąć solankę, podziel się ze mną świętymi różańcami!
+BOATBUG_OFFER_FIRST|Ahoj tam, lądołazko! Jak chcesz przepłynąć solankę, podziel się ze mną świętymi różańcami!<page>Cena może wydać się wysoka, ale nikt inny teraz nie wypływa, tylu tych strasznych łupieżców się tu kręci.
+BOATBUG_OFFER_NEW|Ahoj, lądołazko! Są nowe miejsca, jak planujesz rejs. Parę różańców i zaraz ruszamy.
+BOATBUG_RAFT|Kiedyś mnóstwo łodzi tak kończyło, a my, wodniaki, pędziliśmy im na ratunek.<page>Teraz, przy tych łupieżcach i nawiedzonych, nie ma już kto ratować biedaków porwanych przez prądy.
+BOATBUG_RAFT_BATTLE_COMPLETE|Panno, nic ci nie jest? Widziałam jakieś zamieszanie wśród fal. I dałabym głowę, że słyszałam trzask skorup. Co z załogą?<hpage>Właścicieli tej tratwy zabrało {Nawiedzenie=Haunting} na długo przed naszym przybyciem. Teraz przynajmniej ich skorupy zaznają spokoju.<page>Ech! Umknąć hakom łupieżców, przetrwać burze tej przeklętej wyspy... i na koniec {Nawiedzenie=Haunting}! Biedne dusze...<hpage>Wśród ich rzeczy znalazłam tę żelazną bańkę. Sądzę, że wędkarze chronili się nią przed piorunami, które spowijają burzową wyspę.<page>Może i masz rację, ale na razie wracajmy cało do zatoki. Kto wie, co jeszcze czai się w tych przeklętych wodach...
+BOATBUG_REEF|Wielu wędkarzy miało kiedyś dom tu, na rafie. Prawdziwe wodniaki, z soli zrodzone, prawie nie oglądały lądu. Tak przynajmniej mówią.<page>Klątwa naszego królestwa uciszyła większość z nich, dawno temu, kiedy byłam jeszcze szkrabem.<page>Haki łupieżców zabijają szybko, ale Pharloom potrafi nas wykończyć, nie podnosząc szponu.
+BOATBUG_RETURN_ACCEPT|No to z powrotem!
+BOATBUG_RETURN_DECLINE|Czyli jeszcze trochę zostajesz? Dobra. Poczekam tu, tylko nie marudź za długo.
+BOATBUG_RETURN_OFFER|Wracamy do zatoki, lądołazko?
+BOATBUG_RETURN_PROMPT|Wrócić do {Zatoki Pharloom=Pharloom Bay}?
+BOATBUG_TAVERN|Smutno patrzeć, co się stało z tym gościnnym kiedyś miejscem. Światło wciąż ciepłe, ale nastrój lodowaty.<page>Odkąd {Błękitnokrwiści=Bluebloods} zaczęli łupić, została garstka wystraszonych wodniaków. Siedzą zamknięci w środku i czekają na odmianę, która raczej nie przyjdzie.
+BOATBUG_TWINS|Te bliźniaki to było kiedyś popularne łowisko. Blisko zatoki, woda spokojniejsza i w ogóle.<page>Dziś to już nie to samo. Wędkarzy przepędzono. Mieszkają tu tylko {Krewiki=Squiby} i Grolle.
+BOATSHOP_TITLE|Rejsy po zatoce
+COLLECTION_HEADING_REELBUGS|Wodne okazy
+COURIER_BAYQUEST_ACCEPTED|<hpage>Panowie, zabrałam wasze życzenie ze ściany na dole. Wspominacie o starej zatoce, która była niegdyś połączona z Pharloom?<page=S>Oj, tak-tak! Słyszała panna te stare pieśni? O wielkim słonym morzu? O dzielnych-dzielnych robakach, co zwoziły do domu jego dary?<page=T>Dawno-dawno temu na jego brzegu była wioska. Gwarna-gwarna, a w niej wszelkie skarby i pyszności!<page=T>Ale robaki, oj, rozgniewały morze! I morze ich przeklęło-przeklęło! Jaskinie się zamknęły i miejsce przepadło. Teraz nikt tam nie dotrze.<page=S>Tak jest od wieków, powiadają. Ale! Doszły nas plotki. Puchate małe ploteczki na trzepotliwych skrzydełkach...<page=S>Koło osady pcheł, nad tym bladym-bladym jeziorem, znaleziono ukryte jaskinie, przez które ciągnie solą! Na pewno prowadzą na dół, do tego starego, zapomnianego miejsca!<page=T>Gdyby panna kurierka je odnalazła, byłoby dobrze dla nas wszystkich. Jeśli żyją tam jeszcze robaki, można by znów otworzyć drogi, a może znaleźć i innych. Takich, co też czekają na ratunek!<hpage>Wielkie morze... Słyszałam o czymś takim opowieści, ale nigdy go nie widziałam.<hpage>Dobrze więc. Jeśli wrócę do osady pcheł, może przeszukam pobliskie jaskinie. Kto wie, czy nie odnajdę oceanu, który zgubiło wasze królestwo.
+COURIER_BAYQUEST_AVAILABLE|<page=S>Panno kurierko! Doszły-doszły nas słowa o miejscu i drodze, niewidzianej, niesłyszanej. Zawsze to była tylko plotka! Z czasów sprzed naszych pierwszych dostaw.<page=S>Nasze życzenie, żeby je odkryć, robi się wielkie-wielkie! Wyszyliśmy je mocno na ścianie życzeń.<page=T>Prosimy, panno kurierko, zobacz nasze życzenie i złóż obietnicę! Jak nie ty je spełnisz, to kto-kto inny?
+COURIER_BAYQUEST_COMPLETE_1|<hpage>Panowie, tak jak obiecałam, odkryłam to ukryte morze i miasteczko na jego brzegu. Droga powrotna stoi już przede mną otworem.<page=S>Oj, cuda-cuda! Śmieliśmy mieć nadzieję, bo panna kurierka już nieraz pokazała, jaka jest silna-silna. I znowu tego dowiodła.
+COURIER_BAYQUEST_COMPLETE_2|<page=T>W innych czasach bardzo-bardzo chcielibyśmy zobaczyć te fale! Teraz musi nam wystarczyć pakowanie-szykowanie zapasów. A panna kurierka niech rusza daleko z tak potrzebną dostawą!
+COURIER_BAY_DISCOVERED|<hpage>Panowie, odkryłam rozległe morze i miasteczko na jego brzegu. Leży daleko stąd, za zalepionymi błotem jaskiniami na skraju tej krainy.<hpage>Droga jest długa, ale sądzę, że wasze zapasy bardzo pomogłyby tamtejszym robakom.<page=T>Oj, cuda-cuda! Słyszeliśmy plotki o tym miasteczku, gwarne-gwarne podobno było, a w nim wszelkie skarby i pyszności!<page=S>Skoro panna kurierka dobrze zna drogę, to zaraz-zaraz, bez zwłoki, można zaczynać dostawy!
+COURIER_BAY_DISCOVERED_ AFTER_PRE|<hpage>Kurierzy, odkryłam rozległe morze i miasteczko na jego brzegu. Leży daleko stąd, za zalepionymi błotem jaskiniami na skraju tej krainy.<hpage>Droga jest długa, ale sądzę, że wasze zapasy bardzo pomogłyby tamtejszym robakom.<page=T>Oj, cuda-cuda! Słyszeliśmy plotki o tym miasteczku, gwarne-gwarne podobno było, a w nim wszelkie skarby i pyszności!<page=T>Powiesiliśmy na ścianie życzenie, żeby je odnaleźć, a panna już je wywęszyła! Cud nad cudami, zaiste! Nasze skromne życzenie spełnione!
+COURIER_BAY_DISCOVERED_ AFTER_PRE_2|<page=S>Skoro panna kurierka dobrze zna drogę, to zaraz-zaraz, bez zwłoki, można zaczynać dostawy!
+COURIER_SHOP_BEGIN_BAY|<page=S>Zupełnie nowa dostawa! Do miasteczka, które odnalazła sama panna kurierka!<page=T>Bardzo-bardzo chcielibyśmy zobaczyć na własne oczy to czarne, ciemne morze i jego wyjątkowe, słone robaki. Ale wiemy, że ta droga i te dostawy są niebezpieczne i dalekie. My byśmy jej nie przeżyli.<page=T>Tylko tobie, panno kurierko, powierzamy tę ważną-ważną pracę!
+COURIER_SHOP_BEGIN_BAY_RETRY|<page=S>Kolejna podróż do tego miasteczka i jego ciemnego, słonego morza. Trudne-trudne zadanie, nawet dla najlepszych.<page=T>Pilnuj dostawy, panno kurierko! Nasze życzenia mocno ci towarzyszą!
+COURIER_SUPPLIES_ITEM_TARGET_BAY|Dostarcz do {Zatoki Pharloom=Pharloom Bay}.
+DEEP_PEARL_DESC|Mistyczna perła z głębin {Podmorza=Undersea}.<br><br>Chroni właściciela przed częścią obrażeń. Ładuje się od wielokrotnego trafiania wrogów.
+DEEP_PEARL_NAME|{Perła Głębin=Deep Pearl}
+EQUIP_BENCH_MSG_LURES|Przynęty można zmieniać, odpoczywając na ławce.
+FLAGSHIP_CAPTAIN_NOTE|Zdrada! I to ze strony druha, którego miałem najbliżej szponu. A jednak ta zdrada przyniosła dar: cel i nazwę. {Skała Wylęgu=Hatchery Rock}.<page>Tyle czasu straconego na błahostki i bibeloty. Teraz wreszcie kurs jest jasny i cała flota mknie ku ostatniemu z poszukiwań.<page>Patrz, ile pustych nadziei zostało za naszą rufą: czcze obietnice złoconej stolicy, żałosna nauka mojego głupiego brata. Nic nie dało nam ocalenia!<page>Pochwycimy moc, która uwolni te morza, zachowa jasność naszych umysłów i bliskość naszych ukochanych! A z tą zdobyczą spełnię wreszcie obietnicę, którą ci złożyłem.<br>- W
+FORT_CELL_BOATBUG_MEET|Ahoj, panno! Nie spodziewałam się ciebie tutaj. Myślałam, że dałaś się zabić na tej burzowej wyspie.<hpage>Przetrwałam wyspę, {Przewoźniczko=Boatbug}, i zdobyłam własny statek w jaskiniach pod nią. Potem to ty zniknęłaś i zastanawiałam się, czy nic ci nie jest.<hpage>Sądząc po obecnym lokum, zgarnęli cię łupieżcy?<page>Ano! {Błękitnokrwiści=Bluebloods} dopadli mnie i moją łódź w drodze powrotnej do zatoki. W życiu nie widziałam tylu haków! <page>Od razu zagonili mnie do roboty! Ale przynajmniej mam towarzystwo tych biednych krewików. Uwierzysz, że to straszne gaduły? O ile nie węszy tu nikt obcy.<hpage>Jest cicho, a brama stoi otworem, {Przewoźniczko=Boatbug}. Radzę wam wszystkim ruszyć teraz ze mną i uciec z tej ponurej twierdzy.<page>O nas się nie martw, panno! Najtrudniejsze już zrobiłaś. Stąd do przystani blisko, kawałek w dół, a tam czekają nasze łodzie. <page>Ja i ta hałastra damy sobie radę. Musimy tylko wybrać dobrą chwilę. Niedługo zobaczymy się w zatoce.
+FORT_CELL_BOATBUG_REPEAT|O nas się nie martw, panno! Najtrudniejsze już zrobiłaś. Stąd do przystani blisko, kawałek w dół, a tam czekają nasze łodzie. <page>Ja i ta hałastra damy sobie radę. Musimy tylko wybrać dobrą chwilę. Niedługo zobaczymy się w zatoce.
+FORT_CELL_CRAB_CAGED_MEET|Hej, panno! Ty nie jesteś od tych wstrętnych {Błękitnokrwistych=Bluebloods}! Co się tak tu skradasz?<hpage>Przyszłam do tej fortecy odzyskać skorupę skradzioną przez łupieżców, choć nie sądziłam, że zastanę tak ogromną budowlę. Po co trzymają was w klatce, a jednak żywych?<page>A właśnie dlatego, że taka ogromna! {Błękitnokrwistym=Bluebloods} brakuje własnych skorup, żeby to wszystko działało, więc to my, biedacy, ładujemy im łodzie, naprawiamy liny i wiążemy sieci. Skorupa pęka od tej roboty, a odpoczynku prawie nie ma.<hpage>Gdyby miało im to zaszkodzić, z radością otworzyłabym tę celę i was uwolniła. Niestety, moja broń nie rozbije tej bramy. Jeśli natrafię na klucz, wrócę.<page>Będziemy trzymać kciuki, panno! Uważaj do tego czasu na skorupę.
+FORT_CELL_CRAB_CAGED_REPEAT|<hpage>Jeśli natrafię na klucz do tej bramy, wrócę.<page>Ano, panno! Bardzo byśmy chcieli na wolność. W walce wielkiej pomocy z nas nie będzie, ale jak znikniemy, ubędzie szponów, które utrzymują flotę {Błękitnokrwistych=Bluebloods} na wodzie.
+FORT_CELL_CRAB_CAGED_TALK1|<hpage>Jak {Błękitnokrwiści=Bluebloods} was wszystkich schwytali? Wydają się nieubłagani. Nie sądziłam, że potrafią się powstrzymać, gdy już uniosą haki.<page>Tę mokrą zbieraninę? A to różnie bywało. Niektóre łodzie wpadły im w łapy, bo prąd zniósł je w złą stronę. Innych rzeczywiście wzięto siłą, porwano bez litości prosto znad ciał przyjaciół. A paru ciemniejszych samo przyszło!<page>Dasz wiarę? Robaki z zatoki, co się łudziły, że same zostaną łupieżcami... skończone głupki. I patrz na nich teraz! Siedzą pod kluczem i harują jak cała reszta!
+FORT_INSPECT_BOARD|Rozejdźcie się szeroko i bierzcie! Nadszedł wielki dzień rozliczenia! Ostrzcie haki, naciągajcie liny, szykujcie okręty! Niech żaden skarb nie zostanie nieodkryty. Niech żaden prosty wodniak nie ukryje ani jednego łupu.<page>Wszystko jest nasze, prawem i hakiem! Bierzcie i bierzcie, aż okręty stękną, a nasza bandera zasieje strach w każdym zakątku tych mórz.<br>- W
+FORT_INSPECT_MAP|Postrzępione płótno z planem {Fortu Łupieżców=Scourer’s Fort}.
+FORT_MAP_GET_MSG|Mapa {Fortu Łupieżców=Scourer’s Fort}
+GALLEON_MAP_GET_MSG|Mapa Dauntilusa
+GALLEON_MAP_INSPECT|Mapa techniczna przedstawiająca wnętrze Dauntilusa.
+GOT_LIFEBLOOD_LURE|<hpage>Klejnot w środku tego wisiorka wygląda jak skrystalizowane Plasmium.<hpage>Zawieszony na wędce może przyciągać stworzenia przesiąknięte tą przeklętą substancją.
+GOT_LIFEBLOOD_LURE_NO_PLASMIUM|<hpage>Klejnot w środku tego wisiorka wygląda jak skrystalizowana {Krew Życia=Lifeblood}.<hpage>Zawieszony na wędce może przyciągać stworzenia przesiąknięte tą przeklętą substancją.
+HUNTER_FAN_HINT_MUCKMAGGOTS|Na górze, w błotnistych, brudnych bajorkach, Nuu widziała mnóstwo małych wiercipięt, co pływają i się ślimaczą.<page>One też muszą być w dzienniku, duża panienko! A zapisać je byłoby tak łatwo! Wystarczy wrzucić do ich wodnego domku jakieś wielkie bum i zaraz będzie mnóstwo pełzaczy do badania.
+HUNTER_FAN_HINT_SANDCENTIPEDE|W piaskach tych wielkich, olbrzymich schodów chowa się dużo kolczastych robali. Dziennik też nie może ich przegapić!<page>Wyglądają na same zęby i kości, ale pod spodem może być bardziej soczysta skórka i mięsko, słone i słodkie.<page>Ta spiczasta stal ich nie przebije, ale każde wielkie bum rozłupie im skorupy i zobaczymy, co jest w środku.
+INSPECT_FORT_CELL_LOCK|Zardzewiały żelazny zamek z szeroką dziurką od klucza.
+KELP_CAVES_CAPTAIN_LOG|Okręt uwięziony, zaklinowany przez nagły prąd. Połowa załogi zginęła przy pierwszym zderzeniu. Kadłub nie do uratowania.<page>Czy te morza bronią nam celu? Czy sięgnęliśmy po nagrodę zbyt wielką dla śmiertelnych robaków?<page>Woda opadła, można było się trochę rozejrzeć. Wysłano dwie grupy z rozkazem znalezienia drogi na powierzchnię.<page>Żadna nie dała znaku. Nie widziano nikogo. Zapasy topnieją.<page>Ci, którzy zostali, wyruszą ze mną. Jeśli istnieje droga ponad fale, znajdziemy ją. Musimy.<page>Ten skarb lśni w moich myślach, woła, płacze. Nawet te potężne morza nie przerwą naszych poszukiwań.
+KELP_CAVE_MAP|Pobieżna mapa {Zatopionych Głębi=Drowned Depths}.
+KELP_CAVE_SUB_TRACK_INSPECT|<hpage>Na tym pustym cokole spoczywał zapewne {Kamień Przewodni=Lodestone}, którego szukam. <hpage>Widać tu ślady jego zabrania i drogę, którą poszli uwięzieni łupieżcy, gdy opuszczali okręt. <hpage>Jeśli chcę go odzyskać, powinnam ruszyć tym tropem.
+KELP_FOREST|{Zatopione Głębie=Drowned Depths}
+KELP_MAP_GET_MSG|Mapa {Zatopionych Głębi=Drowned Depths}
+LAB_SCREEN_BOT|Pięćset przypływów od Przybycia.<br>Czujecie, jak w nas pulsuje... Plasmium... Zesłany nam cud.<br>Teraz, by nikt nie umarł i nikt nie zamilkł... Musi narodzić się źródło...<page>Dziewięćset przypływów od Przybycia.<br>ŹRÓDŁO! Pulsuje... ŻYCIE... Rośnie... gdzie inni zawiedli...<br>Dla wszystkich robaków!... ŹRÓDŁO... by ocalić nasze MORZA!
+LAB_SCREEN_MID|Dziewięćdziesiąt przypływów od Przybycia.<br>My także zaczęliśmy odczuwać zmiany, choć wchłaniamy je tylko z otoczenia. Bóle słabną. Sztywne skorupy się rozluźniają. Wszyscy pracują dłużej i bez znużenia.<br>To może być moja odpowiedź! Lecz musimy pójść o wiele dalej...<page>Dwieście przypływów od Przybycia.<br>Do dworu dostarczono dwanaście fiolek niefiltrowanego wyciągu, by ją ocalić, lecz skorupa dziecka nie zareagowała. Co przeoczyliśmy? Jaki kluczowy element nam umyka?<page>Dwieście czterdzieści przypływów od Przybycia.<br>Zawiedliśmy ją... Lecz nie zawiedziemy pozostałych. Odpowiedź jest tutaj. Wszyscy ją czuliśmy. Prace muszą przyspieszyć, bez ustanku, aż ta substancja uleczy wszystkich...
+LAB_SCREEN_SUMMIT|Dwanaście przypływów od Przybycia.<br>Poruszyło się! A więc wciąż żyje, tak jak przypuszczałem od początku.<br>Nie wydziela ciepła i nie może ruszyć skorupą, lecz da się w nim wykryć puls życia.<page>Trzynaście przypływów od Przybycia.<br>Krosty na jego skorupie żywo pulsują. Pobudzone, sączą gęstą, świecącą substancję.<br>Moja ciekawość została rozbudzona. Być może także nadzieja.<page>Czternaście przypływów od Przybycia.<br>Niezbędny sprzęt zniesiono do dolnych komnat pod wyspą. Tam będziemy kontynuować nasze wielkie dzieło.
+LAB_SCREEN_TOP|Czterdzieści przypływów od Przybycia.<br>Leczone stworzenia promienieją zdrowiem. Ich skorupy szybko goją się po każdej ranie, jaką im zadajemy.<page>Sześćdziesiąt przypływów od Przybycia.<br>Trzy zespoły wysłano daleko, by badały substancję z dala od fal. W każdym najbystrzejsze z naszych umysłów. Dokonają przełomowych odkryć, których odmawiają nam te mokre ściany.
+LIGHTNING_BULB_FINISH|<hpage>Ta żelazna bańka musiała chronić łódź wędkarzy, gdy stali przy smaganej burzami wyspie. Zrobię z niej dobry użytek.
+LIGHTNING_BULB_INSPECT|<hpage>Robak znad {Słonej Skorupy=Salty Shell} prosił, by ktoś pomógł jego druhom.<hpage>Niestety, mogłam pomóc im tylko w jeden sposób: uciszyć ich skorupy cięciem. Nawiedzona nić Pharloom dawno już oplotła te smutne robaki.<hpage>Ten ocean może i jest rozległy, lecz nici monarchini bez trudu sięgnęły przez całą jego długość...
+MANSION_ATTENDANT_COMPLETE|Wszystkie! Każdy poddany na widoku. Tablice pełne. Przybłędo, dokonałaś niemożliwego. Nikt by w to nie uwierzył, a ja najmniej. <page>Łowcom z naszej zatoki trudno byłoby stanąć obok ciebie. Zaiste, dorównałaś w tym nawet potężnym Zyke’om i swoją służbą uczciłaś ich pamięć.<hpage>Muszę powtórzyć, panie, że nie rozumiem, jaką wartość ma wieszanie robaków na tych tablicach, i być może nigdy nie zrozumiem.<hpage>Ale samo łowienie, zarzucanie i skupione czekanie, ruchy wciąż powtarzane i doskonalone... Ten urok pojmuję.<page>Może więc to wystarczy. Nie rozumiesz Zyke’ów, ale służyłaś im równie dobrze jak ich najwierniejsi słudzy. Te tablice i te robaki... Do tego smutnego, przemokłego domu wróciła godność.<page>Za tak ogromną pracę mam już tylko jeden, ostatni dar: ten kuty emblemat, znak twojego trudu. To wzór Zyke’ów, dawany nielicznym. Mówi, że jesteś wędkarką tak wielką, że inni będą patrzeć na ciebie z podziwem.
+MANSION_ATTENDANT_COMPLETE_REPEAT|Patrz, patrz! Tylu przyjaciół i poddanych, nareszcie razem, i wszyscy chcą, by ich widziano i znano! <page>Niestety, nie mam już wspanialszych nagród, ale wciąż dam ci parę paciorków za każdą zdobycz. Potężni Zyke’owie na pewno by sobie tego życzyli!
+MANSION_ATTENDANT_KEY|Przybłędo! Nie śmiałem marzyć, że pod dachem tego wspaniałego domu zbierze się w szeregu aż tylu poddanych. <page>Okazałaś się sługą tak wiernym, jakiego Zyke’owie mogliby sobie życzyć.<hpage>Pomogłam, tak jak prosiłeś, panie, ale nie bierz tego za zwykłą służbę. To wciąż uczciwa wymiana i próba opanowania nowej dla mnie sztuki.<page>Mimo wszystko! Twój trud jest doceniony i muszę dać ci dar innego rodzaju.<page>Tym razem nagrodą nie jest pospolity sprzęt. Daję ci wstęp do komnaty, która jest sercem tego domu. Oczywiście nie ma tam już żadnych robaków, ale możesz nasycić się gęstymi wspomnieniami, które zostały. <page>To miejsce posępne, lecz znalazłem w nim wiele pociechy, bo tam Zyke’owie po raz ostatni stanęli razem jako rodzina, nim odeszli po śmierć.
+MANSION_ATTENDANT_KEY_AFTER|<hpage>Byłam w wielkiej sypialni na górze. Jest taka, jak mówiłeś: spowita smutkiem.<hpage>Jeśli umiesz czerpać stamtąd pociechę, cieszę się, wiedz jednak, że ja tak nie potrafię. Ból zbyt głęboko wsiąkł w ten dom.<page>To żaden wstyd, przybłędo. Choć Zyke’owie byli szlachetni i godni chwały, pozostał po nich tylko ten ból. 
+MANSION_ATTENDANT_LURE|Spójrz na nich wszystkich, przybłędo! Zwykła przynęta, a jaki pokaz umiejętności! Kolekcja tak wielka, dokładnie jak chcieliby Zyke’owie. <page>Najwyższa pora poszerzyć twoje łowiska, a właśnie znalazłem do tego odpowiedni sprzęt. <page>Weź tę {Przynętę Lawową=Lava Lure}. Ciężka, zbudowana w konkretnym celu. W wodzie nie zadziała, ale dzięki osłonie utrzyma się na płonących jeziorach u podstawy Pharloom. <page>W tych ognistych sadzawkach czekają stworzenia! Twarde robaki, stworzone do największego żaru. Zaczep przynętę na wędce, a szybko zwabisz te, których szukasz.
+MANSION_ATTENDANT_MEET|Co, co! Na wędki i kołowrotki! Nie wypada niepokoić podwójnie wiernego sługi wielkiego domu Zyke’ów.<hpage>Z całym szacunkiem, panie, wygląda na to, że jesteś jedynym mieszkańcem tego dworu, a jego świetność mocno przygasła albo całkiem przepadła. Opowiesz mi o tym domu i o tych, którym służysz?<page>Nie wiesz nic o Zyke’ach? Zupełnie nic?! Czyżby ich wielkość aż tak zmalała?<hpage>Nie pochodzę z tych mórz, panie. Wybacz, że nie znam ich obyczajów ani władców.<page>Ależ to legendy! Najlepsi z nas, wielcy strażnicy fal. Nawet lśniąca {Cytadela=Citadel} wiedziała, że trzeba szanować ich panowanie. Kto w całym Pharloom mógłby zapomnieć Zyke’ów?<hpage>Kimkolwiek byli, najwyraźniej już nie rządzą. Coś poważnego doprowadziło do ich upadku. Wiesz, co to było?<page>Co, tak! To też wiadomo! I my, ich ulubieni poddani, odczuliśmy to najmocniej. Zabrała ich żałoba, strata nie do udźwignięcia. <page>Zyke’owie rozeszli się po morzach, każdy osobno, by rozmyślać, a potem umrzeć. Nie ma wstydu w takim końcu. Lecz jakiż smutek został nam, którzy musimy żyć bez nich.<page>Teraz ten dom mieści już tylko wspomnienia, a z twoich słów wynika, że wielu mogło zapomnieć nawet samo imię rodu Zyke...
+MANSION_ATTENDANT_REPEAT|Kolejne robaki czekają, aż je znajdziesz, przybłędo. Wróć, gdy sieć zrobi się ciężka, a obejrzymy świeży połów.<page>Jeśli przyniesiesz dość nowych poddanych, może znajdą się i dalsze dary. Niektóre mogą nawet pomóc ci w łowieniu, choć najpierw muszę je odszukać w tym składzie za mną...
+MANSION_ATTENDANT_ROD_ACCEPT|A ha! Brawo, wspaniały robaku! Gdyby Zyke’owie mogli nas teraz widzieć. Oto cześć dla rodu!<hpage>Obiecałam ci to, ale do takiego zadania potrzebny jest odpowiedni sprzęt. Możesz mi go dać?<page>Nie masz żadnego sprzętu? Co, co?! W życiu nie słyszałem takich bzdur! Skąd się tu wzięłaś, żeby chodzić po tych wodach z pustymi rękami?<hpage>Mam wiele powodów, by podróżować bez bagażu, panie, a ten skład wygląda na dobrze zaopatrzony. Jeśli nie możesz użyczyć mi narzędzi, obietnica pozostanie niespełniona. <page>Grr! Dobrze. Niech będzie! Wiedz, że ten wielki dom wciąż potrafi obdarowywać!<page>Najpierw weź własną wędkę. To proste narzędzie, a nić musisz dać swoją. Jak jej używać, widać na pierwszy rzut oka, nie muszę chyba tłumaczyć.
+MANSION_ATTENDANT_ROD_ACCEPT2|<page>Oczywiście potrzebujesz też przynęty. Mogę ci dać taką prostą. Położona na wodzie zwabi większość zwykłych robaków, choć jak zawsze trzeba trochę cierpliwości.
+MANSION_ATTENDANT_ROD_ACCEPT3|<page>I wreszcie coś, w czym poniesiesz zdobycz. Ta mocna sieć pomieści mnóstwo wodnych piękności. Znajdź robaki, napełnij ją i wróć do mnie, a razem ocenimy twój trud.
+MANSION_ATTENDANT_ROD_DECLINE|Fuj! Rozkapryszony krewik! Skoro nie widzisz wartości w tym wielkim zadaniu, to idź się utopić. Ta kraina nie będzie płakać po kimś tak nieuprzejmym.
+MANSION_ATTENDANT_ROD_END|<hpage>Tak jak obiecałam, panie, dostarczyłam wszystkie robaki, o które prosiłeś. Teraz oczekuję uczciwej nagrody.<hpage>Przyznam, że zadanie okazało się mniej spokojne, niż sądziłam. Jest coś porywającego w zwijaniu nici i mały dreszcz, gdy odkrywa się, co na niej wisi.<page>To właśnie to, przybyszko! Poczułaś tę fascynację. Nie trzeba na nią długo czekać, prawda? Łowienie każdego w końcu łapie na haczyk. <page>Ale zaraz! Co, co! To nie czas na rozważania. Masz rację! To zbyt doniosła chwila. Moje życzenie! Poddani sprowadzeni! Razem ich poznamy, dla Zyke’ów, których już nie ma, i dla odzyskanego szacunku.
+MANSION_ATTENDANT_ROD_END_PT2|Zaczekaj! Nie odchodź jeszcze, bo tę świeżą fascynację można karmić dalej i dalej.<page>Zostało wiele innych gatunków, które czekają, aż twoja przynęta wezwie je na powierzchnię, by można im było okazać szacunek.<page>A jeśli przykład Zyke’ów ci nie wystarcza, to wiedz, że za każdą dostarczoną zdobycz wciąż będę płacić różańcami.<page>Pieniądz to prostacka zachęta, owszem, ale ten dom wiele ich zgromadził, a te drobne ofiary są niczym wobec pożytku z twojej pracy.<page>Zaczekaj chwilę, a przygotuję tablice dla wszystkich pozostałych poddanych, których niewątpliwie odkryjesz!
+MANSION_ATTENDANT_ROD_END_PT3|<hpage>Te puste tablice zapowiadają ogromną liczbę robaków, panie. Kilka może znajdę, ale bez pomocy i rady pewnie nigdy nie trafię na wszystkie.<page>Może i nie! Lecz i tu wspiera nas łaska Zyke’ów. Choć odeszli, zostawili wiele wspaniałych pism, a ja czytałem je niezliczone razy i znam na pamięć niemal każde szlachetne słowo. <page>W swoich tekstach zostawili wskazówki, gdzie szukać ich poddanych. Tobie, bo godnie służysz sprawie, powtórzę te słowa.<page>Doceń ten dar, przybłędo! Jest cenniejszy nawet od medalionu, który dostałaś. Możesz usłyszeć wiedzę Zyke’ów jak nową, po tak długim czasie.
+MANSION_ATTENDANT_ROD_FISH|No proszę, przybłędo! Widzę, że wracasz i dźwigasz jakieś robaki!<page>Zajrzyjmy razem do tej twojej sieci i zobaczmy, co się złapało, dobrze?
+MANSION_ATTENDANT_ROD_OFFER|Co znowu, przybłędo?! Skoro dalej zawracasz mi głowę, to może poruszył cię bezinteresowny przykład Zyke’ów?<page>Musisz wiedzieć, że można pójść w ich ślady, a nawet przywrócić panowanie tego niegdyś wielkiego domu! <hpage>Umarli nie mogą nami rządzić, panie. Wyjaśnij szybko, czego chcesz, bo nie mam wiele czasu na słuchanie majaków.<page>Odeszli, bez wątpienia! Ale ich przykład, opiekę i szacunek, możemy powtórzyć! Dla tego domu odzyskamy utraconą godność!<page>Kto chce panować nad wodami Pharloom, musi znać je w pełni, tak jak niegdyś Zyke’owie. W mokrych głębinach kryje się tak wiele stworzeń, które czekają, by je odnaleźć i otoczyć łaską, a wszystkie są pod naszą opieką! <page>Razem damy radę, przybłędo. Z każdego gatunku wodnych mieszkańców trzeba sprowadzić jednego. Nicią i hakiem poznamy wszystkich poddanych.<hpage>Przyznam, że nie w pełni rozumiem, jak zbieranie tych stworzeń ma przywrócić chwałę, której szukasz, ale ten dom wydaje się pełen starych skarbów. Jeśli odwdzięczysz mi się w inny sposób, może obiecam spełnić twoje życzenie.<page>Bezczelność! Małe umysły myślą tylko o małych nagrodach! Dobrze, mogę dać parę drobiazgów, ale tu chodzi o chwałę, i to o chwałę jeszcze większą, która czeka na powrót. <page>Potężnych Zyke’ów może już nie ma, ale ich szlachetny duch wciąż może trwać dłużej niż ich panowanie! Musisz tylko spełnić to życzenie.
+MANSION_ATTENDANT_ROD_REOFFER|Bez swoich strażników te fale marnieją. Łupieżcy grabią i palą. Wodom Pharloom trzeba przywrócić szacunek!<page>Potężnych Zyke’ów może już nie ma, ale ich szlachetny duch wciąż może trwać dłużej niż ich panowanie! Trzeba tylko odnaleźć ich poddanych! <page>Obiecaj mi to, przybłędo! Błagam cię. Pomyśl o chwale, jaka cię czeka!
+MANSION_ATTENDANT_ROD_REPEAT|<hpage>Czekaj na mnie, panie, a wkrótce przyniosę robaki, których pragniesz.<page>Tak! Obietnica padła! Nikt nie śmiałby złamać tak poważnego słowa. Przygotuję te komnaty i będę cierpliwie czekać, do czasu.<page>Wiedz, że proszę tylko o niewielką część wszystkich wodnych mieszkańców. Zabierz się do tego z zapałem, a szybko nałapiesz dosyć. Na twojej wędce niebawem odżyje chwała tego domu! 
+MANSION_ATTENDANT_ROD_REWARD|A, tak! Dar. Nagroda, której tak ochoczo żądasz. Dostaniesz ją, choć samo osiągnięcie i zdobyte umiejętności powinny ci wystarczyć!<page>Weź swoje paciorki i ten niegdyś ukochany medalion. Zyke’om już się nie przyda. Są na to zbyt martwi. Ale może wspomnienie, które kryje, natchnie teraz ciebie?
+MANSION_ATTENDANT_SONG_01|Wszystko, co w toni się kryje...
+MANSION_ATTENDANT_SONG_02|Czego nasz szpon nie dobyje...
+MANSION_ATTENDANT_SONG_03|Jak nas przed laty uczono...
+MANSION_ATTENDANT_SONG_04|Wszystko sprowadzić zlecono...
+MANSION_ATTENDANT_SONG_05|Kto wędkę zarzuci cierpliwie...
+MANSION_ATTENDANT_SONG_06|Dom ten uleczy prawdziwie...
+MANSION_BASEMENT_FIRST_LAB|Dwadzieścia przypływów od Odkrycia.<br>To małe stworzenie wykazuje ślady dawno poszukiwanych właściwości. Żadna nie jest wrodzona. Zostały mu wszczepione, dokładnie tak, jak pragnąłem.<page>Dwadzieścia pięć przypływów od Odkrycia.<br>Wędkarze mówią, że widzieli źródło, głęboko w dole, stworzenie niemożliwych rozmiarów.<page>Czy da się na nie zapolować? Czy da się je przywołać?... Czy ona może zostać ocalona?
+MANSION_ENTRANCE_PLAQUE|Witaj, sługo morza, w posiadłości rodu Zyke.<page>Oby te fale wiecznie kwitły pod naszą strażą.
+MAPPER_BAY|<hpage>Shakro, jeśli szukasz wytchnienia od tych chorych bagien, odkryłam rozległe morze za pobliską bramą.<hpage>Słone powietrze tego bezkresu ostro szczypie, ale nawet to miła odmiana po tutejszym smrodzie.<page>Harag! Ciekawe to odkrycie, Dziecię Dzierżące {Igłę=Needle}. Kiedy indziej ruszyłabym tą drogą, ale w tych zgniłych jaskiniach jest teraz pełno śladów mojego mistrza.<page>Nie mogę odejść, póki ich dokładnie nie przeszukam.
+MAPPER_ITEM_MAP_BAYTOWN_DESC|Jak planujesz zwiedzać okolicę, przydadzą ci się mapy. Na tej masz miasteczko i jaskinie obok.
+MAPPER_ITEM_MAP_BAYTOWN_NAME|Mapa {Zatoki Pharloom=Pharloom Bay}
+MAPPER_ITEM_MAP_UNDERSEA_DESC|Chcesz wypłynąć na fale? To najlepiej kup te wszystkie mniejsze bazgroły. Jest tu cała masa wysp {Podmorza=Undersea}, narysowanych tak, jak je znamy my, wodniaki.
+MAPPER_ITEM_MAP_UNDERSEA_NAME|Mapy wysp
+MAP_KEY_BOAT|{Przewoźniczka=Boatbug}
+MAP_KEY_SUB|{Falopływ=Seaswimmer}
+NEW_REELBUG_CAUGHT|Złowiono nowy okaz
+PIRATES_WAY_HORNET_FIRST|<hpage>To pismo zdaje się wskazywać drogę do gniazda łupieżców. Jeśli chcę odzyskać skradzioną skorupę, powinnam trzymać się tych wskazówek.
+PIRATES_WAY_NOTE|Kto chce dołączyć do naszych łupów, temu drogę wydzwonią cztery dzwony.<page>Dwa uderzenia ponad wyspą bliżej lądu.<br>Trzy przy najwyższej z muszli.<page>Jedno ostre w gnieździe kolczastych skorup.<br>Ostatni zew na skraju, gdzie sól bije o brzeg.<page>By godni ujrzeli nasze światło nad mrocznym oceanem.
+PIRATE_BOSS_FINAL_INTRO|Nareszcie. Tak wielka moc... Odsłoń przede mną swą uśpioną siłę, byśmy wreszcie uwolnili te fale od przeklętego losu.<hpage>Ten blady odłamek... Patrzę na niego i znam jego naturę. Nie da ci ocalenia, którego szukasz. Nie może. To tylko okruch czegoś większego. Stoisz już tylko przed pustym jajem.<page>Nie, lądołazko! To kłamstwa pająka! Miażdżysz moje załogi, zatapiasz mój okręt, a teraz twoje podłe słowa chcą mi odebrać i to!<page>To nasza nadzieja... ostatnia, jaka została, ocalenie dla nas wszystkich, którzy tyle wycierpieliśmy na tym oceanie!<hpage>Wypłacz swój żal, jeśli musisz, panie, lecz wiedz, że ten odłamek to samo źródło smutku, naczynie, z którego wyszło nieszczęście twojej krainy.<page>Niestety, lądołazko, nie mogę się z tym pogodzić... Że nasze morza znów mogły być tak okrutne. Klątwa nad moją rodziną, klątwa nad tymi falami... To musi się skończyć. <page>Niech rozstrzygnie stal. Morza raz okazały ci łaskę, mała złodziejko. Niech teraz zdecydują, kto jest godzien ich ostatniej zdobyczy.
+PIRATE_BOSS_FINAL_OUTRO|<hpage>Koniec z łupieniem, robaku, a na tej smaganej deszczem skale nie ma skarbu wartego zabrania.<page>Huu... Huu... Twoje ostrze powiedziało to jasno, choć ta prawda była zbyt smutna, by spojrzeć jej w oczy...<page>...Powiedz mi, lądołazko, jeśli nie tutaj, to gdzie mamy szukać ratunku przed tym smutkiem, przed tą wielką zjawą, co nas zabiera?<hpage>Nie istnieje skarb, który oczyściłby tę krainę z choroby, robaku.<page>A więc nie było nadziei...<hpage>Jest nadzieja, robaku. Szukałeś jej tylko w złym miejscu.<hpage>Złóż ją we mnie. I oddaj mi z własnej woli całą siłę, jaka została w twojej skorupie.<hpage>Znam klątwę, która pęta te ziemie, i tylko ja mogę je z niej wyciąć. Twoja gasnąca siła mi w tym pomoże.<page>Ha! Ha!... Nie dajesz mi żadnego wyboru!... Po trzykroć dowiodłaś, że jesteś mistrzynią tych mórz. Takiej zwyciężczyni muszę ustąpić.<page>Zabierz ode mnie smutek, lądołazko. Niech w twoim ostrzu zapanuje nadzieja.
+PIRATE_BOSS_FINAL_OUTRO_ACT3|<hpage>Koniec z łupieniem, robaku, a na tej smaganej deszczem skale nie ma skarbu wartego zabrania.<page>Huu... Huu... Twoje ostrze powiedziało to jasno, choć ta prawda była zbyt smutna, by spojrzeć jej w oczy...<page>...Powiedz mi, lądołazko, jeśli nie tutaj, to gdzie mamy szukać ratunku przed tym smutkiem, przed tą wielką zjawą, co nas zabiera?<hpage>Nie istnieje skarb, który oczyściłby tę krainę z choroby, robaku.<page>A więc nie było nadziei...<hpage>Jest nadzieja, robaku. Szukałeś jej tylko w złym miejscu.<hpage>Złóż ją we mnie. I oddaj mi z własnej woli całą siłę, jaka została w twojej skorupie.<hpage>Dobrze znam klątwę, która pęta te ziemie. Przez mój własny błąd to ja mam teraz obowiązek ją zmyć. Twoja gasnąca siła mi w tym pomoże.<page>Ha! Ha!... Nie dajesz mi żadnego wyboru!... Po trzykroć dowiodłaś, że jesteś mistrzynią tych mórz. Takiej zwyciężczyni muszę ustąpić.<page>Zabierz ode mnie smutek, lądołazko. Niech w twoim ostrzu zapanuje nadzieja.
+PIRATE_INTRO_1|O wielkie i dzikie morza, znów obdarzyłyście swą wielką łaską nas, wieczne sługi.
+PIRATE_INTRO_2|Słuchajcie mnie dobrze, drodzy kompani! Wy, dzieci haka, szponu i krwi! Oto dar, który przyniosły nam przypływy! Ciało poległego ojca, odnalezione nareszcie, wraca na spoczynek między swoich.<page>To nie wszystko! Oto mała złodziejka z lądu, która rościła sobie niesłuszne prawo do naszego drogiego przodka. Zostanie naszą daniną, darem, który ukoi te gniewne fale.<hpage>Uwolnij mnie natychmiast, robaku, i oddaj skorupę, którą zdobyłam uczciwie. Nie wyjdziesz dobrze na tym, że zrobisz sobie ze mnie wroga.<page>Ech, moja droga. Bez grubiaństw. Nie wypada grozić, gdy wisi się na sznurze w tak żałosnym stanie.<page>Wybierz godną śmierć, złodziejko, i raduj się! Niech te złowrogie morza połkną cię prędko i nasycą się twoją ofiarą!
+PROMPT_BEDROOM_GATE|Ciężkie drzwi z misterną dziurką od klucza.
+REED_LINECASTER_TALK|Chcesz sobie trochę połowić, panno? Widzę, że masz odpowiedni sprzęt. <hpage>Tę wędkę? Mam ją od niedawna, ale wymaga tego samego co polowanie: długiego, skupionego czekania i nagłego, precyzyjnego ruchu.<hpage>Z czasem może opanuję tę sztukę.<page>I to się nazywa duch, panno! U nas uczy się głównie łowienia na długą szpilę, ale wędki takie jak twoja zawsze miały swoje miejsce, zwłaszcza u robaków, co wolą spokojniejszą robotę.
+RELIC_BONE_RECORD_BAY_FORT|Oblepiony solą pergamin, zapisany bazgrołami wędkarza.<br><br>“...sól tak mi wypaliła oczy, że nawet łupieżcy nie chcą mnie do załogi... to była moja ostatnia nadzieja, żeby posłać ci jakieś resztki. Uciekaj z zatoki, skorupko kochana... może to wielkie królestwo w głębi lądu z twoich bajek jest prawdziwe...”
+RELIC_PSALM_CYLINDER_BAY|Stara pieśń żeglarza, grana ku pamięci druhów, których zabrały fale.
+RELIC_SEAL_CHIT_MANSION_BASEMENT|Raport chirurga.<br><br>“Chore dziecko odrzuciło nasze święte zabiegi. Jej umysł i skorupa pozostają zamknięte w grzesznym milczeniu.<br><br>Obiekt uznany za nieczysty. {Jedwab=Silk} nie do odzyskania. Zarządzono uśmiercenie.”
+SETH_BAY_MEET|Przyjaciółko Hornet! Robaki z tego miasteczka mówiły o wybawczyni, która niedawno przybyła. Sądząc po opisie, spodziewałem się, że to ty.<hpage>Witaj nad tym morzem, Seth. To bez wątpienia niespokojne wody, ale znam twoje dawne wędrówki i jestem pewna, że przetrwasz ich niebezpieczeństwa.<page>Zaiste! Nie martw się. Moje ostrze jest ostre, a daleko się nie wybieram. Wezwał mnie tu sam ten widok, te kłębiące się fale, tak bezkresne i urzekające.<page>Skoro już je zobaczyłem, wkrótce ruszam z powrotem. Towarzystwo pcheł, w jaskiniach wysoko nad nami, jest miłe i ciepłe. Już czuję, że mnie wołają.<page>Na razie nacieszmy się oboje tą cichą chwilą i wszystkimi jej cudami, tu, na krańcu lądu.
+SETH_BAY_REPEAT|Nowe, nieoczekiwane widoki. Nowi przyjaciele. To królestwo wciąż dzieli się z nami swoim majestatem.<page>Doceń to, przyjaciółko Hornet. My, nieliczni wędrowcy, mamy doprawdy szczęście.
+SETH_FESTIVAL_RETURNED_FROM_BAY|<hpage>Witaj znowu, Seth. Ufam, że czas nad morzem w dole dobrze ci zrobił?<page>Niestety, to była krótka podróż, ale zdecydowanie warta tych niezapomnianych widoków i nowych wspomnień.<page>Na razie jednak moim domem jest ta trupa i póki te jaskinie trzęsą się z gniewu, nie zostawię pcheł samych na długo.
+SMEEBUG_FORT_CAPTAIN|<hpage>Widziałam, z jaką zawziętością działa twój kapitan. Co nim tak kieruje?<page>Nim? Chce tego samego co każdy robak, tyle że goni za tym poważniej niż inni.<page>Wolności, ot co. Przyjaciele i rodzina wiszą puści na niciach, skorupy powstają z martwych. Co to za życie, gdy dzieje się coś takiego? Kapitan szuka sposobu, żeby to przerwać.<hpage>Mówisz o klątwie Pharloom. W swojej podróży widziałam, jak odbierała rozum wielu.<page>Ano, {Nawiedzenie=Haunting}! My, wodniaki, lubimy myśleć, że nie dotyczy nas to, co tych z górnych jaskiń, ale siedzimy w tych samych sidłach. A nasz kapitan... jego rodzinę dotknęło gorzej niż większość.<page>To morze jest pełne starych reliktów i starych skarbów, tylko czekają na odkrycie. Może gdzieś na tych falach leży ocalenie, byleby nasz kapitan dostał je w szpony.<page>Jest w tym szlachetny cel, a przynajmniej był... Sam przyznam, że te długie poszukiwania ściągnęły na te morza niemało nieszczęść...
+SMEEBUG_FORT_GOTSEAFARER|Byłaś już u tej skorupy na górze, młoda? <hpage>Widziałam ją. Te szczątki... Tutejsi łupieżcy mieli rację, że się ich bali. <hpage>Mimo małych rozmiarów ten robak był kiedyś postrachem tych mórz i w zaciętości dorównałby waszemu kapitanowi.<page>Har! To dobrze, że już nie żyje! Nasz stary kapitan wystarczy tym wodom za cały postrach. Wolę nie myśleć, co by było, gdyby miał konkurencję.
+SMEEBUG_FORT_MEET_1|<hpage>Ty tam, co czaisz się w mroku. Pokaż się.
+SMEEBUG_FORT_MEET_2|Kto tam?! Kolejny marny robak, co szuka łaski u mistrza?
+SMEEBUG_FORT_MEET_3|<hpage>Jeśli twój mistrz tu jest, chcę się z nim widzieć, panie. Nasze poprzednie spotkanie przykro przerwano.<page>Arr! No to się spóźniłaś, młoda. Niedawno wrócił ze skarbem pod pachą, a zadowolony, jak nie był od wielu przypływów.<page>A teraz znowu go nie ma. Ruszył z powrotem na fale z takim wigorem, jaki rzadko u niego widuję.<hpage>Skoro nie twojego mistrza, to szukam pewnej ważnej skorupy, którą uznał za godną czci.<page>Skorupy? Ano, to właśnie ten skarb, co go przywiózł. Ten robak musiał kiedyś sporo znaczyć i nie tylko go czczono! Bano się go! Nawet ta tępa hałastra się bała.<page>Zobacz na własne oczy. Oddaj mu cześć, jak chcesz. Skorupa spoczywa tam na górze, a jeden gość więcej nie zaszkodzi, co?
+SMEEBUG_FORT_REPEAT|Uważaj tu na siebie, młoda. Ja może jestem miły, ale od razu widzę, żeś nie nasza, a inni nie będą dla ciebie tacy uprzejmi.
+SMEEBUG_FORT_TASK|<hpage>Wyglądasz na uczonego, stary robaku. W czym pomagasz tym łupieżcom? <page>Że co? Mówisz, że do walki się nie nadaję?... No, przykre, ale chyba prawda. Za stara już ta skorupa. Za sztywna. Koniec z wyprawami.<page>Ale co tam! I tak znaleźli mi zajęcie. Siedzę tu i myślę, ot co. Reszta jakoś się do tego nie garnie.<page>To ja muszę wymyślać, gdzie jeszcze szukać i łupić, jakie są nowe zdobycze i nowe nadzieje. Wszystko dla mistrza i tych jego nieskończonych, beznadziejnych łowów...
+SMEEBUG_LODESTONE_DEATH|<page>Har... Har... Nieźle mnie załatwił...<hpage>Więc mów szybko, stary robaku. Podaj miejsce, które wskazał kamień. Wciąż mogę wyprzedzić kapitana i zabrać skarb.<page>Ech... Ano... Uparta jesteś. {Skała Wylęgu=Hatchery Rock}, tak ją kiedyś zwano. Wysokie urwisko na samym końcu łańcucha poszarpanych wysp, daleko na otwartym morzu. <hpage>Flota kapitana na pewno już tam płynie, ale ich okręty są wielkie i powolne, a do poprawnego odczytania kamienia trzeba wprawy, której raczej nie mają...<page>Dobrze mówisz, młoda. Ty widzisz to jasno i ty ich dogonisz... Wiem to...<page>No, ruszaj. Zabierz skarb. Uwolnij te fale od szaleństwa mistrza, a mnie daj trochę pospać...
+SMEEBUG_LODESTONE_DECIPHERED|No i robota skończona. Jak słodko ten kamień nam śpiewa!<hpage>Twoje szpony mają imponującą wprawę. Niewielu znam, żywych czy martwych, którzy rozgryźliby tak stare urządzenie tak szybko.<page>Oj, przestań, dziewuszko! Ktoś taki jak ja ledwo zniesie takie wyszukane komplementy. Hi, hi!<hpage>Mówię tylko prawdę, panie. A teraz szybko, zdradź mi, gdzie jest ten skarb, bo czasu coraz mniej.
+SMEEBUG_LODESTONE_DECLINE|Nie oddasz go? Uważaj, dziewuszko! Nasz drogi {Grozoszpon=Dreadclaw} właśnie dlatego poszedł na dno, że tak zazdrośnie trzymał się swojego skarbu!
+SMEEBUG_LODESTONE_GIVE|Dzięki, dziewuszko. Cenne maleństwo z tego {Kamienia Przewodniego=Lodestone}, i jakie sprytne! Jak go cierpliwie poprosimy, zdradzi nam swoje sekrety i wreszcie się dowiemy, gdzie kryje się wielki skarb tego morza.<hpage>Zaczynaj więc, panie, ale bez przesadnej cierpliwości. Twój mistrz może tu wrócić w każdej chwili.<page>Ano, pewnie! Rozgość się, a ja zacznę go podważać...
+SMEEBUG_LODESTONE_PIRATEBOSS|<page=B>Meego! Ty zdradziecki karaluchu! Jak śmiesz podnosić na mnie szpon?<page=B>Szepczesz tu po ciemku i bratasz się z tą pełzającą złodziejką. Tak mi się odpłacasz za całą moją dobroć!<page=M>To nie tak, kapitanie! Nie widzisz tego? Ta pogoń odebrała ci rozum. Pogoń i strata, choćby bolała nie wiem jak.<page=M>Tyle grabieży, zabijania, niewolników, i końca nie widać. Obaj urodziliśmy się po to, by służyć falom. Mieliśmy trzymać je w spokoju. A tylko podsycamy ich gniew.<page=M>Cokolwiek wskazuje ten kamień, już ci nie pomoże. A jeśli ta młoda ukradnie to pierwsza, odda tym morzom przysługę.
+SMEEBUG_LODESTONE_PIRATEBOSS_FINAL|<page=B>Nareszcie! Szukaliśmy tak długo, w reliktach i ruinach, w opowieściach z przeszłości.<page=B>Ten kamień wyznacza cel! Wzywa mnie ostatni skarb oceanu i klątwa nad tymi falami może się wreszcie skończyć.<page=B>Żegnaj, złodziejko! Długo miałaś szczęście, ale tu się kończy. Morza nie są już po twojej stronie.
+SMEEBUG_LODESTONE_REQUEST|Aaach, przynosisz ze sobą ostrą woń głębin, dziewuszko! Masz więc {Kamień Przewodni=Lodestone}?<hpage>Mam. Zeszłam do zatopionego okrętu i wyrwałam go ze szponów martwego kapitana.<hpage>Smutny los spotkał jego i załogę. Wszyscy uwięzieni i skończyli pod falami...<page>Smutny? Ano! Na tym oceanie na każdego czeka smutek, czy to nad wodą, czy pod nią...<page>Ale co tam! Przynajmniej stary {Grozoszpon=Dreadclaw} dał nam pożegnalny prezent! Rzuć mi Kamień w szpony, a zaczniemy wydłubywać z niego sekrety.
+SMEEBUG_LODESTONE_REQUEST_AGAIN|Nie marudźmy, dziewuszko! Rzuć mi w szpony Kamień starego kapitana, a zacznę wydłubywać z niego sekrety.
+SMEEBUG_QUEST_ACCEPT|<hpage>To, co proponujesz, wodniaku, wydaje się bardzo ryzykowne, przynajmniej dla twojej skorupy. Jeśli znasz drogę do skarbu, rozważę to, choć moje inne zadania mogą okazać się pilniejsze.<page>Ano! Każda pomoc się przyda, a nawet jest konieczna, bo te nogi nie zaniosą mnie tam, gdzie trzeba będzie nurkować.<page>Wszystko jest tutaj, widzisz, w starej relacji, którą niedawno odkopałem. Tylko nie samo miejsce skarbu! To opowieść o okrutnym łupieżcy {Grozoszponie=Dreadclawie} i jego załodze. <page>Zwój mówi, że mieli na okręcie takie urządzenie, {Kamień Przewodni=Lodestone}, które wskazywało prosto na skarb. Mieliby go w szponach, gdyby wzburzone morze nie wepchnęło ich głęboko w skały.<page>Pod tymi falami jest pełno jaskiń, rozumiesz. Dla okrętu to wielkie ryzyko, że ugrzęźnie, ale dla nas szczęśliwy traf! Wystarczy podpłynąć przy dobrym przypływie, a da się tam bezpiecznie rozejrzeć.<page>Wskażę ci miejsce, gdzie zatonęli, na tyle dokładnie, na ile mówi ta relacja. Znajdź ich okręt, a zaraz znajdziesz i kamień.
+SMEEBUG_QUEST_ALREADY_ACCEPTED|<hpage>Zabrałam twoje życzenie ze ściany w zatoce, stary robaku. Dziwi mnie, że masz odwagę proponować taki sojusz. Twój kapitan nie byłby łaskawy dla zdrajcy.<page>Ano, młoda. Czułem, że nie mogę już dłużej czekać, rozumiesz? Doszły nas wieści, że kapitan splądrował miasteczko w zatoce i że śmiało mu się postawiłaś.<page>Nasz kapitan... Nie zawsze taki był, choć pewnie trudno w to uwierzyć. Zaczynał szlachetnie. Chciał tylko znaleźć coś, co ocali nas przed takim samym smutkiem, jaki spotkał jego.<page>Teraz zrobił się nienasycony. Pewnie słyszałaś o tym nowym skarbie, za którym węszy? No, od tego zupełnie już stracił rozum.<page>Ale ty przynajmniej masz dość hartu, żeby mu się postawić. Ten skarb, którego szuka... Co ty na to, żebyśmy znaleźli go pierwsi, a potem bierz go i uciekaj! Jak najdalej stąd.<page>Jeśli jest tak potężny, jak wszyscy mówią, to na pewno i tobie się przyda. A gdy kapitan nie będzie miał już po co wyciągać szponów, może to szaleństwo wreszcie z niego ujdzie.<hpage>To wydaje się bardzo ryzykowne, wodniaku, przynajmniej dla twojej skorupy. Jeśli znasz drogę do skarbu, rozważę to, choć moje inne zadania mogą okazać się pilniejsze.<page>Ano! Każda pomoc się przyda, a nawet jest konieczna, bo te nogi nie zaniosą mnie tam, gdzie trzeba będzie nurkować.<page>Wszystko jest tutaj, w starej relacji, którą niedawno odkopałem. Tylko nie samo miejsce skarbu! To opowieść o okrutnym łupieżcy {Grozoszponie=Dreadclawie} i jego załodze. <page>Zwój mówi, że mieli na okręcie takie urządzenie, {Kamień Przewodni=Lodestone}, które wskazywało prosto na skarb. Mieliby go w szponach, gdyby wzburzone morze nie wepchnęło ich głęboko w skały.<page>Pod tymi falami jest pełno jaskiń, rozumiesz. Dla okrętu to wielkie ryzyko, że ugrzęźnie, ale dla nas szczęśliwy traf! Wystarczy podpłynąć przy dobrym przypływie, a da się tam bezpiecznie rozejrzeć.<page>Wskażę ci miejsce, gdzie zatonęli, na tyle dokładnie, na ile mówi ta relacja. Znajdź ich okręt, a zaraz znajdziesz i kamień.
+SMEEBUG_QUEST_DECLINE|<hpage>Dostrzegam zagrożenie i ten relikt interesuje także mnie, ale nie mogę się teraz podjąć takiego zadania.<page> Arr... To żaden wstyd. Lepiej nie robić sobie wroga z naszego kapitana, jak się nie jest na to w pełni gotowym.
+SMEEBUG_QUEST_OFFER|<hpage>Natknęłam się na twojego kapitana i jego załogi, gdy plądrowali miasteczko w zatoce. Odparłam go, ale to chyba tylko umocniło go w przekonaniach. <hpage>Z czasem wróci jeszcze śmielszy, a mnie nie będzie na miejscu, by ratować skorupy tamtejszych biednych robaków.<page>Ano, młoda... Źle się dzieje, co? Nie zawsze taki był, choć pewnie trudno w to uwierzyć. Zaczynał szlachetnie. Chciał tylko znaleźć coś, co ocali nas przed takim samym smutkiem, jaki dręczy jego.<page>Teraz zrobił się nienasycony. Pewnie słyszałaś o tym nowym skarbie, za którym węszy? No, od tego zupełnie już stracił rozum.<hpage>Ciebie też chyba martwi droga, którą obrał, stary robaku... Czy wystąpisz przeciw niemu?<page>Ano, może i tak, młoda! Przynajmniej trochę, a ty masz dość hartu, żeby stanąć ze mną. Ten skarb, którego szuka... Co ty na to, żebyśmy znaleźli go pierwsi, a potem bierz go i uciekaj! Jak najdalej stąd.<page>Jeśli jest tak potężny, jak wszyscy mówią, to na pewno i tobie się przyda. A gdy kapitan nie będzie miał już po co wyciągać szponów, może to szaleństwo wreszcie z niego ujdzie.
+SMEEBUG_QUEST_REOFFER|To jak, młoda? Znowu myślisz o tym skarbie?<page>Mogę ci pomóc go zdobyć. Dla ciebie trochę mocy, a dla kapitana szansa, żeby ochłonął z szaleństwa?
+SMEEBUG_QUEST_REPEAT|Powodzenia tam na dole, młoda. Podobno są tam piękne widoki, ale i niejedna zgroza czeka.<page>Znajdź jak najszybciej {Kamień Przewodni=Lodestone} i przynieś go tutaj, a zaraz będziesz trzymać ten skarb.
+SMEEBUG_SONG_01|Byliśmy kiedyś strażnikami...
+SMEEBUG_SONG_02|Gdy świeży był przypływ, a wiatr młody...
+SMEEBUG_SONG_03|Strażnicy morza, opiekunowie...
+SMEEBUG_SONG_04|Szlachetny ród, sami giganci!
+SMEEBUG_SONG_05|O, znaleźć znów naszą drogę!
+SMEEBUG_SONG_06|Zgubieni... och, tak zgubieni!
+SUB_NOTRAVEL_ARMADA|<hpage>Sama wybrałam ten kurs. Nie odpłynę, dopóki skarb {Skały Wylęgu=Hatchery Rock} nie znajdzie się w moich szponach.
+TAVERN_BARTENDER_CAPTAIN_DEFEATED|Szybko doszły nas wieści, lądołazko. Wszyscy tu słyszeliśmy o twoim pościgu za flotą {Błękitnokrwistych=Bluebloods} i o końcu ich kapitana.<page>Żeby jeden robak tyle zdziałał... Aż się zaczyna myśleć, co samemu się zrobiło albo raczej czego nie, jeśli wiesz, o czym mówię...<page>Bardzo się cieszymy, że trafiłaś na nasze wody, i wiedz, że zawsze jesteś tu mile widziana.
+TAVERN_BARTENDER_CAPTAIN_DEFEATED_REPEAT|{Słona Skorupa=Salty Shell} zawsze stoi dla ciebie otworem, lądołazko. Może nalać ci coś do picia?
+TAVERN_BARTENDER_DRANK|Oby te morza były dla ciebie spokojne, panno. 
+TAVERN_BARTENDER_GULL_ATTACK|Aaargh! Ta wielka, żółciowa bestia jest na zewnątrz i chce mi zburzyć biedną karczmę! Lądołazko, wejdź na górę i przegoń ją, zanim nas wszystkich pogrzebie!
+TAVERN_BARTENDER_GULL_LOCATION|Lądołazko! Słychać było, jak stary Abersham skrzeczy i wyje. Chyba mu porządnie przyłożyłaś!<hpage>Udało mi się go odpędzić, choć podejrzewam, że z czasem wróci. Dziwi mnie, że to stworzenie może urosnąć tak wielkie.<page>Ano, wielkie z niego bydlę i wiecznie głodne. Mówią, że raz zatopił łódź świętych robaków, połknął wszystkich, a morze przeklęło go za chciwość.<page>Prawdziwe utrapienie dla nas, biednych wodniaków. Widziałaś moje życzenie na ścianie w zatoce, co, lądołazko? Dokończysz robotę i raz na zawsze położysz kres tej bestii?<hpage>Może nadarzy się okazja, ale nie wiem, dokąd uciekła. Wiesz, gdzie ma gniazdo, karczmarzu?<page>A pewnie, że tak. Przy klifach, które graniczą z górnymi jaskiniami, z wody sterczy rząd wielkich kamiennych filarów. Abersham odpoczywa na ich szczycie między ucztami.<page>Na jego grzędę trzeba się trochę wspiąć i nie będzie zachwycony gośćmi, ale widzę, że masz w sobie dość soli, żeby powalić go raz na zawsze, lądołazko!
+TAVERN_BARTENDER_HANDIN_ REQUEST|Aaa, zrobione, lądołazko? Po Abershamie? Założę się, że masz po nim coś do pokazania!
+TAVERN_BARTENDER_HANDIN_ REQUEST_REPEAT|No już, pokaż ten drobiazg po starym Abershamie. Wiem, że sprawiłaś lanie tej marudnej bestii!
+TAVERN_BARTENDER_HANDIN_ACCEPT|<hpage>Bestia walczyła zaciekle i w sposób wyjątkowo obrzydliwy, ale oto dowód, że nie żyje.<page>Arr, patrzcie państwo! Poznaję to piękne upierzenie... zmarnowane na takiego brutala! Dzięki, że skończyłaś z tym wielkim, brudnym żarłokiem, lądołazko. <page>Goście odpoczną teraz o wiele lepiej, bez tego łomotu i wrzasków. Chyba zacznę brać od nich parę różańców więcej za podniesiony standard...
+TAVERN_BARTENDER_HANDIN_REFUSE|Hmm, coś przede mną ukrywasz. Nie ma się co tak krygować, lądołazko!
+TAVERN_BARTENDER_HANDIN_REWARD|A, i nie myśl, że nie pamiętam o nagrodzie. Bierz ją z dumą, poradziłaś sobie jak prawdziwy mieszkaniec mórz z dawnych czasów!
+TAVERN_BARTENDER_MEET|Uuugh... lądołazka. Dawno nie widzieliśmy tu nikogo takiego, a tym bardziej nie obsługiwali. Myśleliśmy, że wszystkie stare przejścia się zamknęły.<hpage>Jedna droga wciąż istniała, ale zejście okazało się niebezpieczne. Pewnie niewielu z sąsiednich krain będzie miało szczęście ujrzeć te morza.<page>Czyli tylko ty? No, i tak cię witamy. Zaszyj się tu z resztą. Tylko nie próbuj nikogo zagadywać. Te smutne krewiki chcą ciszy i niczego więcej.
+TAVERN_BARTENDER_REPEAT|Lura tu cienka, ale tylko tyle zostało. Nic lepszego nie podamy. To co, nalać ci skorupkę?
+TAVERN_BARTENDER_TALK1|Ci {Błękitnokrwiści=Bluebloods} i ich łupienie zasiali nam strach głęboko w skorupach. To tylko kwestia czasu, aż zainteresują się i nami. <page>To co, może nacieszymy się tą chwilą spokoju, jak się da, lądołazko?<page>Lura tu cienka, ale tylko tyle zostało. Nic lepszego nie podamy. To co, nalać ci skorupkę?
+TAVERN_BARTENDER_TALK_AIRSHIP|Peep z góry opowiada, że powietrzna skorupa łupieżców rozbiła się na którejś z pobliskich wysp. <page>Jeśli to prawda, to mamy wszyscy jeszcze więcej szczęścia. {Błękitnokrwistym=Bluebloods} rzadko coś szło nie tak. A teraz, dzięki tobie, idzie im tak bez przerwy!<hpage>Ten wrak może być wart zbadania. Jeśli wieźli jakiś skarb, chętnie go sobie wezmę.<hpage>Dziękuję za wiadomość, karczmarzu. Porozmawiam z Peepem, jeśli postanowię tam popłynąć.
+TAVERN_BARTENDER_TALK_BLUE|<hpage>Karczmarzu, co wiesz o burzowej wyspie, Gamordze? Słyszałam, że da się tam dostać i że ty albo twoi goście możecie mi w tym pomóc.<page>Skarbów szukasz? I nie boisz się dla nich ryzykować? To masz w sobie duszę łupieżcy.<page>Ja niestety ci nie pomogę, lądołazko. Pewnie, słyszało się o sposobach, i to o wielu. Kłopot w tym, że każdy kończył się śmiercią dobrych robaków. <page>Może lepiej spytaj którąś z tych smętnych skorup, co się tu kulą? Ta wyspa przyniosła zbyt wiele nieszczęść, żeby mi się chciało o niej jeszcze myśleć.
+TAVERN_DICE_BLUE|<hpage>Dobre robaki, szukam sposobu, by dostać się na burzową wyspę, Gamorgę. Powiedzcie, co wiecie.<page=M>Od nas pomocy nie usłyszysz, panno. Żaden z nas nie ma w sobie ducha przygody, rozumiesz.<page=L>Ano! Skarby i tajemnice na przeklętych brzegach. Opowieści z tego świetne, ale tylko głupiec by pomyślał, że jest w nich choć trochę prawdy.
+TAVERN_DICE_CAPTAIN_DEFEATED|<page=L>Słyszeliśmy, lądołazko... Uwolniłaś nas od plagi łupieżców. Aż trudno uwierzyć, że to możliwe... Chyba nie bujasz, co?<hpage>Niczego nie zmyśliłam, dobre robaki, choć widzę, że opowieści o moich czynach wciąż rozchodzą się zadziwiająco szybko.<page=M>No, czy to wszystko prawda, czy tylko część, jest co uczcić. Może zagramy z tej okazji w kosteczki?
+TAVERN_DICE_GULL_ATTACK_AFTER|<page=L>Przegoniłaś tego wielkiego brutala, co? No, to dopiero wyczyn.<page=L>Byłem pewien, że dach nam się zawali na głowy, ale dzięki tobie, lądołazko, wszyscy jesteśmy cali i zdrowi!<page=M>Czyli możemy pograć jeszcze trochę bez przeszkód. To co, jeszcze jeden rzut, zanim potwór znów tu nadleci?
+TAVERN_DICE_MEET|<page=M>Ahoj! Czy to nie ostry profil lądołazki? Rzadko ktoś taki zapuszcza się na nasze fale.<hpage>I rzadko będzie, dobre robaki. Droga nad ten ocean była zdradliwa, a nieliczni mieszkańcy górnych jaskiń nie mogą podróżować przez wszystkie czyhające tam niebezpieczeństwa.<page=M>No, to oby nie sprowadziła cię tu ucieczka, bo na tych wodach kłopotów jest tyle samo!<page=L>To może przyłożysz szpony do partyjki kosteczek, panno? Chyba nie przyszłaś tu na tę lurę z dołu, a poza tym nie bardzo jest tu co robić. <page=L>Może nawet wpadnie ci parę paciorków, jeśli morze będzie łaskawe.
+TAVERN_DICE_NOTENOUGH|<page=M>Czekaj no! Skończyły ci się paciorki, panno!<page=M>Bez choćby paru nie da się grać w kosteczki. Wróć do nas, jak się trochę wzbogacisz. 
+TAVERN_DICE_NOTENOUGH_REPEAT|<page=M>Nie ma paciorków, nie ma gry, panno. Wróć do nas, jak się trochę wzbogacisz.
+TAVERN_DICE_REFUSE|<page=L>Na sól i pąkle! Wygrałaś wszystko, lądołazko! Całą pulę!<page=M>Albo naprawdę zasłużyłaś na łaskę mórz, albo parszywa z ciebie oszustka!<hpage>Zapewniam was, panowie, grałam uczciwie. Wszystkie te paciorki wygrałam sprawiedliwie i nie pójdą na marne. <page=M>Nie chcemy tego słuchać! Dla ciebie koniec grania! Przez twoje wygrane robi się ponuro, a i wcześniej nie było tu zbyt wesoło.
+TAVERN_DICE_REFUSE_REPEAT|<page=L>Zmiataj stąd, lądołazko! Idź się cieszyć tymi wszystkimi błyszczącymi paciorkami, co je nam zabrałaś.
+TAVERN_LOOKOUT_AIRSHIP|Panno! Zanim zapomnę, mam wieść wartą powtórzenia.<page>Z tej wysokości widziałem niedawno coś niesamowitego! Powietrzna skorupa {Błękitnokrwistych=Bluebloods} leciała prosto na skały. Pewnie to wszystko przez ciebie, ale my, zwykłe robaki, rzadko oglądamy ich nieszczęścia tak z bliska.<hpage>Gdzie spadła, wodniaku? Jeśli da się tam dotrzeć, może warto się rozejrzeć.<page>Runęła po morskiej stronie starej rafy łowców, więc niedaleko, jak masz łódź dość mocną na taki rejs.<page>Kolejny powód do świętowania! A jak znajdziesz tam jeszcze dobry łup, tym lepiej.
+TAVERN_LOOKOUT_CAPTAIN_DEFEATED|Ci z dołu opowiadali, co zrobiłaś tam, przy tym długim pasie skał, panno.<page>Bez wodza {Błękitnokrwiści=Bluebloods} są jak łódź bez steru i pierwszy raz w życiu sami się boją.<page>Skoro stać cię na taką odwagę, to jesteś teraz jedną z nas, prawdziwą żeglarką.
+TAVERN_LOOKOUT_GULL_LEFT|Aaarr, ten straszny potwór... on jeszcze wróci, nie miej złudzeń! I w końcu mnie stąd porwie!
+TAVERN_LOOKOUT_MEET|Przyszłaś popatrzeć na kłębiącą się czerń, co?<page>Dawniej mijały nas tu najróżniejsze łodzie. Teraz widać tylko wściekłe fale, jak rozszarpują się nawzajem.
+TAVERN_LOOKOUT_QUEST_ACCEPT|<hpage>Powiedz mi, gdzie są, na tyle dokładnie, na ile wiesz, wodniaku. Odszukam twoich druhów i pomogę, jeśli zdołam.<page>Ano! Obietnica. Cud. Z całego serca dziękuję, panno.<page>Weź łódź i płyń stąd w stronę morza. Wędkarzy i ich tratwę znajdziesz pod samą Gamorgą, przynajmniej poza zasięgiem burz. <page>Pełno tam skał obrośniętych pąklami. Jeśli prąd ich zniósł, tratwa pewnie się o którąś zahaczyła.<page>Będę całym sercem życzyć im szczęścia, choć nie jestem naiwny i wiem, że mogło skończyć się gorzej.
+TAVERN_LOOKOUT_QUEST_COMPLETE_1|Skoro znów się tu wdrapałaś, to na pewno masz wieści o tych zaginionych wędkarzach. Powiedz, panno, zostało coś z tych biedaków?<hpage>Niestety, wodniaku. Zginęli na długo przed tym, nim trafiłam na ich tratwę.
+TAVERN_LOOKOUT_QUEST_COMPLETE_2|No tak. Tak to już jest na naszych nędznych morzach. Odważnych połyka woda, a my, reszta, zostajemy, żeby dogorywać i głodować na paru oplutych solą skałach.
+TAVERN_LOOKOUT_QUEST_COMPLETE_3|Ale dobrze, że mi powiedziałaś, i trochę mi cieplej, że wróciłaś cała. Jesteś odważna jak ci biedni wędkarze i tak samo szalona.<page>Zostanę tu na straży, panno, i będę się modlić o twoje bezpieczne podróże.
+TAVERN_LOOKOUT_QUEST_DECLINE|Ach... Ciebie też strach obleciał? To żaden wstyd, panno. Wszyscy się tu chowamy. Nikt nie chce skończyć na haku {Błękitnokrwistych=Bluebloods}.
+TAVERN_LOOKOUT_QUEST_OFFER|<hpage>Panie, szukam sposobu, by dostać się na wyspę spowitą wiecznymi burzami. {Przewoźniczka=Boatbug} z zatoki mówiła, że ktoś już kiedyś odbył taką podróż.<hpage>Słyszałeś, jak można tego dokonać?<page>Chcesz się przedrzeć do Gamorgi, co? Burzowa wyspa zabrała niejednego robaka, a i wielu moich druhów, przykro mówić.<page>Ale... jeśli jesteś dość uparta, to może znam sposób, a przynajmniej tych, co go znają. Moi dawni przyjaciele, załoga wędkarzy, co szukała rzadszych zdobyczy. <page>Mówili, że wiedzą, jak zarzucać wędki tuż przy wyspie, w samym środku burz.<page>Widziałem ich łódź, i to całkiem niedawno. Wypatrzyłem ją stąd, jak dryfowała z prądem.<page>Bardzo bym chciał, żeby ktoś sprawdził, co się z nimi stało. Niestety, jeśli ci wędkarze potrzebują pomocy, to nikt tutaj nie ma na to odwagi.
+TAVERN_LOOKOUT_QUEST_REOFFER|Ta łódź gdzieś tam jest, panno, a na niej moi przyjaciele...<page>Mogę ci powiedzieć, gdzie jej szukać, jeśli zechcesz im pomóc. Żadna inna skorupa się tu do tego nie pali.
+TAVERN_LOOKOUT_QUEST_REPEAT|Ci wędkarze gdzieś tam czekają. Płyń stąd w stronę morza. Znajdziesz ich tuż pod burzową wyspą.<page>Będę całym sercem życzyć im szczęścia, choć nie jestem naiwny i wiem, że mogło skończyć się gorzej.
+TAVERN_LOOKOUT_REPEAT|Nawet tu, na górze, powietrze jest gęste od soli. Niedole świata rozbijają się o skorupę w dole, a wiatr je porywa.
+TAVERN_LOOKOUT_REPEAT_COMPLETE|Zostanę tu na straży, panno, i będę się modlić o twoje bezpieczne podróże.
+TAVERN_MOLLUSC_BLUE|<hpage>Pani, szukam sposobu, by pokonać burzę, która spowija Gamorgę, i dobić do jej brzegu. Słyszałaś o czymś takim od innych wodniaków?<page>Gamorga?! To miejsce to latarnia śmierci. Wabi głupców przeklętym światłem i rozrywa ich biedne skorupy na strzępy.<page>Każdy, kto tu został, boi się o niej choćby wspomnieć. No, oprócz tego głupka z góry, z punktu obserwacyjnego. Wydaje mu się, że widzi w tej plugawej burzy jakieś dziwne kształty...
+TAVERN_MOLLUSC_BLUEBLOOD_DEFEATED|Stare wodniaki plotkują... podobno ten karaluch {Błękitnokrwisty=Blueblood} poszedł na dno, pod fale, gdzie jego miejsce.<hpage>Kapitan istotnie zginął, a resztki jego floty rozproszyły się po morzu. Te wody powinny być znów dość bezpieczne, byś mogła podróżować, jeśli zechcesz.<page>Tak myślisz? Harr! Są tam gorsze rzeczy niż łupieżcy! Sztormy, potwory morskie i jeszcze gorsze!<page>Ale... poczuć znów pod sobą kołysanie fal... wciągnąć to porządne, słone, morskie powietrze... Może dla tego warto, żeby jakaś bestia mnie trochę nadgryzła.
+TAVERN_MOLLUSC_GULL_ATTACK_AFTER|Arrr... Wciąż mi łomocze we łbie po tej strasznej bestii. Muszę to czymś spłukać...<page>Gurly, ty leniu patentowany! Dolej mi tej paskudnej lury!
+TAVERN_MOLLUSC_MEET|Aaach... przepadnij, pijawko! Zapłacę, jak przyjdzie mi ochota. Nie przeszkadzaj mi w dumaniu... a jak już tu jesteś, to dolej mi tej lury.<hpage>Bierzesz mnie za kogoś z karczmy, pani. Podróżuję po tych morzach, tak jak może i ty.<page>Harr! Ja, po tych przeklętych wodach? Prędzej utopię się w kuflu, choć to, co tu podają, jest wyjątkowo obrzydliwe.
+TAVERN_MOLLUSC_REPEAT|Picie to tu prawie trucizna. Jedzenie cuchnie i jest go mało. Nie szkodzi, gdy towarzystwo dobre... ale i ono jest okropne.
+TAVERN_MOLLUSC_REPEAT_FINAL|Ano... dryfować po otwartym morzu, to jest życie dla mnie... Potrzebuję tylko jeszcze trochę tej paskudnej lury w brzuchu, na balast.
+TELESCOPE_BLUE|<hpage>Widzę dużą wyspę, którą dręczą burze. Jest w tym miejscu coś nienaturalnego...
+TELESCOPE_FORT|<hpage>Ufortyfikowana wyspa, dalej w morzu. To na pewno gniazdo łupieżców. <hpage>Pewnie tam zabrano skradzioną skorupę. Jeśli postanowię ją odzyskać, powinnam przygotować się na opór.
+TELESCOPE_LOCATION_POPUP|Odkryto miejsce
+TELESCOPE_MANSION|<hpage>Stary dwór, daleko w morzu, smagany deszczem. Jeśli czas pozwoli, powinnam przyjrzeć mu się z bliska.
+TELESCOPE_REEF|<hpage>Czeka tam długa rafa, a światła na niej mówią, że ktoś tam mieszka.<hpage>Jeśli chcę odkryć, skąd przybywają łupieżcy, powinnam zbadać jej brzegi.
+THREAD_MEMORY_BAY_MANSION_BEDCHAMBER_01|Czyste dziecko...
+THREAD_MEMORY_BAY_MANSION_BEDCHAMBER_02|Ukochana córko...
+THREAD_MEMORY_BAY_MANSION_BEDCHAMBER_03|Ni {Jedwab=Silk}, ni obca substancja...
+THREAD_MEMORY_BAY_MANSION_BEDCHAMBER_04|Do fal powrócisz...
+THREAD_MEMORY_BAY_MANSION_BEDCHAMBER_05|Śpij w najgłębszej z głębin...
+THREAD_MEMORY_BAY_MANSION_BEDCHAMBER_06|Śpij... głęboko...
+THREAD_MEMORY_BAY_MANSION_PAINTER_01|Twoja istota uchwycona...
+THREAD_MEMORY_BAY_MANSION_PAINTER_02|Twoja dusza zapamiętana...
+THREAD_MEMORY_BAY_MANSION_PAINTER_03|Zostaliśmy żywi, bez ciebie...
+THREAD_MEMORY_BAY_MANSION_PAINTER_04|Nasz smutek, wieczny...
+THREAD_MEMORY_BAY_MANSION_PAINTER_05|Ten dom o złamanym sercu...
+THREAD_MEMORY_BAY_MANSION_PAINTER_06|Cóż po nadziei bez radości?...
+TREASURE_TRACKER_DESC|Mechaniczny przyrząd zbudowany przez morskie robaki, nastrojony na wszelkie skarby.<br><br>Cicho sygnalizuje, gdy skarb jest blisko.
+TREASURE_TRACKER_NAME|{Skarbtans=Trextant}
+TROPHIES_SOS_SET_TEXT|Trofea za Sea of Sorrow
+TROPHIES_SOS_SET_TITLE|Sea of Sorrow
+TROUPE_LEADER_BAY_FOUND|<hpage>Mistrzu pcheł, zbadałam jaskinie za jeziorem i potwierdzam: prowadzą do dawnej zatoki Pharloom i do wielkiego oceanu.<page>A więc to miejsce jest prawdziwie prawdziwe! Tyle cudów kryje się w ciemności wokół nas.<page>Nasza wędrówka się skończyła, przyjaciółko Hornet, ale życzymy ci bezpiecznych podróży po tym rozległym i strasznym morzu!
+TROUPE_LEADER_BAY_SEARCH|<hpage>Mistrzu pcheł, czy to prawda, że kilka twoich pcheł odkryło w pobliżu ukryte jaskinie? Przejścia, które mogą łączyć to królestwo z jego dawno zapomnianym morzem?<page>Ach, jest w tym chyba trochę prawdy, tak! Jedno z naszych najmłodszych zapuściło się daleko za jezioro i wróciło z mokrym futerkiem, które pachniało solą!<page>Przez jaką szczelinę się tam przecisnęło i jak właściwie wróciło, to dla nas wszystkich zagadka. Zabroniłem małym pchełkom takich wędrówek!<page>Ale tobie, droga przyjaciółko, nikt oczywiście niczego nie zabrania. Jeśli szukasz oceanu, zacznij może od zakamarków za naszym jeziorem.
+UI_MENU_EXTRA_SOS|Sea of Sorrow
+UI_MENU_EXTRA_SOS_DESC|DATA PREMIERY: grudzień 2026<br><br>Wyrusz nad i pod fale rozległego, pradawnego oceanu.<br><br>Nowe obszary: odwiedź zapomniane morze Pharloom. Zbadaj przeklęte przez burze wyspy, forty łupieżców i porośnięte wodorostami jaskinie.<br><br>Nowi bossowie: rzuć się w wir walki ze straszliwymi piratami, wodnymi przeciwnikami i bestiami z najgłębszych głębin oceanu.<br><br>Nowe utwory: poruszające nowe motywy i widowiskowe, pełne rozmachu bitwy.<br><br>Nowy herb: wykorzystaj siłę żeglarza. Nadziewaj wrogów i kończ dzikimi cięciami.<br><br>Nowe narzędzia: poszerz arsenał o zestaw narzędzi inspirowanych oceanem.
+UI_MENU_EXTRA_SOS_TITLE|Sea of Sorrow: szczegóły
+UI_MENU_STYLE_BAY|Sea of Sorrow
+UI_MSG_SEAFARER_UPGRADE_DESC|Nadziewaj wrogów i kończ rozdzierającymi cięciami.<br>{Wiązanie=Bind} na chwilę wzmacnia rozdarcia.
+UI_MSG_SEAFARER_UPGRADE_NAME|{Żeglarz=Seafarer}
+UI_POPUP_LINECASTERLURE|Przynęta do wędki
+UI_POPUP_LINECASTERNET|Sieć do połowu
+UNDERSEA|{Podmorze=Undersea}
+DESC_BLUEBLOOD_ANGEL|Niegdyś śmiertelny robak, przeklęty przez Plasmium wiecznym nieżyciem.
+NAME_BLUEBLOOD_ANGEL|Plasmidia
+NOTE_BLUEBLOOD_ANGEL|Tej nie zdołałam zabić. Odcięłam tylko ostatni skrawek jej śmiertelnej skorupy. Właściwe cielsko bestii uciekło w najgłębsze głębiny oceanu.
+DESC_BLUEBLOOD_WHALE|Dawny mistrz alchemików z Gamorgi, przeobrażony w ogromną, wściekłą postać. 
+NAME_BLUEBLOOD_WHALE|Plasmalax
+NOTE_BLUEBLOOD_WHALE|Ileż Plasmium musiał pochłonąć ten niegdyś zwykły robak... Tylko nałóg albo obsesja mogły doprowadzić go tak daleko.
+DESC_CATCHER|Wędkarz z {Zatoki Pharloom=Pharloom Bay}, ukryty w grubo obrośniętej muszli. Atakuje przeciwników zadziornym hakiem.
+NAME_CATCHER|{Pustelnik Hakowy=Hook Hermit}
+NOTE_CATCHER|Po dawnej nieśmiałości nie ma śladu. Teraz rzucają się na wroga skorupą, hakiem i wściekłością.
+DESC_CATCHER_FLY|Latający wędkarz w smukłej, ostrej muszli. Trzyma się na skrzydłach z daleka, by chronić odsłonięty spód ciała.
+NAME_CATCHER_FLY|{Skrzydlaty Pustelnik=Winged Hermit}
+NOTE_CATCHER_FLY|Utrzymuje się w powietrzu mimo wyraźnego ciężaru skorupy, co robi wrażenie. Te wodniaki często wyglądają na małe i słabe, ale zbudowano je solidnie.
+DESC_CATCHER_LONG|Duży wędkarz z {Zatoki Pharloom=Pharloom Bay}, noszący na grzbiecie ciężką muszlę.
+NAME_CATCHER_LONG|{Pustelnik Harpunnik=Harpoon Hermit}
+NOTE_CATCHER_LONG|Najwięksi łowcy z zatoki, a jednak budzą się i niespodziewanie szarżują. Jednego mogę pokonać bez namysłu, ale w grupie szybko stają się poważnym przeciwnikiem.
+DESC_CLAM_AIR|Proste, obrośnięte skorupą stworzenie o niewielkim rozumie i niewielu troskach. Rozdrażniony małż wyrzuca z wnętrza muszli potężny podmuch powietrza.
+NAME_CLAM_AIR|{Małż Dmuchacz=Gust Clam}
+NOTE_CLAM_AIR|Taka obrośnięta postać nie jest rzadka, ale potężny oddech mają tylko one, i tylko na tych morzach. Może służy obronie, lecz wśród wysokich skał chętnie korzystam z jego siły nośnej.
+DESC_CLAM_GOOMBA|Wielonogi małż, bardziej agresywny od mniej ruchliwych krewnych, ale też częściej kryjący w muszli perły.
+NAME_CLAM_GOOMBA|{Małżobestia=Clambeast}
+NOTE_CLAM_GOOMBA|Broniąc pereł, musi być agresywna. Z pewnością wiele robaków z zatoki szukało w tych obrośniętych paszczach bogactwa i znalazło tam koniec.  
+DESC_FLYING_REELBUG|Lekkie wodne stworzenia, zdolne do krótkich lotów nad powierzchnią morza.
+NAME_FLYING_REELBUG|{Flinnoskoczek=Flinnskipper}
+NOTE_FLYING_REELBUG|Lecące razem wyglądają majestatycznie. Gdybym miała wolną chwilę, przystanęłabym, żeby na nie popatrzeć.
+DESC_GULL_BOSS|Olbrzymi latający padlinożerca. Wśród robaków z {Zatoki Pharloom=Pharloom Bay} słynie ze śmiałości, dzikości i głodu, który zdaje się nie mieć końca.
+NAME_GULL_BOSS|{Abersham Nienasycony=Abersham the Insatiable}
+NOTE_GULL_BOSS|Ten budzący grozę król przez całą epokę bezkarnie dręczył robaki z zatoki. Stanęłam przed jego furią i rozumiem tę władzę. Kto na tych wodach mógłby mu sprostać?
+DESC_GULL_MID|Latający morski robak, utuczony na znalezionych resztkach. Wydala nadmiar, by ulżyć sobie w locie i odstraszyć drapieżniki.
+NAME_GULL_MID|{Ciężki Groll=Heavy Groll}
+NOTE_GULL_MID|Ich wydaliny są odrażające w zapachu i w formie, ale w walce o przetrwanie trzeba używać wszystkich narzędzi, jakie daje natura.
+DESC_GULL_SMALL|Latający padlinożerca, który gnieździ się na morskich klifach i w innych wysokich miejscach. Szuka jedzenia w wielkich, hałaśliwych stadach.
+NAME_GULL_SMALL|Groll
+NOTE_GULL_SMALL|Powinno mnie odpychać ich ciągłe, nieokrzesane skrzeczenie, ale słyszane z daleka, na oceanicznym wietrze, koi i dotrzymuje mi towarzystwa.
+DESC_JELLY_GIANT|Duże, galaretowate stworzenie o grubej powłoce. Gwałtownie wyrzuca nagromadzoną sól, by się nie odwodnić, a przy okazji odstrasza drapieżniki.
+NAME_JELLY_GIANT|Laomuu
+NOTE_JELLY_GIANT|W moim królestwie też rodziły się kiedyś podobne stworzenia, ale brakowało im miejsca, by urosnąć do takich rozmiarów.
+DESC_JELLY_TINY|Galaretowate stworzenie o grubej powłoce, dryfujące po jaskiniach porośniętych wodorostami. Atakuje, wysadzając własne ciało, by chronić resztę ławicy.
+NAME_JELLY_TINY|Laola
+NOTE_JELLY_TINY|Pełna wdzięku w kształcie i w locie, aż po wybuchowy koniec. 
+DESC_PIRATE_BOSS|Charyzmatyczny kapitan, który szuka łupów i skarbów na całym {Podmorzu=Undersea}. Samą siłą zjednoczył pod swoją banderą licznych łupieżców oceanu.
+NAME_PIRATE_BOSS|{Kapitan Błękitnokrwisty=Captain Blueblood}
+NOTE_PIRATE_BOSS|Długowieczny i silny samą siłą woli. W głębi serca miał godny podziwu cel, choć dążył do niego okrutnie i chaotycznie. Do końca był imponującym przeciwnikiem.
+DESC_PIRATE_BOSS_KELP|Legendarny kapitan z dawnych czasów, który zatonął w głębinach {Podmorza=Undersea}. W jego porośniętej wodorostami skorupie mieszkają teraz Laole.
+NAME_PIRATE_BOSS_KELP|{Grozoszpon=Dreadclaw}
+NOTE_PIRATE_BOSS_KELP|Robak, z którym walczyłam, upadł daleko od dawnej sławy. Jego pusta skorupa stała się częścią głębin tak samo jak wszystko, co się w nich urodziło.
+DESC_PIRATE_CANNONBALL|Krępy specjalista od materiałów wybuchowych. Ładuje i konserwuje działa oraz uzbrojenie.
+NAME_PIRATE_CANNONBALL|{Łupieżca Bombiarz=Scourer Breacher}
+NOTE_PIRATE_CANNONBALL|Oddają za załogę wszystko i z radością skaczą ku ognistemu końcowi.
+DESC_PIRATE_CRAB|Barczysty robak o wyjątkowo silnych przednich kończynach, dobrych do cięcia i miażdżenia. 
+NAME_PIRATE_CRAB|{Łupieżca Szczypcoręki=Scourer Pinchclaw}
+NOTE_PIRATE_CRAB|Ciężkie szczypce ograniczają ich zręczność, ale na strażników i nadzorców mało kto nadawałby się lepiej.
+DESC_PIRATE_FLY|Latający spec od amunicji z bandy zatwardziałych wyrzutków. Używa działa do ataku i do tego, by odrzut przeniósł go w nowe miejsce.
+NAME_PIRATE_FLY|{Łupieżca Kanonier=Scourer Cannoneer}
+NOTE_PIRATE_FLY|Skuteczne połączenie lotu i ognia. Ich działa musiały zatopić niejeden okręt, zanim ktokolwiek uniósł hak.
+DESC_PIRATE_HOOKFLY|Skrzydlaty rozbójnik z dwoma hakami. Wisi wysoko, po czym spada na upatrzony cel.
+NAME_PIRATE_HOOKFLY|{Łupieżca Takielarz=Scourer Rigfly}
+NOTE_PIRATE_HOOKFLY|To najmniejszym z łupieżców musiały przypadać najcięższe zadania całej hordy.
+DESC_PIRATE_HOOKSHOT|Agresywny zbir z {Podmorza=Undersea}. Hak na linie pozwala mu błyskawicznie zmienić pozycję, zanim skoczy do ataku.
+NAME_PIRATE_HOOKSHOT|{Łupieżca Hakowy=Scourer Hookswain}
+NOTE_PIRATE_HOOKSHOT|Jest ich mnóstwo i wiernie trwają pod wspólną banderą. Uczciwy przeciwnik, zwinny i celny.
+DESC_PIRATE_HUGE|Ogromny przywódca hałaśliwej, niesfornej bandy. Taka siła jest niezbędna, żeby utrzymać podwładnych w ryzach.
+NAME_PIRATE_HUGE|{Łupieżca Bosman=Scourer Bosun}
+NOTE_PIRATE_HUGE|Trudno sobie wyobrazić, jak tak wielki robak mieści się w ciasnocie ich okrętów. Tyle że łupieżcy raczej nie dbają o wygodę. Pewnie im dobrze, póki trwa ich chaos.
+DESC_PRAWN|Zrodzony z soli robak, spotykany na całym {Podmorzu=Undersea}. Atakuje, wymachując krótkimi mackami.
+NAME_PRAWN|{Krewik=Squib}
+NOTE_PRAWN|Groźniejszy, niż wygląda, bo wyjątkowo dobrze przystosował się do oceanicznej solanki. Długo trwa w zanurzeniu, po czym wyskakuje z zasadzki.
+DESC_PRAWN_KELP|Kuzyn zwykłego {Krewika=Squiba}, żyjący w najgłębszych jaskiniach {Podmorza=Undersea}. Udaje wodorosty, by zaskoczyć ofiarę.
+NAME_PRAWN_KELP|{Zielony Krewik=Greensquib}
+NOTE_PRAWN_KELP|Ich śliska, wodorostowa skorupa potrafi w zadziwiający sposób przecisnąć się przez każdą szczelinę. Walcząc z nimi, muszę pilnować wszystkich stron.
+DESC_SALTSPORE|Rozdęty mięczak, który wyrzuca z siebie zapas soli na każdego, kto podejdzie zbyt blisko.
+NAME_SALTSPORE|{Solnik=Saltspore}
+NOTE_SALTSPORE|Gruba, gumowata skóra wytrzymuje moje najsilniejsze ciosy. Nawet rany, które sam zadaje sobie solą, goją się w mgnieniu oka. Tak prosty, a tak silny...
+DESC_SQUID|Morski robak z mackami, który broni się, rozpylając oślepiający atrament. Poluje nad wodą i pod nią.
+NAME_SQUID|{Mątwik=Kuttler}
+NOTE_SQUID|W mniej udręczonej krainie na pewno polowano by na nie dla atramentu tak samo jak dla mięsa.
+DESC_SQUID_BLUEBLOOD|Morski robak z mackami, przemieniony przez jedzenie narośli Plasmium, które opanowały Gamorgę. Atakuje, plując z wnętrza brzucha kulami skwierczącej cieczy.
+NAME_SQUID_BLUEBLOOD|{Splazmowany Mątwik=Plasmified Kuttler}
+NOTE_SQUID_BLUEBLOOD|Potrafi przetrwać w słonej wodzie i latać nad nią, a jednak mieszka tylko na Gamordze. Czy coś w tej substancji przyciąga nosicieli do siebie i trzyma ich razem?
+DESC_WOODTOCK_LARGE|Blady wspinacz, spuchnięty od jedzenia przeklętej substancji. Twardym dziobem dobiera się do złóż cieczy ukrytych głęboko w skałach Gamorgi.
+NAME_WOODTOCK_LARGE|{Skradający się Tokk=Stalking Tokk}
+NOTE_WOODTOCK_LARGE|Na skale nie ma ani śladu po dawnej postaci tego robaka. Wszystko tutaj dawno wypaczyło płynne życie.
+DESC_WOODTOCK_SMALL|Blady wspinacz, spotykany tylko na Gamordze. Obca substancja zdeformowała mu ciało, ale pozostał łagodny. 
+NAME_WOODTOCK_SMALL|{Pełzający Tokk=Creeping Tokk}
+NOTE_WOODTOCK_SMALL|Choć nie są groźne, ich zmutowana skorupa wciąż mnie niepokoi. Nie mogę zaprzeczyć, że jest w nich i w tej substancji coś niewłaściwego.
+BAY_TOOL_SALTPILO_DESC|Płócienny woreczek z solą {Podmorza=Undersea} i wybuchowym proszkiem.<br><br>Pęka przy zderzeniu z wrogiem lub powierzchnią i uwalnia żrącą zawartość.
+BAY_TOOL_SALTPILO_NAME|{Soluszka=Saltpillo}
+BOATBUG_DISCOVERED_MANSION_GOT_CREST|<hpage>{Przewoźniczko=Boatbug}, weszłam na szczyt fortecy i zdobyłam to, czego szukałam na waszych morzach.<hpage>Sądziłam, że na tym skończy się mój czas na falach, ale odkryłam nowe, intrygujące miejsce: stary dwór, daleko w morzu, widoczny z samego czubka twierdzy.<page>Na wszystkie przypływy! To musi być dawny dom Zyke’ów, tych, co kiedyś strzegli naszych mórz. Wodniaki szukają tego miejsca, odkąd pamiętam.<page>Cała rodzina dawno wymarła, ale o jej przepychu krążą plotki do dziś. Kto wie, jakie cudeńka zgromadzili przed upadkiem.<page>To długi rejs i musisz mi wskazać drogę, ale zabiorę cię, jeśli cena będzie dobra.<page>Tylko że na taką wyprawę trzeba by najpierw zabrać z zatoki solidny zapas prowiantu.
+BOATBUG_GOT_CREST|<hpage>{Przewoźniczko=Boatbug}, weszłam na szczyt fortecy i zdobyłam to, czego szukałam na waszych morzach.<page>Ha! Wyrwałaś im to prosto ze szponów? Robaki z zatoki będą śpiewać o twojej odwadze, lądołazko. {Błękitnokrwistym=Bluebloods} rzadko ktoś daje się tak we znaki.<page>Jak chcesz jeszcze przeszukać ich fortecę, poczekam tu na ciebie. Tylko ostrożnie. Podprowadzić skarb to jedno, ale jak dasz się teraz zabić, to my, wodniaki, będziemy śpiewać o wiele smutniejszą pieśń.
+CREST_SEAFARER_DESC|Nadziewaj wrogów i kończ rozdzierającymi cięciami.
+CREST_SEAFARER_NAME|{Żeglarz=Seafarer}
+CREST_SEAFARER_V2_DESC|Nadziewaj wrogów i kończ rozdzierającymi cięciami. {Wiązanie=Bind} na chwilę wzmacnia rozdarcia.
+CREST_SEAFARER_V2_NAME|{Żeglarz=Seafarer}
+INV_DESC_BAY_LAB_KEY|Ciężki żelazny klucz.<br><br>Otwiera klapę do dolnego laboratorium Gamorgi.
+INV_DESC_BAY_WAYSTONE|Stare magnetyczne urządzenie, nastawione na konkretne miejsce na {Podmorzu=Undersea}.<br><br>Odczytać cel może tylko wprawny nawigator.
+INV_DESC_COIN_PEARL|Lśniący klejnot, który powstał w ciele małża z {Podmorza=Undersea}. Niegdyś pożądany w całym Pharloom.
+INV_DESC_COIN_SET_PEARL|Obrośnięta grudka pereł z paszczy pradawnego małża. Można ją rozłupać na pojedyncze różańce i nimi płacić.
+INV_DESC_FORT_CELL_KEY|Zardzewiały żelazny klucz do aresztu w {Forcie Łupieżców=Scourer’s Fort}.
+INV_DESC_GIANT_GULL_REMAINS|Splecione pióra, wyrwane z głowy Abershama {Nienasyconego=the Insatiable}.
+INV_DESC_GULLEGG|Jajo Grolla o mocnym zapachu. Szczególnie dobre jako przynęta na morskie stworzenia.
+INV_DESC_HORNETFLAG|Duża, tkana flaga z wymalowanym znakiem Hornet. Dar od mieszkańców {Zatoki Pharloom=Pharloom Bay}.<br><br>{Flagę Łupieżczyni=Scourer’s Flag} można powiesić w domu.
+INV_DESC_LAVA_LURE|Sprzęt do łowienia w wodach Pharloom.<br><br>- Przynęta do wędki: przyciąga wszelkie wodne stworzenia.<br>- {Przynęta Lawowa=Lava Lure}: obciążona i wzmocniona, do łowienia w jeziorach lawy.<br>- Sieć: do zbierania i przechowywania zdobyczy.
+INV_DESC_LIGHTNING_ROD|Ciężki żelazny przyrząd, który przyciąga i rozładowuje pioruny.<br><br>Pozwala łodzi bezpiecznie przepłynąć przez burzę.
+INV_DESC_LINECASTERLURE|Sprzęt do łowienia w wodach Pharloom.<br><br>- Przynęta do wędki: przyciąga wszelkie wodne stworzenia.<br>- Sieć: do zbierania i przechowywania zdobyczy.
+INV_DESC_LOCKET_LURE|Sprzęt do łowienia w wodach Pharloom.<br><br>- Przynęta do wędki: przyciąga wszelkie wodne stworzenia.<br>- {Przynęta Lawowa=Lava Lure}: obciążona i wzmocniona, do łowienia w jeziorach lawy.<br>- {Przynęta Krwi Życia=Lifeblood Lure}: wisiorek z klejnotem, wabi stworzenia przesiąknięte Plasmium.<br>- Sieć: do zbierania i przechowywania zdobyczy.
+INV_DESC_LURE|Proste urządzenie, które wabi i łapie {Krewiki=Squiby} w okolicach {Zatoki Pharloom=Pharloom Bay}.
+INV_DESC_MANSION_BEDROOM_KEY|Piękny, stary klucz misternej roboty.<br><br>Otwiera główną sypialnię w {Dworze Solnobrzeg=Saltbreak Manor}.
+INV_DESC_MEMENTO_REELBUG|Żelazny emblemat z hakiem, wyróżnienie dla wielce uznanego wędkarza.
+INV_DESC_RB_ANGEL|Pływak o delikatnych skrzydłach i lśniącym okryciu. Za urodę cenią go wytworne robaki.
+INV_DESC_RB_BLUEJELLY|Galaretowate stworzenie nasycone obcą substancją. Zranione, szybko wraca do pełnego kształtu.
+INV_DESC_RB_BLUEPRAWN|Larwa {Krewika=Squiba}, opanowana przez Plasmium. Lekko świeci płynnym życiem.
+INV_DESC_RB_BLUETOCK|Mały pływak, zdeformowany i rozdęty przez przeklętą substancję.
+INV_DESC_RB_BONEBASIC|Zwykły kościsty robak, dryfujący w strumieniach lawy.
+INV_DESC_RB_BONEURCHIN|Okrągłe stworzenie w twardym pancerzu, które gnieździ się w rozpalonych głębiach królestwa.
+INV_DESC_RB_BONEWORM|Wytrzymały robak, który większość życia spędza zagrzebany w skale. Czasem wychodzi, by polować lub się rozmnażać.
+INV_DESC_RB_BONEWORM_TINY|Opancerzony kością robak, który powoli wije się po nizinach Pharloom. Podobno potomek pradawnych olbrzymów.
+INV_DESC_RB_CAULDRONBUG|Skorupiak mieszkający w magmie. Wysysa z otoczenia metale i wzmacnia nimi skorupę.
+INV_DESC_RB_CHUNKY|Masywny, żarłoczny drapieżnik ze środkowych krain Pharloom. Wyjęty z wody, wydaje przejmujący krzyk.
+INV_DESC_RB_CLOVERLEAF|Mieszkaniec stawów, który udaje opadłe liście, by uniknąć drapieżników.
+INV_DESC_RB_CORALNUT|Skorupiak pokryty kolcami. Toczy się po dnie rzek, aż znajdzie miejsce, by osiąść i wyhodować skorupę.
+INV_DESC_RB_CUCUMBER|Miękkie, walcowate stworzenie, które zasysa pokarm dwiema paszczami.
+INV_DESC_RB_DEEPFLY|Mieszkaniec oceanicznych głębin. Podziwiany za perły, które pulsują wieloma barwami.
+INV_DESC_RB_DEEPJELLY|Galaretowaty wędrowiec oceanu, opanowany przez tajemniczą substancję. Jego wnętrze pulsuje blaskiem.
+INV_DESC_RB_DEEPWORM|Mieszkaniec oceanicznych głębin, opanowany przez Plasmium. Wzdłuż ciała pulsują mu jasne kule tej substancji. 
+INV_DESC_RB_DRAGONFLY|Larwa Pendry, która poluje pod wodą na mniejsze stworzenia, dopóki nie urośnie na tyle, by się wynurzyć.
+INV_DESC_RB_FLIT|Płochliwy i szybki robak. Dorosły potrafi przez chwilę latać nad powierzchnią wody.
+INV_DESC_RB_GOLDSACK|Nieporadne wodne stworzenie, olśniewające w złoconej skorupie.
+INV_DESC_RB_GOLDSPINDLE|Udomowiony potomek oceanicznego robaka, hodowany dla złoconych łusek.
+INV_DESC_RB_GOURD|Niewidomy robak, który wyczuwa ofiary czułymi wąsami.
+INV_DESC_RB_GREYRAG|Zwykły mieszkaniec jezior, który udaje porzuconą szmatkę.
+INV_DESC_RB_HERMITBASIC|Miękki skorupiak, który dla obrony mieszka w porzuconej muszli. Gdy rośnie, szuka nowej.
+INV_DESC_RB_HERMITPOD|Miękki skorupiak mieszkający w wydrążonym strąku trawy morskiej. Strąk daje mu i ochronę, i pożywienie.
+INV_DESC_RB_HERMITPOINT|Miękki skorupiak mieszkający w porzuconej, stożkowatej muszli. Twardego, ostrego czubka może używać jako broni.
+INV_DESC_RB_ICEFLAKE|Krystaliczna forma życia, która wyrasta ze skał w zimnych wodach.
+INV_DESC_RB_ICEFLAKEGRAND|Duża krystaliczna forma życia, która wyrasta ze skał w zimnych wodach. Nie wiadomo, czym się żywi.
+INV_DESC_RB_ICESHARD|Pływak o kryształowej skorupie, który najlepiej czuje się w najzimniejszych wodach królestwa.
+INV_DESC_RB_JELLY|Proste galaretowate stworzenie z głębszych, zielonych jaskiń {Podmorza=Undersea}. 
+INV_DESC_RB_JELLYGRAND|Proste galaretowate stworzenie, które urosło przez długie życie na resztkach z głębokiego dna oceanu. Jeśli nie zje go drapieżnik, będzie żyć bez końca.
+INV_DESC_RB_KELP_JELLY|Postrzępiony, galaretowaty mieszkaniec głębszych jaskiń {Podmorza=Undersea}. Przetrwa tylko tam, gdzie jest najwilgotniej.
+INV_DESC_RB_KITE|Pełen gracji mieszkaniec jezior, który szybko śmiga w wodzie na szerokich płetwach.
+INV_DESC_RB_LONGKITE|Drapieżnik, który wysysa wnętrzności mniejszych stworzeń, aż zostanie sama skorupa.
+INV_DESC_RB_MOSQUITO|Larwa bagiennego Squita. Dzięki pływalności najczęściej trzyma się blisko powierzchni.
+INV_DESC_RB_MOSQUITO_SPIT|Larwa plującego Squita, spotykana w stojących, bagiennych wodach.
+INV_DESC_RB_MOSS|Wodny roślinożerca, który całe życie spędza w jeziorach pełnych glonów. Krewny omszałych robaków żyjących nad wodą.
+INV_DESC_RB_MUCKBABY|Młodsza postać Slubberluga. Świeżo wyrośniętymi szczękami kłapie na wszystko, co spotka.
+INV_DESC_RB_MUCKLIP|Potomek oceanicznego robaka. Dla ochrony upodobnił się do błotnych czerwi.
+INV_DESC_RB_PONDSKATER|Larwa skoczka stawowego. Jedzenie dostaje od rodziców.
+INV_DESC_RB_PRAWNBABY|Larwa {Krewika=Squiba}. Pływa lepiej od rodziców, ale nie umie jeszcze wyjść z wody.
+INV_DESC_RB_REDLEAF|Mistrz kamuflażu, który chowa się przed drapieżnikami wśród opadłych liści.
+INV_DESC_RB_REDWING|Wodny robak o bladych skrzydłach, który lubi czystą wodę.
+INV_DESC_RB_RED_CRAB|Barwny pływak z maską w grubym pancerzu i ostrymi szponami. Skutecznie poluje na mniejsze morskie robaki.
+INV_DESC_RB_ROCK|Robak żywiący się minerałami, spotykany w sadzawkach magmy.
+INV_DESC_RB_ROCKGLOW|Mieszkaniec magmy o twardej skorupie. Poluje na błyszczące kamienie i nimi się żywi.
+INV_DESC_RB_SAIL|Zwinny wodny robak. Ceniony jako przysmak i za rzekomo lecznicze właściwości długich płetw.
+INV_DESC_RB_SCUTTLER|Pospolity, ruchliwy robak z dna jezior i stawów.
+INV_DESC_RB_SEAHORSE|Tajemnicze stworzenie z oceanu, często tańczące w wielkich ławicach.
+INV_DESC_RB_SEASLUG|Miękkie stworzenie z mackami, które unosi się z prądem oceanu i żywi się resztkami.
+INV_DESC_RB_SEA_CRAB|Skorupiasty pełzacz, żyjący w wielkich stadach na płytkich rafach {Zatoki Pharloom=Pharloom Bay}. 
+INV_DESC_RB_SERVITOR|Wodny sługa {Tkaczy=Weavers}, którego zadaniem jest szukać naturalnych źródeł wody i je oczyszczać.
+INV_DESC_RB_SHARDSWIMMER|Opancerzone wodne stworzenie. Rodzi się miękkie i bezbronne, więc zanim wejdzie do magmy, okrywa się odłamkami skorup innych bestii.
+INV_DESC_RB_SPINDLE|Pospolity mieszkaniec oceanu. W małych ławicach pływa przy brzegach w poszukiwaniu jedzenia.
+INV_DESC_RB_STICKINSECT|Kruchy mieszkaniec jezior, który nauczył się udawać opadłą gałązkę.
+INV_DESC_RB_SWAMPWORM|Żywiący się szlamem mieszkaniec dna cuchnących wód. 
+INV_DESC_RB_TARSLUG|Młoda postać lawowego ślimaka. Szuka resztek na brzegach sadzawek magmy.
+INV_DESC_RB_URCHIN|Pospolite stworzenie z oceanu. Filtruje z wody sól i wzmacnia nią skorupę.
+INV_DESC_RB_WHITEFLIT|Smukły, pełen gracji pływak, spotykany tylko w najczystszych wodach.
+INV_DESC_RB_WISPCROAK|Skaczący robak o trującej skórze. Uchodzi za zwiastuna nieszczęścia.
+INV_DESC_RB_WORM|Zwinny pasożyt z kłami ostrymi jak igły.
+INV_DESC_R_PSALM_CYL_CARDINIUS|Metalowy cylinder z {Cytadeli=Citadel} z wyrytym zapisem dźwięku.<br><br>Można go oddać {strażnikowi skarbca=Vaultkeeperowi} Cardiniusowi.
+INV_DESC_SALT|Naturalny, krystaliczny minerał z oceanu przy {Zatoce Pharloom=Pharloom Bay}. Żrący dla skorup większości robaków.
+INV_DESC_SUB_HANGING_SHELLS|Barwne, polerowane muszelki, nanizane na sznurek. Częsta ozdoba łodzi w {Zatoce Pharloom=Pharloom Bay}.<br><br>Jasne Muszelki można powiesić wewnątrz morskiego statku.
+INV_NAME_BAY_LAB_KEY|{Klucz Badacza=Researcher’s Key}
+INV_NAME_BAY_WAYSTONE|{Kamień Przewodni=Lodestone}
+INV_NAME_COIN_PEARL|{Perła=Pearl}
+INV_NAME_COIN_SET_PEARL|{Grudka Pereł=Pearl Cluster}
+INV_NAME_FORT_CELL_KEY|{Klucz do Aresztu=Brig Key}
+INV_NAME_GIANT_GULL_REMAINS|{Pióropusz Grolla=Groll Plume}
+INV_NAME_GULLEGG|{Jajo Grolla=Groll Egg}
+INV_NAME_HORNETFLAG|{Flaga Łupieżczyni=Scourer’s Flag}
+INV_NAME_LAVA_LURE|{Przynęta Lawowa=Lava Lure}
+INV_NAME_LIGHTNING_ROD|{Piorunowa Bańka=Lightning Bulb}
+INV_NAME_LINECASTERLURE|{Przynęta i sieć=Linecaster Lure & Net}
+INV_NAME_LOCKET_LURE|{Przynęta Krwi Życia=Lifeblood Lure}
+INV_NAME_LURE|{Błystka na Krewiki=Squib Jig}
+INV_NAME_LURES|{Przynęty i sieć=Linecaster Lures & Net}
+INV_NAME_MANSION_BEDROOM_KEY|{Klucz do Sypialni=Bedchamber Key}
+INV_NAME_MEMENTO_REELBUG|{Pamiątka Wędkarza=Reeler’s Memento}
+INV_NAME_RB_ANGEL|Engel
+INV_NAME_RB_BLUEJELLY|{Splazmowany Żelik=Plasmified Gel}
+INV_NAME_RB_BLUEPRAWN|{Splazmowany Krewiczek=Plasmified Squibble}
+INV_NAME_RB_BLUETOCK|{Wodny Tokk=Watertokk}
+INV_NAME_RB_BONEBASIC|{Szpikomunda=Marrowmunda}
+INV_NAME_RB_BONEURCHIN|Skurklin
+INV_NAME_RB_BONEWORM|{Wierciel=Borne}
+INV_NAME_RB_BONEWORM_TINY|Chask
+INV_NAME_RB_CAULDRONBUG|{Wytapiacz=Smelg}
+INV_NAME_RB_CHUNKY|{Kwarbacz=Squarb}
+INV_NAME_RB_CLOVERLEAF|{Zielonolist=Greenleaf}
+INV_NAME_RB_CORALNUT|{Skorupny Jeżowiec=Crust Urchin}
+INV_NAME_RB_CUCUMBER|{Ogórkong=Cuegong}
+INV_NAME_RB_DEEPFLY|{Welon Damy=Lady’s Veil}
+INV_NAME_RB_DEEPJELLY|Plasmella
+INV_NAME_RB_DEEPWORM|Plasmamor
+INV_NAME_RB_DRAGONFLY|Pendralin
+INV_NAME_RB_FLIT|{Flinnek=Flinnlin}
+INV_NAME_RB_GOLDSACK|{Złotowór=Golsac}
+INV_NAME_RB_GOLDSPINDLE|{Złotowrzeciono=Gildspindle}
+INV_NAME_RB_GOURD|Gorrag
+INV_NAME_RB_GREYRAG|{Szmatek=Raggle}
+INV_NAME_RB_HERMITBASIC|{Pustelnik Muszlowy=Shell Hermit}
+INV_NAME_RB_HERMITPOD|{Pustelnik Strąkowy=Pod Hermit}
+INV_NAME_RB_HERMITPOINT|{Pustelnik Stożkowy=Cone Hermit}
+INV_NAME_RB_ICEFLAKE|{Mneminit=Mneminite}
+INV_NAME_RB_ICEFLAKEGRAND|{Mnemonodyt=Mnemonodite}
+INV_NAME_RB_ICESHARD|Okara-kara
+INV_NAME_RB_JELLY|{Morski Żelik=Sea Gel}
+INV_NAME_RB_JELLYGRAND|{Wielki Morski Żelik=Grand Sea Gel}
+INV_NAME_RB_KELP_JELLY|Laoma
+INV_NAME_RB_KITE|Mandara
+INV_NAME_RB_LONGKITE|Floonid
+INV_NAME_RB_MOSQUITO|{Squitek=Squittle}
+INV_NAME_RB_MOSQUITO_SPIT|{Plujący Squitek=Spit Squittle}
+INV_NAME_RB_MOSS|{Mchopysk=Mosspuggle}
+INV_NAME_RB_MUCKBABY|{Młody Slubber=Scradlug}
+INV_NAME_RB_MUCKLIP|{Błotowarg=Mucklip}
+INV_NAME_RB_PONDSKATER|{Stawopollo=Pondpollo}
+INV_NAME_RB_PRAWNBABY|{Krewiczek=Squibble}
+INV_NAME_RB_REDLEAF|{Szarolist=Greyleaf}
+INV_NAME_RB_REDWING|{Białoskrzydł=Whitewing}
+INV_NAME_RB_RED_CRAB|{Czerwony Grendis=Red Grendis}
+INV_NAME_RB_ROCK|{Chrupek=Chuttle}
+INV_NAME_RB_ROCKGLOW|{Klejnotowy Chrupek=Gem Chuttle}
+INV_NAME_RB_SAIL|Salornia
+INV_NAME_RB_SCUTTLER|{Drobek=Scutter}
+INV_NAME_RB_SEAHORSE|{Sorsza=Sorsha}
+INV_NAME_RB_SEASLUG|Slig
+INV_NAME_RB_SEA_CRAB|{Morski Krabik=Sea Criggle}
+INV_NAME_RB_SERVITOR|{Służebny Lis=Servitor Lis}
+INV_NAME_RB_SHARDSWIMMER|{Odłamkopłetw=Shardfin}
+INV_NAME_RB_SPINDLE|{Wrzecionopłetw=Spindlefin}
+INV_NAME_RB_STICKINSECT|{Drzazgopływ=Splinterswim}
+INV_NAME_RB_SWAMPWORM|Morg
+INV_NAME_RB_TARSLUG|{Lawoślimaczek=Lavaslig}
+INV_NAME_RB_URCHIN|{Solny Jeżowiec=Salt Urchin}
+INV_NAME_RB_WHITEFLIT|Fleur
+INV_NAME_RB_WISPCROAK|{Ooglik=Ooglig}
+INV_NAME_RB_WORM|Lydra
+INV_NAME_SALT|{Sól=Salt}
+INV_NAME_SUB_HANGING_SHELLS|{Jasne Muszelki=Bright Shells}
+MQ_BAY_CREST_DESC|Odzyskaj skorupę skradzioną przez łupieżców.
+MQ_BAY_CREST_NAME|Siła morza
+MQ_BAY_CREST_PT2_DESC|Rozwiąż zagadki łupieżców i odkryj bazę {Błękitnokrwistych=Bluebloods}.<br><br>Drogę wydzwonią cztery dzwony.<br><br>Dwa uderzenia ponad wyspą bliżej lądu.<br>Trzy przy najwyższej z muszli.<br>Jedno ostre w gnieździe kolczastych skorup.<br>Ostatni zew na skraju, gdzie sól bije o brzeg.
+MQ_BAY_CREST_PT3_DESC|Odzyskaj skradzioną skorupę w {Forcie Łupieżców=Scourer’s Fort}.
+RB_HINT_AQUEDUCT|W wodach, które niegdyś płynęły, a dziś są chore i stęchłe.
+RB_HINT_CITADEL|Na szczycie wielkiej cytadeli, w rwącej wodzie.
+RB_HINT_DEEPCAVE|Czekają w mroku, w najgłębszej głębi morza.
+RB_HINT_DEEPCAVE_PLASMIUM|Czekają w mroku, w najgłębszej głębi morza.<br>Ich skorupy opanowała obca substancja.
+RB_HINT_DOCKS|Przy stalowych budowlach, które wydobywają płonący kamień.
+RB_HINT_FARFIELDS|Na spopielonych polach u podstawy Pharloom.
+RB_HINT_GAMORGA|Wokół wyspy spowitej burzą.<br>Ich skorupy opanowała obca substancja.
+RB_HINT_GREYMOOR|Na wrzosowiskach, w nieruchomych, ciemnych sadzawkach.
+RB_HINT_KELPCAVES|W mokrych jaskiniach, zduszonych solą i wodorostami.
+RB_HINT_KELPCAVES_PLASMIUM|W mokrych jaskiniach, zduszonych solą i wodorostami.<br>Ich skorupy opanowała obca substancja.
+RB_HINT_LAVA|Pod kośćmi, w jeziorach lawy.
+RB_HINT_MOSS|W bujnym mchu, daleko od tych wód.
+RB_HINT_PEAK|Szukaj wewnątrz oszronionego szczytu.
+RB_HINT_SHELLWOOD|Kryje się w splątanym lesie.
+RB_HINT_SINNERSROAD|Zarzuć wędkę obok licznych klatek.
+RB_HINT_SLAB|W więziennej twierdzy, gdzie skorupa styka się z kamieniem.
+RB_HINT_SPRINTMASTER_CAVE|Za skrzącą się wodą, w kościach pradawnej bestii.
+RB_HINT_SWAMP|W wodach zduszonych czerwiami i błotem.
+RB_HINT_UNDERSEA|Pływają w rozległym, ciemnym morzu.
+RB_HINT_UNDERSTORE|W hutniczych sadzawkach, zakopanych pod złoconą stolicą.
+RB_HINT_VERDANIA|Żyło niegdyś w zielonych jaskiniach zagubionych w czasie. Czy mogło przetrwać?
+RB_HINT_WEAVE|Obok mchu, w świątyni pająków.
+RB_HINT_WHITELAKE|Pływa płytko w najczystszych, najbledszych wodach.
+RB_HINT_WISP|Ponad szarymi równinami, w gęsto zarośniętym gaju.
+SALT_SATCHEL_DESC|Gruby worek soli z {Podmorza=Undersea}, żrącej dla skorup robaków.<br><br>Zwiększa siłę naładowanych ciosów {Igłą=Needle}.
+SALT_SATCHEL_NAME|{Solna Sakwa=Salt Satchel}
+MQ_BAY_PIRATES_DESC|Pokonaj {Błękitnokrwistych=Bluebloods} z {Zatoki Pharloom=Pharloom Bay}.
+MQ_BAY_PIRATES_NAME|Pokonaj {Błękitnokrwistych=Bluebloods}
+QUEST_BAY_DONATE_1_DESC_WALL|{Błękitnokrwiści=Bluebloods} zabrali nam prawie wszystko. My, co zostaliśmy, powoli głodujemy. Kto coś ma, niech się podzieli! Błagamy!
+QUEST_BAY_DONATE_1_TITLE|Łaska dla złupionych
+QUEST_BAY_DONATE_2_DESC_WALL|Atak łupieżców mocno poranił nasz dom, ale odbudujemy go, jeśli każdy przyłoży szpon... albo parę różańców!
+QUEST_BAY_DONATE_2_TITLE|Odbudowa zatoki
+QUEST_BAY_DONATE_LOC|Mieszkańcy {Zatoki Pharloom=Pharloom Bay}
+QUEST_BAY_FINAL_TREASURE|Sea of Sorrow
+QUEST_BAY_FINAL_TREASURE_DESC|Znajdź {Kamień Przewodni=Lodestone}, zagubiony w {Zatopionych Głębiach=Drowned Depths} {Podmorza=Undersea}.
+QUEST_BAY_FINAL_TREASURE_FINALDESC|Popłyń na {Skałę Wylęgu=Hatchery Rock} i zdobądź skarb wyspy przed {Błękitnokrwistymi=Bluebloods}.
+QUEST_BAY_FINAL_TREASURE_PRE_INV|Porozmawiaj z Meego na szczycie {Fortu Łupieżców=Scourer’s Fort}.
+QUEST_BAY_FINAL_TREASURE_PRE_LOC|Meego, na szczycie {Fortu Łupieżców=Scourer’s Fort}
+QUEST_BAY_FINAL_TREASURE_PRE_WALL|Hej! Ty, co postawiłaś się kapitanowi, mam ci coś do powiedzenia w moich komnatach na szczycie fortu. Może wiem, jak możemy sobie nawzajem pomóc...
+QUEST_BAY_FINAL_TREASURE_READY|Zanieś {Kamień Przewodni=Lodestone} do Meego na szczycie {Fortu Łupieżców=Scourer’s Fort}.
+QUEST_BAY_LOC|Mieszkańcy {Zatoki Pharloom=Pharloom Bay}
+QUEST_COURIER_BAY_ACCESS_INV|Otwórz na nowo drogę między Pharloom a jego zapomnianym morzem. Przejście mogło się znaleźć w pobliżu Fleatopii.
+QUEST_COURIER_BAY_ACCESS_LOC|Tipp i Pill z Bellhart
+QUEST_COURIER_BAY_ACCESS_PRE_DESC|Doszły nas kuszące plotki o tajnej-tajnej drodze do zapomnianej zatoki Pharloom! Kto może pomóc nam szukać, niech przyjdzie szybko-szybko!
+QUEST_COURIER_BAY_ACCESS_PRE_INV|Porozmawiaj z kurierami Tippem i Pillem w Bellhart.
+QUEST_COURIER_BAY_ACCESS_READY|Zdaj relację kurierom Tippowi i Pillowi w Bellhart.
+QUEST_COURIER_BAY_ACCESS_TITLE|Zapomniane morze
+QUEST_COURIER_BAY_DESC|Dostarcz zapasy Brackowi w {Zatoce Pharloom=Pharloom Bay}.
+QUEST_COURIER_BAY_LOC|{Zatoka Pharloom=Pharloom Bay}
+QUEST_COURIER_BAY_NAME|Zapasy dla {Zatoki Pharloom=Pharloom Bay}
+QUEST_FISHERGEAR_DESC_INV|Zbierz {Błystki na Krewiki=Squib Jigs} w {Zatoce Pharloom=Pharloom Bay} i na pobliskich wyspach.
+QUEST_FISHERGEAR_DESC_READY|Oddaj {Błystki na Krewiki=Squib Jigs} przy ścianie życzeń w {Zatoce Pharloom=Pharloom Bay} i odbierz nagrodę.
+QUEST_FISHERGEAR_DESC_WALL|Nie ma już nikogo, kto umiałby robić porządne, trwałe błystki. Kto znajdzie jakieś w okolicy zatoki, niech je nam przyniesie.
+QUEST_FISHERGEAR_TITLE|Odzyskaj {Błystki na Krewiki=Squib Jigs}
+QUEST_GIANT_GULL_DESC|Zapoluj na Abershama {Nienasyconego=the Insatiable} na szczycie {Skalnych Filarów=Pillars} w pobliżu {Zatoki Pharloom=Pharloom Bay}.
+QUEST_GIANT_GULL_DESC_READY|Zanieś {Pióropusz Grolla=Groll Plume} do Gurly w {Słonej Skorupie=Salty Shell}.
+QUEST_GIANT_GULL_LOC|Gurly {ze Słonej Skorupy=z Salty Shell}
+QUEST_GIANT_GULL_PRE_DESC|Porozmawiaj z Gurly w {Słonej Skorupie=Salty Shell}.
+QUEST_GIANT_GULL_PRE_DESC_WALL|Abersham, ta podła, skrzecząca bestia, wrócił i daje nam popalić! Przybywaj czym prędzej do {Słonej Skorupy=Salty Shell}, to opowiem o naszych nieszczęściach.
+QUEST_GIANT_GULL_TITLE|Abersham {Nienasycony=the Insatiable}
+QUEST_GULLEGGS_DESC_INV|Zbierz Jaja Grolli z klifów nad {Zatoką Pharloom=Pharloom Bay}.
+QUEST_GULLEGGS_DESC_READY|Oddaj Jaja Grolli przy ścianie życzeń w {Zatoce Pharloom=Pharloom Bay} i odbierz nagrodę.
+QUEST_GULLEGGS_DESC_WALL|W zatoce strasznie brakuje przynęty. Ktoś musi się wdrapać na klify i podebrać trochę świeżych jaj tym skrzeczącym Grollom!
+QUEST_GULLEGGS_TITLE|Zbieranie jaj
+QUEST_OBTAIN_LIGHTNING_SHIELD_DESC|Pomóż wędkarzom zagubionym na morzu w pobliżu Gamorgi.<br><br>Popłyń do ich tratwy z {Przewoźniczką=Boatbug} z {Zatoki Pharloom=Pharloom Bay}.
+QUEST_OBTAIN_LIGHTNING_SHIELD_NAME|Dryfujące robaki
+QUEST_ROD_DESC|Łów wędką różne gatunki stworzeń w wodach Pharloom.
+QUEST_ROD_DESC_COMPLETABLE|Wróć do {Solnego Sługi=Saltservanta} Scratcha w {Dworze Solnobrzeg=Saltbreak Manor}, by obejrzał sieć.
+QUEST_ROD_TITLE|Obrzęd wędkarza
+QUEST_TYPE_CATCH_TITLE|Połów

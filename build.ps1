@@ -1,0 +1,68 @@
+﻿# Buduje plugin i pakuje do release\ dwie paczki oraz SHA256SUMS.txt:
+#   SilksongPL-<wersja>.zip               instalator, BepInEx i spolszczenie
+#   SilksongPL-<wersja>-sam-plugin.zip    samo spolszczenie, do rozpakowania w folderze gry
+# Potrzebne: .NET SDK i gra z zainstalowanym BepInEx 5. Uruchom: powershell -File build.ps1 -GameDir "D:\Gry\Hollow Knight Silksong"
+param([string]$GameDir = "C:\Program Files (x86)\GOG Galaxy\Games\Hollow Knight Silksong")
+
+$ErrorActionPreference = "Stop"
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+Set-Location $root
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+
+$BepInExUrl = "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip"
+$BepInExSha256 = "6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755"
+
+function Get-Sha256([string]$path) {
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    $stream = [System.IO.File]::OpenRead($path)
+    try { return ([BitConverter]::ToString($sha.ComputeHash($stream)) -replace '-', '').ToLower() }
+    finally { $stream.Dispose(); $sha.Dispose() }
+}
+
+# Compress-Archive w PowerShellu 5.1 zapisuje ścieżki z odwrotnym ukośnikiem, więc archiwum powstaje ręcznie.
+function New-Zip([string]$sourceDir, [string]$zipPath) {
+    if (Test-Path $zipPath) { Remove-Item $zipPath }
+    $base = (Resolve-Path $sourceDir).Path.TrimEnd('\')
+    $fs = [System.IO.File]::Create($zipPath)
+    $zip = New-Object System.IO.Compression.ZipArchive($fs, [System.IO.Compression.ZipArchiveMode]::Create)
+    try {
+        foreach ($f in Get-ChildItem $base -Recurse -File) {
+            $name = $f.FullName.Substring($base.Length + 1).Replace('\', '/')
+            [void][System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $f.FullName, $name, [System.IO.Compression.CompressionLevel]::Optimal)
+        }
+    } finally { $zip.Dispose(); $fs.Dispose() }
+}
+
+$csproj = Join-Path $root "src\SilksongPL.csproj"
+$version = ([xml](Get-Content $csproj)).Project.PropertyGroup.Version | Where-Object { $_ } | Select-Object -First 1
+dotnet build $csproj -c Release "-p:GameDir=$($GameDir.TrimEnd('\'))"
+if ($LASTEXITCODE -ne 0) { throw "dotnet build nie powiódł się" }
+$plugin = Join-Path $root "dist\SilksongPL\SilksongPL.dll"
+$texts = Join-Path $root "spolszczenie.txt"
+
+$cache = Join-Path $root "build\cache"
+New-Item -ItemType Directory -Force $cache | Out-Null
+$bepZip = Join-Path $cache "BepInEx_win_x64_5.4.23.6.zip"
+if (-not (Test-Path $bepZip)) { Invoke-WebRequest -Uri $BepInExUrl -OutFile $bepZip }
+$hash = Get-Sha256 $bepZip
+if ($hash -ne $BepInExSha256) { throw "Zła suma kontrolna BepInEx ($hash)" }
+
+$release = Join-Path $root "release"
+if (Test-Path $release) { Remove-Item $release -Recurse -Force }
+
+$easy = Join-Path $release "SilksongPL-$version"
+New-Item -ItemType Directory -Force $easy | Out-Null
+Copy-Item $plugin, $texts, $bepZip, "$root\LICENSE", "$root\THIRD-PARTY-NOTICES.md" $easy
+Copy-Item "$root\installer\*" $easy
+New-Zip $easy "$easy.zip"
+
+$light = Join-Path $release "SilksongPL-$version-sam-plugin"
+$pluginDir = Join-Path $light "BepInEx\plugins\SilksongPL"
+New-Item -ItemType Directory -Force $pluginDir | Out-Null
+Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt" $pluginDir
+New-Zip $light "$light.zip"
+
+$lines = foreach ($f in "$easy.zip", "$light.zip") { "{0} *{1}" -f (Get-Sha256 $f), (Split-Path -Leaf $f) }
+[System.IO.File]::WriteAllText((Join-Path $release "SHA256SUMS.txt"), ($lines -join "`n") + "`n")
+$lines

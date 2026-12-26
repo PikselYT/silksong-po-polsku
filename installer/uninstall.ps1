@@ -1,0 +1,112 @@
+﻿# Odinstalowuje spolszczenie. Zamiast tego pliku uruchom Odinstaluj.bat.
+param(
+    [string]$GameDir = "",
+    [switch]$NoPause,
+    [switch]$RemoveBepInEx   # usuwa BepInEx bez pytania (tylko jeśli wgrał go ten instalator i nie ma innych modów)
+)
+
+$ErrorActionPreference = "Stop"
+$GameName = "Hollow Knight Silksong"
+$Here = Split-Path -Parent $MyInvocation.MyCommand.Path
+
+function Done([int]$code) {
+    if (-not $NoPause) { Read-Host "Naciśnij Enter, żeby zamknąć" | Out-Null }
+    exit $code
+}
+
+function Fail([string]$msg) {
+    Write-Host ""
+    Write-Host "[BŁĄD] $msg" -ForegroundColor Red
+    Done 1
+}
+
+function Test-GameDir($dir) {
+    return $dir -and (Test-Path (Join-Path $dir "$GameName.exe")) -and (Test-Path (Join-Path $dir "${GameName}_Data\Managed\Assembly-CSharp.dll"))
+}
+
+function Get-SteamLibraries {
+    $roots = @()
+    foreach ($key in 'HKCU:\Software\Valve\Steam', 'HKLM:\SOFTWARE\WOW6432Node\Valve\Steam', 'HKLM:\SOFTWARE\Valve\Steam') {
+        try {
+            $p = Get-ItemProperty -Path $key -ErrorAction Stop
+            foreach ($n in 'SteamPath', 'InstallPath') { if ($p.$n) { $roots += $p.$n } }
+        } catch { }
+    }
+    foreach ($e in ${env:ProgramFiles(x86)}, $env:ProgramFiles) { if ($e) { $roots += (Join-Path $e 'Steam') } }
+    $libs = @()
+    foreach ($r in ($roots | Select-Object -Unique)) {
+        if (-not (Test-Path $r)) { continue }
+        $libs += $r
+        $vdf = Join-Path $r 'steamapps\libraryfolders.vdf'
+        if (Test-Path $vdf) {
+            foreach ($m in [regex]::Matches((Get-Content $vdf -Raw), '"path"\s+"([^"]+)"')) {
+                $libs += $m.Groups[1].Value.Replace('\\', '\')
+            }
+        }
+    }
+    return $libs | Where-Object { Test-Path $_ } | ForEach-Object { [IO.Path]::GetFullPath($_) } | Select-Object -Unique
+}
+
+function Get-GogDirs {
+    foreach ($key in 'HKLM:\SOFTWARE\WOW6432Node\GOG.com\Games', 'HKLM:\SOFTWARE\GOG.com\Games') {
+        if (Test-Path $key) {
+            foreach ($g in Get-ChildItem $key) { $p = (Get-ItemProperty $g.PSPath).path; if ($p) { $p } }
+        }
+    }
+}
+
+function Find-GameDir {
+    if ($GameDir) {
+        if (Test-GameDir $GameDir) { return (Resolve-Path $GameDir).Path }
+        Fail "'$GameDir' nie wygląda na folder gry (brakuje $GameName.exe)."
+    }
+    if (Test-GameDir $Here) { return $Here }
+    foreach ($lib in Get-SteamLibraries) {
+        $candidate = Join-Path $lib "steamapps\common\$GameName"
+        if (Test-GameDir $candidate) { return $candidate }
+    }
+    foreach ($candidate in Get-GogDirs) { if (Test-GameDir $candidate) { return $candidate } }
+    return $null
+}
+
+function Select-GameDir {
+    Write-Host "Nie udało się znaleźć gry. Wskaż folder, w którym jest '$GameName.exe'."
+    Add-Type -AssemblyName System.Windows.Forms
+    $dlg = New-Object System.Windows.Forms.FolderBrowserDialog
+    $dlg.Description = "Wskaż folder gry (ten z plikiem $GameName.exe)"
+    if ($dlg.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { Fail "Nie wybrano folderu." }
+    if (-not (Test-GameDir $dlg.SelectedPath)) { Fail "W tym folderze nie ma $GameName.exe." }
+    return $dlg.SelectedPath
+}
+
+$game = Find-GameDir
+if (-not $game) { $game = Select-GameDir }
+if (Get-Process -Name $GameName -ErrorAction SilentlyContinue) { Fail "Gra jest uruchomiona. Zamknij ją i spróbuj ponownie." }
+
+Write-Host ""
+Write-Host "=== Usuwanie spolszczenia Sea of Sorrow ===" -ForegroundColor Cyan
+Write-Host "Folder gry: $game"
+
+$bepInEx = Join-Path $game "BepInEx"
+foreach ($p in (Join-Path $bepInEx "plugins\SilksongPL"), (Join-Path $bepInEx "config\pikselyt.silksong.pl.cfg")) {
+    if (Test-Path $p) { Remove-Item $p -Recurse -Force }
+}
+Write-Host "Spolszczenie usunięte."
+
+$plugins = Join-Path $bepInEx "plugins"
+$otherMods = (Test-Path $plugins) -and (Get-ChildItem $plugins -Force | Select-Object -First 1)
+if ((Test-Path (Join-Path $bepInEx ".installed_by_silksongpl")) -and -not $otherMods) {
+    $answer = if ($RemoveBepInEx) { "t" } else { Read-Host "BepInEx wgrał ten instalator, a innych modów nie ma. Usunąć go też? (t/N)" }
+    if ($answer -match '^[tTyY]') {
+        foreach ($item in 'winhttp.dll', 'doorstop_config.ini', '.doorstop_version', 'changelog.txt', 'BepInEx') {
+            $p = Join-Path $game $item
+            if (Test-Path $p) { Remove-Item $p -Recurse -Force }
+        }
+        Write-Host "BepInEx usunięty."
+    }
+} else {
+    Write-Host "BepInEx zostaje bez zmian."
+}
+Write-Host ""
+Write-Host "Gotowe." -ForegroundColor Green
+Done 0
