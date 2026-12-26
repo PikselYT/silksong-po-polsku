@@ -18,7 +18,16 @@ Mod tłumaczy **całą grę i dodatek**, ponad 6200 tekstów: dialogi, notatki, 
 
 Zrzuty pochodzą z początku gry.
 
-Font dialogów w grze nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
+## Co potrafi
+
+* **Cała gra i dodatek po polsku.** Dialogi, dziennik, zadania, mapa, ekwipunek, menu i osiągnięcia.
+* **Szybkie przełączanie klawiszem F3.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia, która jest na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
+* **Nazwy własne po polsku albo oryginalne.** Jeśli wolisz Shellwood od Skorupiego Boru, jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
+* **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
+* **Zakładka Mody w menu gry.** Wszystko ustawiasz w grze, bez grzebania w plikach, także z menu pauzy.
+* **Nie rusza plików gry ani zapisów.** Odinstalowuje się jednym skryptem.
+
+Szybkie przełączanie i najnowsze poprawki nazw są na razie w kodzie na gałęzi `main`, do paczki trafią w następnym wydaniu.
 
 ## Instalacja
 
