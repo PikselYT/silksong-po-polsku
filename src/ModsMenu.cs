@@ -118,6 +118,13 @@ namespace SilksongPL
             else builtFor.UIGoToOptionsMenu();
         }
 
+        /// <summary>Po zmianie ustawień poza zakładką, na przykład klawiszem.</summary>
+        public static void Refresh()
+        {
+            RefreshRows();
+            RefreshTitles();
+        }
+
         private static void RefreshRows()
         {
             foreach (var row in rows) if (row.Key) row.Key.selectedOptionIndex = row.Value.Get();

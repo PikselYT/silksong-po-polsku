@@ -58,9 +58,13 @@ namespace SilksongPL
         [HarmonyPatch(typeof(Language), nameof(Language.Get), typeof(string), typeof(string))]
         public static class GetFromSheet
         {
-            private static void Postfix(string key, ref string __result)
+            private static void Postfix(string key, string sheetTitle, ref string __result)
             {
-                if (!string.IsNullOrEmpty(__result) && TryGet(key, out string text)) __result = text;
+                if (string.IsNullOrEmpty(__result)) return;
+                LiveSwitch.Remember(__result, sheetTitle, key);
+                if (!TryGet(key, out string text)) return;
+                __result = text;
+                LiveSwitch.Remember(text, sheetTitle, key);
             }
         }
     }
