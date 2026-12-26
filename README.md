@@ -7,9 +7,19 @@
   <img alt="Windows" src="https://img.shields.io/badge/system-Windows-0078d4">
 </p>
 
-<p align="center"><img src="docs/mszysta-grota.jpg" alt="Pierwsza lokacja w grze z polskim tytułem Mszysta Grota" width="760"></p>
+## Co dostajesz
 
-Mod tłumaczy **całą grę i dodatek**, ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, menu, ekwipunek oraz nazwy lokacji, bossów i przedmiotów. Po angielsku zostaje tylko lista twórców.
+* **Całą grę i dodatek Sea of Sorrow po polsku.** Ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, mapa, ekwipunek, menu i osiągnięcia. Po angielsku zostaje tylko lista twórców.
+* **Klawisz F3: polski i oryginał na zmianę.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
+* **Nazwy własne po polsku albo oryginalne.** Wolisz Shellwood od Skorupiego Boru? Jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
+* **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
+* **Ustawienia w menu gry.** Zakładka Mody w menu głównym i w opcjach, także z menu pauzy. Bez grzebania w plikach.
+* **Instalację i aktualizację jednym kliknięciem.** `Zainstaluj.bat` sam znajduje grę (Steam albo GOG), a `Aktualizuj.bat` pobiera nowe wydanie i na życzenie najświeższe poprawki tekstów.
+* **Nietknięte pliki gry i zapisy.** Mod działa obok gry i odinstalowuje się jednym skryptem.
+
+Dla jasności: tłumaczenie przygotowało AI (Claude), a poprawki nanosimy na bieżąco. Działa na Windowsie. Jeśli wolisz tłumaczenie pisane przez ludzi, zajrzyj do sekcji [Inne polskie spolszczenia](#inne-polskie-spolszczenia).
+
+<p align="center"><img src="docs/mszysta-grota.jpg" alt="Pierwsza lokacja w grze z polskim tytułem Mszysta Grota" width="760"></p>
 
 | | |
 |---|---|
@@ -17,18 +27,6 @@ Mod tłumaczy **całą grę i dodatek**, ponad 6200 tekstów: dialogi, notatki, 
 | ![Spotkanie z karawaną pcheł](docs/pchla-karawana.jpg) | ![Menu główne po polsku z przyciskiem Mody](docs/menu-glowne.jpg) |
 
 Zrzuty pochodzą z początku gry.
-
-## Co potrafi
-
-* **Cała gra i dodatek po polsku.** Dialogi, dziennik, zadania, mapa, ekwipunek, menu i osiągnięcia.
-* **Szybkie przełączanie klawiszem F3.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia, która jest na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
-* **Nazwy własne po polsku albo oryginalne.** Jeśli wolisz Shellwood od Skorupiego Boru, jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
-* **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
-* **Zakładka Mody w menu gry.** Wszystko ustawiasz w grze, bez grzebania w plikach, także z menu pauzy.
-* **Aktualizacja jednym kliknięciem.** `Aktualizuj.bat` sam pobiera nowe wydanie, a na życzenie także najświeższe poprawki tekstów z repozytorium.
-* **Nie rusza plików gry ani zapisów.** Odinstalowuje się jednym skryptem.
-
-Szybkie przełączanie i najnowsze poprawki nazw są na razie w kodzie na gałęzi `main`, do paczki trafią w następnym wydaniu.
 
 ## Instalacja
 
@@ -46,7 +44,7 @@ Szybkie przełączanie i najnowsze poprawki nazw są na razie w kodzie na gałę
 5. **Uruchom grę** tak jak zawsze, przez Steam, GOG albo skrót.
 6. **Ustaw język angielski**: *Options > Game > Language > English*. Mod podmienia angielskie teksty, więc przy innym języku nic nie zmieni.
 
-Gotowe: menu jest po polsku, a w menu głównym pojawia się przycisk **Mody**.
+Gotowe: menu jest po polsku, a w menu głównym pojawia się przycisk **Mody**. W trakcie gry **F3** przełącza polski i oryginalny tekst.
 
 > **Windows pokazuje niebieskie okno?** Kliknij *Więcej informacji*, potem *Uruchom mimo to*. Instalator to zwykły skrypt, można go przeczytać w `install.ps1`.
 >

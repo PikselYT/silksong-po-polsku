@@ -7,6 +7,10 @@ INSTALACJA
 
 USTAWIENIA W GRZE
   Mody w menu głównym: włączanie spolszczenia i wybór, czy nazwy własne mają być po polsku.
+  Klawisz F3: w każdej chwili przełącza polski i oryginalny tekst, także w środku rozmowy.
+
+AKTUALIZACJA
+  Zamknij grę i uruchom Aktualizuj.bat z folderu BepInEx\plugins\SilksongPL w grze.
 
 ODINSTALOWANIE
   Kliknij dwukrotnie Odinstaluj.bat.

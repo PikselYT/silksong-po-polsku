@@ -152,4 +152,5 @@ try {
 Write-Host ""
 Write-Host "Gotowe!" -ForegroundColor Green
 Write-Host "Ustaw w grze język angielski. Spolszczenie włączysz i wyłączysz w menu głównym, w zakładce Mody."
+Write-Host "Klawisz F3 w każdej chwili przełącza polski i oryginalny tekst."
 Done 0

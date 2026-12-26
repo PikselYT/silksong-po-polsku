@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace SilksongPL
 {
-    [BepInPlugin(Id, "Silksong po polsku", "2.0.1")]
+    [BepInPlugin(Id, "Silksong po polsku", "2.1.0")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Id = "pikselyt.silksong.pl";
