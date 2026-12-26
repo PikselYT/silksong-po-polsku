@@ -5,14 +5,14 @@ using UnityEngine;
 
 namespace SilksongPL
 {
-    [BepInPlugin(Id, "Silksong po polsku", "1.0.0")]
+    [BepInPlugin(Id, "Silksong po polsku", "2.0.0")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Id = "pikselyt.silksong.pl";
 
         private void Awake()
         {
-            var on = Config.Bind("Spolszczenie", "Wlaczone", true, "Polskie teksty dodatku Sea of Sorrow (gra musi być ustawiona na angielski).");
+            var on = Config.Bind("Spolszczenie", "Wlaczone", true, "Polskie teksty całej gry i dodatku Sea of Sorrow (gra musi być ustawiona na angielski).");
             var names = Config.Bind("Spolszczenie", "OryginalneNazwy", false, "Nazwy własne (miejsca, postacie, przedmioty) zostają po angielsku, reszta tekstu jest po polsku.");
             PolishText.Enabled = on.Value;
             PolishText.EnabledChanged = v => on.Value = v;
@@ -22,9 +22,9 @@ namespace SilksongPL
             var harmony = new Harmony(Id);
             harmony.PatchAll(typeof(PolishText.GetFromSheet));
             PolishFont.Install();
-            ModsMenu.AddOption("Spolszczenie", "Polskie teksty dodatku Sea of Sorrow. Wymaga angielskiej wersji gry.",
+            ModsMenu.AddOption("Spolszczenie", "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.",
                 new[] { "Wyłączone", "Włączone" }, () => PolishText.Enabled ? 1 : 0, i => PolishText.SetEnabled(i == 1));
-            ModsMenu.AddOption("Nazwy własne", "Miejsca, postacie i przedmioty, na przykład Grozoszpon albo Dreadclaw.",
+            ModsMenu.AddOption("Nazwy własne", "Miejsca, postacie i przedmioty, na przykład Muszlowy Las albo Shellwood.",
                 new[] { "Po polsku", "Oryginalne" }, () => PolishText.OriginalNames ? 1 : 0, i => PolishText.SetOriginalNames(i == 1));
             ModsMenu.Install(harmony);
             Log.Info("wczytano tekstów: " + PolishText.Count);

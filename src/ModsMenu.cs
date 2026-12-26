@@ -27,12 +27,15 @@ namespace SilksongPL
         private static readonly FieldInfo entrySelectable = AccessTools.Field(entryType, "selectable");
 
         private static UIManager builtFor;
-        private static MenuScreen gameOptions;
+        private static MenuScreen gameOptions, optionsScreen;
+        private static bool openingFromMain;
 
         /// <summary>Ekran zakładki, null dopóki menu gry się nie wczyta.</summary>
         public static MenuScreen Screen { get; private set; }
         /// <summary>Przycisk „Mods" w opcjach.</summary>
         public static MenuButton Button { get; private set; }
+        /// <summary>Przycisk „Mods" w menu głównym.</summary>
+        public static MenuButton MainButton { get; private set; }
 
         /// <summary>Dodaje wiersz do zakładki. Wołać z Awake pluginu, zanim wczyta się menu.</summary>
         public static void AddOption(string label, string description, string[] values, Func<int> get, Action<int> set) =>
@@ -42,6 +45,7 @@ namespace SilksongPL
         {
             harmony.PatchAll(typeof(MenuReady));
             harmony.PatchAll(typeof(OpenGameOptions));
+            harmony.PatchAll(typeof(OpenOptions));
             harmony.PatchAll(typeof(OptionChanged));
         }
 
@@ -66,6 +70,16 @@ namespace SilksongPL
             }
         }
 
+        /// <summary>To samo dla „Options", bo z menu głównego zakładka otwiera się w ich miejscu.</summary>
+        [HarmonyPatch(typeof(UIManager), "GoToOptionsMenu")]
+        public static class OpenOptions
+        {
+            public static void Prefix(UIManager __instance)
+            {
+                if (builtFor == __instance && optionsScreen && !openingFromMain) __instance.optionsMenuScreen = optionsScreen;
+            }
+        }
+
         [HarmonyPatch(typeof(MenuOptionHorizontal), "UpdateSetting")]
         public static class OptionChanged
         {
@@ -79,9 +93,29 @@ namespace SilksongPL
 
         private static void Open()
         {
+            RefreshRows();
             builtFor.gameOptionsMenuScreen = Screen;
-            foreach (var row in rows) if (row.Key) row.Key.selectedOptionIndex = row.Value.Get();
             builtFor.StartCoroutine(builtFor.GoToGameOptionsMenu());
+        }
+
+        private static void OpenFromMain()
+        {
+            RefreshRows();
+            builtFor.optionsMenuScreen = Screen;
+            openingFromMain = true;
+            try { builtFor.UIGoToOptionsMenu(); }
+            finally { openingFromMain = false; }
+        }
+
+        private static void Close()
+        {
+            if (builtFor.optionsMenuScreen == Screen) builtFor.UILeaveOptionsMenu();
+            else builtFor.UIGoToOptionsMenu();
+        }
+
+        private static void RefreshRows()
+        {
+            foreach (var row in rows) if (row.Key) row.Key.selectedOptionIndex = row.Value.Get();
         }
 
         private static void Build(UIManager ui)
@@ -89,8 +123,10 @@ namespace SilksongPL
             rows.Clear();
             builtFor = ui;
             gameOptions = ui.gameOptionsMenuScreen;
+            optionsScreen = ui.optionsMenuScreen;
             BuildScreen(ui);
             BuildButton(ui);
+            if (ui.mainMenuButtons && ui.mainMenuButtons.optionsButton) BuildMainButton(ui.mainMenuButtons);
             Log.Info("zakładka Mods dodana do opcji");
         }
 
@@ -130,6 +166,7 @@ namespace SilksongPL
             if (defaults) UnityEngine.Object.DestroyImmediate(defaults.gameObject);
 
             Screen = screen.GetComponent<MenuScreen>();
+            SetAction(Screen.backButton, Close);
             var list = screen.GetComponent<MenuButtonList>();
             SetEntries(list, optionRows.Select(NewEntry).Concat(Entries(list).Where(e => IsFor(e, Screen.backButton))));
 
@@ -147,20 +184,55 @@ namespace SilksongPL
             row.name = "ModsOptions";
             Button = row.GetComponentInChildren<MenuButton>(true);
             Button.name = "ModsOptionsButton";
-            Remove<AutoLocalizeTextUI>(Button.gameObject);
-            SetText(Button.transform.Find("Menu Button Text"), "Mods");
-            var trigger = Button.GetComponent<EventTrigger>();
-            if (trigger) trigger.triggers = trigger.triggers.Where(t => t.eventID == EventTriggerType.Cancel).ToList();
-            Button.OnSubmitPressed = new UnityEvent();
-            Button.OnSubmitPressed.AddListener(Open);
+            SetLabel(Button);
+            SetAction(Button, Open);
             row.transform.SetParent(content, false);
             UnityEngine.Object.Destroy(workshop);
 
-            var list = ui.optionsMenuScreen.GetComponent<MenuButtonList>();
+            InsertEntry(ui.optionsMenuScreen.GetComponent<MenuButtonList>(), Button, ui.optionsMenuScreen.backButton, after: false);
+        }
+
+        /// <summary>Lista przycisków ekranu ustala, dokąd prowadzą strzałki i pad.</summary>
+        private static void InsertEntry(MenuButtonList list, Selectable added, Selectable next, bool after)
+        {
             object[] entries = Entries(list).ToArray();
-            int back = Array.FindIndex(entries, e => IsFor(e, ui.optionsMenuScreen.backButton));
-            if (back < 0) back = entries.Length;
-            SetEntries(list, entries.Take(back).Append(NewEntry(Button)).Concat(entries.Skip(back)));
+            int at = Array.FindIndex(entries, e => IsFor(e, next));
+            at = at < 0 ? entries.Length : after ? at + 1 : at;
+            SetEntries(list, entries.Take(at).Append(NewEntry(added)).Concat(entries.Skip(at)));
+            if (list.isActiveAndEnabled) list.SetupActive();
+        }
+
+        private static void BuildMainButton(MainMenuOptions menu)
+        {
+            // wiersz to obiekt, który leży bezpośrednio w tym samym rodzicu co wiersz „Start Game"
+            Transform row = menu.optionsButton.transform;
+            while (row.parent && !menu.startButton.transform.IsChildOf(row.parent)) row = row.parent;
+            var workshop = new GameObject("SilksongPL");
+            workshop.SetActive(false);
+            GameObject copy = UnityEngine.Object.Instantiate(row.gameObject, workshop.transform, false);
+            copy.name = "ModsButton";
+            MainButton = copy.GetComponentInChildren<MenuButton>(true);
+            SetLabel(MainButton);
+            SetAction(MainButton, OpenFromMain);
+            copy.transform.SetParent(row.parent, false);
+            copy.transform.SetSiblingIndex(row.GetSiblingIndex() + 1);
+            UnityEngine.Object.Destroy(workshop);
+            InsertEntry(menu.GetComponent<MenuButtonList>(), MainButton, menu.optionsButton, after: true);
+        }
+
+        private static void SetLabel(MenuButton button)
+        {
+            foreach (var localized in button.GetComponentsInChildren<AutoLocalizeTextUI>(true)) UnityEngine.Object.DestroyImmediate(localized);
+            button.GetComponentInChildren<Text>(true).text = "Mods";
+        }
+
+        /// <summary>Kopia przycisku ma jeszcze akcję oryginału, więc zostaje tylko nasza.</summary>
+        private static void SetAction(MenuButton button, UnityAction action)
+        {
+            var trigger = button.GetComponent<EventTrigger>();
+            if (trigger) trigger.triggers = trigger.triggers.Where(t => t.eventID == EventTriggerType.Cancel).ToList();
+            button.OnSubmitPressed = new UnityEvent();
+            button.OnSubmitPressed.AddListener(action);
         }
 
         private static IEnumerable<object> Entries(MenuButtonList list) => ((Array)entriesField.GetValue(list)).Cast<object>();

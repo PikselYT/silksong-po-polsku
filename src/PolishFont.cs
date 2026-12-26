@@ -32,6 +32,7 @@ namespace SilksongPL
         /// <summary>Uzupełnia każdy wczytany font, który ma polskie znaki diakrytyczne osobno, ale nie ma gotowych liter.</summary>
         public static void AddMissing()
         {
+            FixMenuFont();
             foreach (var font in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
             {
                 if (added.ContainsKey(font) || !font.atlas || !font.material || font.characterDictionary == null) continue;
@@ -51,6 +52,18 @@ namespace SilksongPL
                 }
             }
         }
+
+        /// <summary>Menu używa Perpetui jako zwykłego fontu. Brakujące litery brał gruby zamiennik, a szeryfowy pasuje dużo lepiej.</summary>
+        private static void FixMenuFont()
+        {
+            foreach (var font in Resources.FindObjectsOfTypeAll<Font>())
+            {
+                if (font.name != "Perpetua" || font.fontNames.Contains(Serif[0])) continue;
+                font.fontNames = font.fontNames.Take(1).Concat(Serif).Concat(font.fontNames.Skip(1)).ToArray();
+            }
+        }
+
+        private static readonly string[] Serif = { "Garamond", "Times New Roman", "Liberation Serif" };
 
         private static TMP_FontAsset Build(TMP_FontAsset font)
         {

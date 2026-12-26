@@ -84,7 +84,7 @@ if (-not $game) { $game = Select-GameDir }
 if (Get-Process -Name $GameName -ErrorAction SilentlyContinue) { Fail "Gra jest uruchomiona. Zamknij ją i spróbuj ponownie." }
 
 Write-Host ""
-Write-Host "=== Usuwanie spolszczenia Sea of Sorrow ===" -ForegroundColor Cyan
+Write-Host "=== Usuwanie spolszczenia Silksonga ===" -ForegroundColor Cyan
 Write-Host "Folder gry: $game"
 
 $bepInEx = Join-Path $game "BepInEx"

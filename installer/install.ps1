@@ -1,4 +1,4 @@
-﻿# Instalator spolszczenia Sea of Sorrow. Zamiast tego pliku uruchom Zainstaluj.bat.
+﻿# Instalator spolszczenia Silksonga. Zamiast tego pliku uruchom Zainstaluj.bat.
 #
 # Co robi:
 #   1. znajduje folder gry (Steam, GOG) albo prosi o wskazanie
@@ -111,7 +111,7 @@ function Select-GameDir {
 }
 
 Write-Host ""
-Write-Host "=== Spolszczenie dodatku Sea of Sorrow ===" -ForegroundColor Cyan
+Write-Host "=== Spolszczenie Silksonga ===" -ForegroundColor Cyan
 Write-Host ""
 
 $game = Find-GameDir

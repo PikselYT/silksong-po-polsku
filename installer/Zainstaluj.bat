@@ -1,3 +1,3 @@
 @echo off
-title Spolszczenie Sea of Sorrow
+title Spolszczenie Silksonga
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0install.ps1" %*
