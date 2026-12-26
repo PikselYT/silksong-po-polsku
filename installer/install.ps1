@@ -143,6 +143,8 @@ try {
     }
     New-Item -ItemType Directory -Force $dest | Out-Null
     Copy-Item (Join-Path $Here "SilksongPL.dll"), (Join-Path $Here "spolszczenie.txt") $dest -Force
+    # skrypt aktualizacji leży obok moda, żeby był pod ręką także po usunięciu tej paczki
+    foreach ($f in 'Aktualizuj.bat', 'update.ps1') { if (Test-Path (Join-Path $Here $f)) { Copy-Item (Join-Path $Here $f) $dest -Force } }
 } catch [System.UnauthorizedAccessException] {
     Fail "Windows nie pozwala zapisywać w folderze gry. Kliknij Zainstaluj.bat prawym przyciskiem i wybierz 'Uruchom jako administrator'."
 }

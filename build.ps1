@@ -60,7 +60,7 @@ New-Zip $easy "$easy.zip"
 $light = Join-Path $release "SilksongPL-$version-sam-plugin"
 $pluginDir = Join-Path $light "BepInEx\plugins\SilksongPL"
 New-Item -ItemType Directory -Force $pluginDir | Out-Null
-Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt" $pluginDir
+Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1" $pluginDir
 New-Zip $light "$light.zip"
 
 $lines = foreach ($f in "$easy.zip", "$light.zip") { "{0} *{1}" -f (Get-Sha256 $f), (Split-Path -Leaf $f) }

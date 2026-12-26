@@ -25,6 +25,7 @@ Zrzuty pochodzą z początku gry.
 * **Nazwy własne po polsku albo oryginalne.** Jeśli wolisz Shellwood od Skorupiego Boru, jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
 * **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
 * **Zakładka Mody w menu gry.** Wszystko ustawiasz w grze, bez grzebania w plikach, także z menu pauzy.
+* **Aktualizacja jednym kliknięciem.** `Aktualizuj.bat` sam pobiera nowe wydanie, a na życzenie także najświeższe poprawki tekstów z repozytorium.
 * **Nie rusza plików gry ani zapisów.** Odinstalowuje się jednym skryptem.
 
 Szybkie przełączanie i najnowsze poprawki nazw są na razie w kodzie na gałęzi `main`, do paczki trafią w następnym wydaniu.
@@ -57,7 +58,15 @@ Tylko wtedy wystarczy samo wypakowanie. Pobierz `SilksongPL-<wersja>-sam-plugin.
 
 ### Aktualizacja
 
-Zrób to samo z nowszą paczką, nie trzeba niczego wcześniej usuwać. Ustawienia zostają, ale plik `spolszczenie.txt` jest nadpisywany, więc własne poprawki skopiuj wcześniej w inne miejsce.
+Zamknij grę i kliknij dwukrotnie `Aktualizuj.bat` w folderze `BepInEx\plugins\SilksongPL` w grze. Skrypt:
+
+1. sprawdza na GitHubie najnowsze wydanie i porównuje je z zainstalowanym,
+2. jeśli jest nowsze, pobiera paczkę, sprawdza jej sumę kontrolną i podmienia pliki moda,
+3. pyta, czy pobrać też najświeższe teksty prosto z repozytorium. Poprawki tłumaczenia trafiają tam częściej niż nowe wydania.
+
+Ustawienia zostają. Poprzednie teksty skrypt zachowuje obok jako `spolszczenie.poprzednie.txt`, więc własne poprawki nie przepadną, ale trzeba je przenieść ręcznie. Skrypt nie rusza plików gry ani zapisów i łączy się tylko z GitHubem.
+
+`Aktualizuj.bat` jest w paczkach od wersji 2.1.0. Starszą wersję zaktualizuj ręcznie: zrób to samo co przy instalacji, z nowszą paczką, bez usuwania czegokolwiek.
 
 ### Odinstalowanie
 

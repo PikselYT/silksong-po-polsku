@@ -1,6 +1,8 @@
 # Zmiany
 
 ## Niewydane
+- Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
+- Zmiana opcji w zakładce Mody od razu odświeża mapę i pozostałe napisy.
 - Szybkie przełączanie: klawisz F3 w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.
 
 Poprawki po porównaniu tekst po tekście z innym fanowskim spolszczeniem (NO DEER ALLOWED 1.3.1).
