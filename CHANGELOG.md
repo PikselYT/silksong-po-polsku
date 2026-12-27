@@ -12,6 +12,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „kaplica" tam, gdzie oryginał ma „shrine": Pierwsza Kaplica, Dzwonna Kaplica, Strażnik Kaplicy Seth i 27 miejsc w dialogach | „kapliczka": Pierwsza Kapliczka, Dzwonna Kapliczka, Strażnik Kapliczki Seth | „shrine" i „chapel" były jednym słowem; „kaplica" zostaje dla „chapel" (Kaplica Bestii, Zrujnowana Kaplica) |
 | „wrzosowiska" w dialogach (26 miejsc), przy krainie o nazwie „Szare Moczary" | „moczary" | mapa i postacie nazywały to samo miejsce różnie; „moor" jest tu podmokłe („soaked moors", „dark pools") |
 | boss „Wrzososkrzydły" (Moorwing) | „Skrzydło Moczarów" | po zmianie „moor" na moczary; nazwa trzyma oba człony oryginału i jest neutralna jak on (odrzucone: Moczaroskrzydły, Moczarnik, Szaroskrzydły, Postrach Moczarów) |
+| „Skrzydło Moczarów grasowało wśród wież Szarych Moczarów" | „…grasowało wśród tutejszych wież" | „Moczarów" dwa razy w jednym zdaniu |
 
 ## 2.1.1 (2026-12-27)
 

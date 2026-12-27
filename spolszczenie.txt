@@ -2613,7 +2613,7 @@ NOTE_UNDERSTORE_MITE_GIANT|W tym miejscu dotkniętym plagą {Jedwabiu=Silk} niew
 NOTE_UNDERSTORE_POKER|Harowali dla {Cytadeli=Citadel} bez ustanku, aż skorupy im zgięło i poszarzały, a teraz przez klątwę królestwa nawet śmierć nie przynosi im ulgi.
 NOTE_UNDERSTORE_SMALL|Tyle odpadów wali się w ich dziedzinie, że bez sztywnej skorupy robotnik nie miałby szans przeżyć.
 NOTE_UNDERSTORE_THROWER|Cena takiego przepychu... Czy dość uważnie przyglądałam się fundamentom własnego królestwa?
-NOTE_VAMPIRE_GNAT|Gdy jego opiekunowie dawno pomarli, {Skrzydło Moczarów grasowało=Moorwing grasował} wśród wież {Szarych Moczarów=Greymoor}, pożerając i przechodzących pielgrzymów, i robotników.
+NOTE_VAMPIRE_GNAT|Gdy jego opiekunowie dawno pomarli, {Skrzydło Moczarów grasowało wśród tutejszych wież=Moorwing grasował wśród wież Greymoor}, pożerając i przechodzących pielgrzymów, i robotników.
 NOTE_WEAVER_SERVITOR|Choć {Tkacze=Weavers} dawno odeszli z Pharloom, ten sługa wciąż wypełnia swoje zadanie.
 NOTE_WEAVER_SERVITOR_LARGE|Czas i żywioły ciężko uszkodziły tego sługę. Działa chaotycznie i chyba nie odróżnia już przyjaciela od wroga.
 NOTE_WHITE_PALACE_FLY|Niezdarna konstrukcja z upadłej dziedziny mojego ojca. Tylko głupiec wierzy, że pustkę da się ulepić tak, by słuchała rozkazów. 
