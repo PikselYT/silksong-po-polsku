@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silksong po polsku</title>
+<meta name="claude:search" content="Projekt strony nieoficjalnego spolszczenia gry Hollow Knight: Silksong z dodatkiem Sea of Sorrow. Na górze grafika dodatku, przycisk pobierania i cztery najważniejsze cechy. Niżej pokaz na prawdziwych zrzutach z gry z suwakiem: polski, polski z oryginalnymi nazwami, oryginał. Dalej oficjalne grafiki Sea of Sorrow, zrzuty z gry i instalacja w trzech krokach.">
+<meta name="description" content="Nieoficjalne spolszczenie Hollow Knight: Silksong razem z dodatkiem Sea of Sorrow. Błyskawiczna zmiana języka, oryginalne lub polskie nazwy, ustawienia w opcjach gry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-art" src="img/sos-grafika.jpg" alt="Hornet w wirze wody i logo Hollow Knight: Silksong, Sea of Sorrow. Oficjalna grafika dodatku" width="1500" height="761">
+  <div class="wrap hero-text">
+    <h1>Silksong<br>po polsku</h1>
+    <p class="lead">Cała gra i dodatek Sea of Sorrow po polsku.</p>
+    <p class="actions">
+      <a class="btn" href="https://github.com/PikselYT/silksong-po-polsku/releases/latest">Pobierz spolszczenie</a>
+      <a class="quiet" href="#instalacja">Jak zainstalować</a>
+    </p>
+    <p class="fine">Windows, GOG i Steam. Nieoficjalne, tłumaczenie z pomocą AI.</p>
+  </div>
+  <div class="facts-band">
+    <ul class="wrap facts">
+      <li><strong>Cała gra razem z DLC</strong>Podstawka i Sea of Sorrow: dialogi, zadania, mapa, menu i pieśni.</li>
+      <li><strong>Błyskawiczna zmiana języka</strong>Klawisz F3 przełącza polski i oryginał, także w środku rozmowy.</li>
+      <li><strong>Oryginalne lub polskie nazwy</strong>Skorupi Bór czy Shellwood, wybierasz sam.</li>
+      <li><strong>Modyfikacja w opcjach gry</strong>Własna zakładka w menu głównym. Żadnego grzebania w plikach.</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="demo">
+  <div class="wrap">
+    <h2>Przesuń i zobacz różnicę</h2>
+    <div class="slider">
+      <input id="mode" type="range" min="0" max="2" step="1" value="0" aria-label="Wersja tekstu w grze">
+      <div class="stops">
+        <button type="button" data-stop="0" aria-pressed="true">Po polsku</button>
+        <button type="button" data-stop="1" aria-pressed="false">Polski, nazwy oryginalne</button>
+        <button type="button" data-stop="2" aria-pressed="false">Oryginał</button>
+      </div>
+    </div>
+    <div class="screen" id="screen" data-state="0">
+      <img data-shot="0" src="img/demo-polski.jpg" alt="Kwestia po polsku: Przewoźniczko, wspięłam się na szczyt tych wysp i zobaczyłam w oddali długą rafę" width="1600" height="900">
+      <img data-shot="1" src="img/demo-nazwy.jpg" alt="Ta sama kwestia po polsku z oryginalną nazwą: Boatbug" width="1600" height="900">
+      <img data-shot="2" src="img/demo-oryginal.jpg" alt="Ta sama kwestia w oryginale po angielsku" width="1600" height="900">
+    </div>
+    <p class="hint">Zrzuty prosto z gry. Tam robisz to jednym klawiszem, bez wychodzenia z rozmowy.</p>
+  </div>
+</section>
+
+<section class="dlc">
+  <div class="wrap">
+    <h2>Sea of Sorrow też po polsku</h2>
+    <p class="sub">Najnowszy dodatek, wydany 11 grudnia 2026, przetłumaczony w całości.</p>
+  </div>
+  <div class="triptych">
+    <img src="img/sos-wioska.jpg" alt="Hornet w nadmorskiej osadzie z dodatku Sea of Sorrow" width="1400" height="483">
+    <img src="img/sos-boss.jpg" alt="Walka z bossem w zielonej poświacie, dodatek Sea of Sorrow" width="1400" height="483">
+    <img src="img/sos-wedka.jpg" alt="Hornet zarzuca wędkę nad morzem, dodatek Sea of Sorrow" width="1400" height="483">
+  </div>
+</section>
+
+<section class="gallery-section">
+  <div class="wrap gallery-head">
+    <h2>Pierwsze rozmowy w dodatku</h2>
+    <p class="gallery-nav"><button id="prev-shot" type="button" aria-label="Poprzedni zrzut">←</button><button id="next-shot" type="button" aria-label="Następny zrzut">→</button></p>
+  </div>
+  <div id="gallery" class="gallery" tabindex="0">
+    <figure><img src="img/dlc-slona-skorupa.jpg" alt="Tytuł pierwszej krainy dodatku: Słona Skorupa"></figure>
+    <figure><img src="img/dlc-gurly.jpg" alt="Barman Gurly wita Hornet: Uuugh, lądołazka. Dawno nie widzieliśmy tu nikogo takiego"></figure>
+    <figure><img src="img/dlc-przewozniczka.jpg" alt="Przewoźniczka: Ahoj tam, lądołazko! Jak chcesz przepłynąć solankę, podziel się ze mną świętymi paciorkami"></figure>
+    <figure><img src="img/dlc-brack.jpg" alt="Pustelnik Brack: O, jest i ona! Już na nogach. Ależ masz twardą skorupę"></figure>
+    <figure><img src="img/dlc-peep.jpg" alt="Peep przy łodzi: Przyszłaś popatrzeć na kłębiącą się czerń, co?"></figure>
+    <figure><img src="img/dlc-lodz.jpg" alt="Przewoźniczka na łodzi: Smutno patrzeć, co się stało z tym gościnnym kiedyś miejscem"></figure>
+    <figure><img src="img/menu-mody.jpg" alt="Zakładka Mody w menu gry: włączanie spolszczenia, nazwy własne i klawisz przełączania"></figure>
+  </div>
+</section>
+
+<section id="instalacja" class="install">
+  <div class="wrap split">
+    <h2>Instalacja</h2>
+    <div>
+      <ol class="steps">
+        <li><strong>Pobierz i wypakuj paczkę.</strong></li>
+        <li><strong>Uruchom <code>Zainstaluj.bat</code>.</strong> Sam znajdzie grę.</li>
+        <li><strong>Ustaw w grze język angielski.</strong> Gotowe.</li>
+      </ol>
+      <p class="actions"><a class="btn" href="https://github.com/PikselYT/silksong-po-polsku/releases/latest">Pobierz najnowszą wersję</a></p>
+      <p class="fine">Mod nie zmienia plików gry. Sprawdzone na Silksong 1.1.33502 (GOG, Windows 11). <a href="https://github.com/PikselYT/silksong-po-polsku#instalacja">Pełna instrukcja</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="about">Tłumaczenie wygenerowane przy użyciu AI, potem sprawdzone i poprawione przez człowieka. Wolisz przekład zrobiony ręcznie? Zobacz <a href="https://hydall.github.io/Silksong-PL/">spolszczenie zespołu NO DEER ALLOWED</a>.</p>
+    <p class="links"><a href="https://github.com/PikselYT/silksong-po-polsku/issues">Zgłoś błąd</a><a href="https://github.com/PikselYT/silksong-po-polsku/blob/main/CHANGELOG.md">Historia zmian</a><a href="https://github.com/PikselYT/silksong-po-polsku">Kod na GitHubie</a></p>
+    <p>Projekt fanowski, niezwiązany z Team Cherry. Hollow Knight: Silksong i grafiki promocyjne są własnością Team Cherry.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
