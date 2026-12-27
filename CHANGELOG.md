@@ -1,5 +1,12 @@
 # Zmiany
 
+## Poprawki tekstów po 2.1.2
+Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania.
+
+| Było | Jest | Dlaczego |
+|---|---|---|
+| „Ostry robaku” na początku zdania u Córki Kuźni w trzecim akcie (2 miejsca) | „Szpiczasty robaku” | w oryginale „pointy bug”; wcześniejsza poprawka 15 miejsc szukała zapisu małą literą i ominęła te dwa |
+
 ## 2.1.2 (2026-12-27)
 
 Wydanie z samymi poprawkami tekstów, po przeglądzie nazw (tytuły postaci i nazwy na mapie). Kod moda bez zmian.
