@@ -1,7 +1,15 @@
 # Zmiany
 
-## Poprawki tekstów po 2.1.2
-Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania.
+## 2.1.3 (2026-12-27)
+
+Wydanie z nowymi sposobami instalacji. Kod moda bez zmian.
+
+* **Instalator w jednym pliku:** `SilksongPL-setup-2.1.3.exe`. Pobierasz, uruchamiasz, gotowe, bez wypakowywania archiwum. W środku jest ta sama paczka i ten sam skrypt co w `Zainstaluj.bat`.
+* **Linux, Steam Deck i macOS (eksperymentalnie):** skrypt `install.sh` w obu paczkach. Logika sprawdzona na Ubuntu na atrapie folderu gry; gry z modem na tych systemach nikt jeszcze nie uruchomił.
+* **Odinstalowanie z folderu moda:** `Odinstaluj.bat` leży teraz także w `BepInEx\plugins\SilksongPL`, nie trzeba trzymać pobranej paczki.
+* **Strona projektu:** https://pikselyt.github.io/silksong-po-polsku/
+
+Poprawka tekstu:
 
 | Było | Jest | Dlaczego |
 |---|---|---|

@@ -38,6 +38,7 @@ Zrzuty pochodzą z pierwszego aktu gry.
 
 ## Co nowego
 
+* **2.1.3:** instalator w jednym pliku `.exe` (bez wypakowywania), eksperymentalny skrypt `install.sh` dla Linuksa, Steam Decka i macOS, odinstalowanie prosto z folderu moda.
 * **2.1.2:** przegląd nazw. Moczary zamiast wrzosowisk (mapa i postacie nazywały tę samą krainę różnie), boss Skrzydło Moczarów, kapliczka dla „shrine” i kaplica dla „chapel”, poprawione tytuły postaci.
 * **2.1.1:** odporność na aktualizacje gry i plik `brakujace-teksty.txt`, napisy końcowe i ekrany Stalowej Duszy po polsku, kilkadziesiąt poprawek po przeczytaniu całego tłumaczenia, rymy w pieśniach tam, gdzie rymuje oryginał.
 * **2.1.0:** klawisz F3, `Aktualizuj.bat`, poprawki po porównaniu z ręcznym spolszczeniem.
@@ -50,9 +51,11 @@ Każda poprawka tekstu jest opisana w [CHANGELOG](CHANGELOG.md) jako „było, j
 
 W skrócie:
 
-1. **Pobierz i wypakuj** `SilksongPL-<wersja>.zip`.
-2. **Uruchom `Zainstaluj.bat`**, sam znajdzie grę.
+1. **Pobierz** `SilksongPL-setup-<wersja>.exe`.
+2. **Uruchom go**, sam znajdzie grę. Windows pokaże niebieskie okno, bo plik nie ma płatnego podpisu: kliknij *Więcej informacji*, potem *Uruchom mimo to*.
 3. **Ustaw w grze język angielski.** Gotowe, gra jest po polsku.
+
+Wolisz widzieć, co uruchamiasz? Pobierz `SilksongPL-<wersja>.zip`, wypakuj go i uruchom `Zainstaluj.bat`. To ten sam instalator jako zwykły skrypt, opisany niżej krok po kroku.
 
 ### Krok po kroku
 
