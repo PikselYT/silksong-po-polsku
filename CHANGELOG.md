@@ -48,6 +48,12 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „idą z tobą nasze najserdeczniejsze życzenia" (Pchli Mistrz) | „niech ci towarzyszą nasze najserdeczniejsze życzenia" | kalka z „go with you", jak wcześniej u Pavo |
 | „opowiadają o jego uczynkach w samą porę" | „opowiadają, jak rycerz zjawiał się w samą porę" | kalka z „timely deeds" |
 | „Ofiaruj swoją najpobożniejszą osobę" | „Ofiaruj swe najpobożniejsze ja" | „osoba" w tym znaczeniu zgrzyta („your most devout self") |
+| „my tu nie prowadzimy jałmużny" | „my jałmużny nie rozdajemy" | jałmużny się nie prowadzi („we can't be offerin' charity") |
+| „I mimo to chętnie tego pragnę" | „I mimo to tego pragnę, z radością" | „chętnie pragnąć" zgrzyta („And still I seek it, gladly") |
+| dodatek: „Shakro", „Dziecię Dzierżące Igłę", „mojego mistrza" | „Shakra", „Dziecię z Igłą", „mojej mistrzyni" | niespójność z podstawką, gdzie mistrzyni Shakry jest kobietą, a zwrot brzmi „Dziecię z Igłą" |
+| dodatek: „Mistrzu pcheł" (2 miejsca) | „Pchli Mistrzu" | niespójność z podstawką („Fleamaster") |
+| dodatek: Nuu mówi „duża panienko" | „panno dorosła" | niespójność z podstawką („miss grown-up") |
+| dodatek: „Zango" nieodmieniane (3 miejsca) | „Zanga", „z Zangiem" | w podstawce imię jest odmieniane |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
