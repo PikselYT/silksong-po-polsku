@@ -11,6 +11,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „Nie wyjdziesz dobrze na tym, że zrobisz sobie ze mnie wroga.” | „Źle na tym wyjdziesz, jeśli zrobisz sobie ze mnie wroga.” | kalka z „You would not fare well to make an enemy of me” |
 | „Winą niech dzielą się ci, co przyjdą po nas, jak im się podoba.” | „Winę niech rozdzielają wedle uznania ci, co przyjdą po nas.” | „apportion blame” to rozdzielać winę, a „dzielić się winą” znaczy co innego |
 | „Ciało dobrze stworzone do walki” | „Ciało stworzone do walki” | kalka z „well suited for combat” |
+| „Może być, że czeka cię jeszcze jakiś wzrost...” (Twórca Masek) | „…jeszcze jakiś rozwój...” | „growth” o postaci to rozwój; „wzrost” brzmiał sztywno. Potoczne „Może być, że” zostaje, bo tak mówi postać („Could be there's…”) |
 
 ## 2.1.3 (2026-12-27)
 
