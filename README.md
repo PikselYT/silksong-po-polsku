@@ -108,6 +108,18 @@ W grze, w **Mody** w menu głównym albo w **Opcje > Mody** (działa też z menu
 
 Zmiana w zakładce działa od następnego wyświetlonego tekstu, bez restartu gry. Klawisz F3 działa od razu: podmienia kwestię, która jest na ekranie, i wszystkie następne, więc łatwo porównać tłumaczenie z oryginałem. Inny klawisz ustawisz w pliku `BepInEx\config\pikselyt.silksong.pl.cfg` (pole `Klawisz`).
 
+## Linux, Steam Deck i macOS (eksperymentalnie)
+
+W paczce jest też skrypt `install.sh`. Wypakuj paczkę, otwórz terminal w jej folderze i uruchom:
+
+```bash
+bash install.sh
+```
+
+Skrypt znajduje grę w bibliotekach Steama, rozpoznaje jej wersję (linuksowa, macOS albo windowsowa uruchamiana przez Protona), pobiera pasujący BepInEx 5 z jego oficjalnego repozytorium, sprawdza sumę kontrolną i kopiuje spolszczenie. Na końcu wypisuje, co wpisać w opcjach uruchamiania gry w Steamie. Gdy nie znajdzie gry, podaj folder sam: `bash install.sh --game-dir "/ścieżka/do/gry"`. Odinstalowanie: `bash install.sh --uninstall`.
+
+Uczciwie o stanie: logika skryptu jest sprawdzona na Ubuntu na atrapie folderu gry, ale samej gry z modem nikt jeszcze nie uruchomił na Linuksie ani na macOS. Jeśli spróbujesz, daj znać w [zgłoszeniach](https://github.com/PikselYT/silksong-po-polsku/issues), czy zadziałało.
+
 ## Znalazłeś błąd w tłumaczeniu?
 
 Tłumaczenie przygotowało AI (Claude) na podstawie wszystkich tekstów gry. Cały plik został potem przeczytany i porównany z oryginałem, a miejsca podejrzane sprawdzone w kontekście sceny. Gry nikt jeszcze nie przeszedł po polsku od początku do końca, więc zdania, które dobrze wyglądają na papierze, a zgrzytają na ekranie, na pewno się trafią.

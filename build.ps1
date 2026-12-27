@@ -61,7 +61,7 @@ New-Zip $easy "$easy.zip"
 $light = Join-Path $release "SilksongPL-$version-sam-plugin"
 $pluginDir = Join-Path $light "BepInEx\plugins\SilksongPL"
 New-Item -ItemType Directory -Force $pluginDir | Out-Null
-Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1", "$root\installer\Odinstaluj.bat", "$root\installer\uninstall.ps1" $pluginDir
+Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1", "$root\installer\Odinstaluj.bat", "$root\installer\install.sh", "$root\installer\uninstall.ps1" $pluginDir
 New-Zip $light "$light.zip"
 
 # Instalator w jednym pliku: paczka z instalatorem wbudowana w mały program, który ją rozpakowuje i uruchamia install.ps1.
