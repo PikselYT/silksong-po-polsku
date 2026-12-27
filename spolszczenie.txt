@@ -6246,3 +6246,131 @@ SEAMSTRESS_MET_PINSTRESS|<hpage>Po drugiej stronie Pharloom spotkałam przypadki
 SEAMSTRESS_REPEAT|Będę dla ciebie uprzejma, przybłędo. Pomogę nawet, gdzie będę mogła. Tylko nie kręć się tu za długo.<page>Może i nie przepadam za tą {Cytadelą=Citadel}, ale mam dość rozumu, by schodzić jej z oczu.
 SEAMSTRESS_VISITED_CITADEL|<page>Oooch! Przybłędo. No opowiadaj, jak podróż?<hpage>Weszłam wysoko, widziałam {Cytadelę=Citadel} i jej stan. To miejsce od dawna jest stracone... od pokoleń. Złocony grobowiec, zatopiony w resztkach {Jedwabiu=Silk}.<hpage>Jej słudzy tak uparcie na mnie polowali, a teraz wiem już, skąd ich jedność i dziwna siła... To puste skorupy, mocno związane przez tę, która czeka na szczycie...<page>Och! No popatrz! Przejrzałaś prawdę na wylot! Bliżej sedna, niż sama śmiałabym się dokopać. Ale widać, że masz dość hartu na takie ciężkie sprawy...<page>No! Lepiej już idź. Wyraźnie szykujesz poważne kłopoty. Nie chcę być blisko, kiedy się zacznie!
 SEAMSTRESS_WEARING_ORDER_BADGE|Elegancką szpilę nosisz na płaszczu. Mam nadzieję, że nie trzeba było za nią zabić.<hpage>Odznakę dostałam w darze, {Szwaczko=Seamstress}, za zacięty pojedynek wygrany uczciwie.<page>W darze!? No, no. Więc siostra przyjęła kogoś do zakonu... Chyba wiek zmiękczył nawet jej surowe zwyczaje.<page>Nie powiem, żebym czule wspominała dawne zasady... ale niektóre rytuały i niektóre wspomnienia... te wciąż warto zachować.
+# Credits List
+CREDITS_ADDITIONAL_STRINGS_TITLE|Dodatkowe smyczki
+CREDITS_CHARVOICES|Głosy postaci
+CREDITS_CHARVOICES_ADDITIONAL|Dodatkowe głosy postaci
+CREDITS_CHARVOICE_TROBBIO_AND|oraz
+CREDITS_CHARVOICE_TROBBIO_TITLE|jako Trobbio
+CREDITS_CHAR_DESIGN_ADDIT|Dodatkowe projekty postaci
+CREDITS_CONGRATS|Gratulacje
+CREDITS_CONGRATS_BODY|Mimo mroku i niebezpieczeństw udało ci się wytrwać.<br>Dziękujemy za odkrywanie świata Hollow Knight: Silksong.<br>Spotkajmy się znów na dalszej drodze.
+CREDITS_CONGRATS_BODY_PERMA|Twoja gra była mistrzowska i dowiodła, że masz {Stalową Duszę=Steel Soul}.<br>Dziękujemy za czas poświęcony na odkrycie i podbój świata<br>Hollow Knight: Silksong.<br>Spotkamy się znów, z nowym wyzwaniem dla ciebie...
+CREDITS_ENVIRONDRESSING|Dodatkowe detale otoczenia
+CREDITS_EXTRA_THANKS|Szczególne podziękowania
+CREDITS_EXTRA_THANKS_SETH_TEXT|oraz<br>Seth Goldman
+CREDITS_EXTRA_THANKS_TEXT|2158 wspierających na Kickstarterze
+CREDITS_GAME_BY|gra studia
+CREDITS_GUITAR|Gitara
+CREDITS_LETH|Marketing i kontakt z mediami
+CREDITS_MIC_ENGINEERING|Mikrofony i pomoc w realizacji
+CREDITS_MUSIC_CREATURE_VOCALS|Dodatkowe głosy stworzeń
+CREDITS_MUSIC_EDITING|Dodatkowy montaż dźwięku
+CREDITS_MUSIC_PROD|Muzyka i dźwięk
+CREDITS_MUSIC_PROD_SUB|Produkcja
+CREDITS_MUSIC_SINGERS|Śpiew solo
+CREDITS_MUSIC_SINGERS_ADDITIONAL|Dodatkowy śpiew
+CREDITS_MUSIC_STRINGS|Smyczki
+CREDITS_MUSIC_WIND_BRASS|Instrumenty dęte
+CREDITS_ORCHESTRA_TYPESET|Orkiestracja i skład nut
+CREDITS_ORCHESTRA_TYPESET_MUSIC|Orkiestracja muzyki i skład nut
+CREDITS_PROGRAM_ADDIT|Dodatkowe programowanie
+CREDITS_SCORE|Dźwięk i muzyka
+CREDITS_SOUND_ASSIST|Dodatkowe dźwięki otoczenia
+CREDITS_TECH_DIRECT|Dyrektor techniczny
+CREDITS_TESTERS|Testerzy
+CREDITS_TEST_LEAD|Kierownictwo testów
+CREDITS_TEST_QA|Testy i kontrola jakości
+CREDITS_THANKS|Podziękowania
+CREDITS_THANKS_MUSIC|Podziękowania: muzyka i dźwięk
+CREDITS_TRANSLATE_CHINESE|Lokalizacja chińska (pismo uproszczone)
+CREDITS_TRANSLATE_CHINESE_BASIC|Chiński (uproszczony)
+CREDITS_TRANSLATE_CHINESE_LOC_TRADITIONAL_TITLE|Lokalizacja chińska (pismo tradycyjne)
+CREDITS_TRANSLATE_CHINESE_TRADITIONAL_TITLE|Chiński (tradycyjny)
+CREDITS_TRANSLATE_FRENCH|Lokalizacja francuska
+CREDITS_TRANSLATE_FRENCH_BASIC|Francuski
+CREDITS_TRANSLATE_GENERIC|Lokalizacja
+CREDITS_TRANSLATE_GERMAN_ADDITIONAL_TITLE|Niemiecki (uzupełnienia)
+CREDITS_TRANSLATE_JAPAN|Lokalizacja japońska
+CREDITS_TRANSLATE_JAPAN_BASIC|Japoński
+CREDITS_TRANSLATION|Tłumaczenie
+CREDITS_UNITY_TECH_SUPPORT|Wsparcie techniczne Unity
+CREDITS_USS_BPORTUGUESE_TITLE|Portugalski (Brazylia)
+CREDITS_USS_GERMAN_TITLE|Niemiecki
+CREDITS_USS_ITALIAN_TITLE|Włoski
+CREDITS_USS_KOREAN_TITLE|Koreański
+CREDITS_USS_RUSSIAN_TITLE|Rosyjski
+CREDITS_USS_SPANISH_TITLE|Hiszpański
+CREDIT_PROGRAM|Programowanie systemów i narzędzi
+GAME_COMPLETE_PERCENTAGE|PROCENT
+GAME_COMPLETE_TIME|CZAS
+GAME_COMPLETE_TITLE|UKOŃCZENIE GRY
+MR_MUSH_CONTINUED|CIĄG DALSZY NASTĄPI
+PERMA_GAME_OVER|KONIEC GRY
+PERMA_GAME_OVER_BODY|Kto podejmuje taką próbę, dowodzi swej odwagi.<br>Niech twoja dusza zazna spoczynku.
+PERMA_GAME_OVER_CONTINUE|Naciśnij dowolny przycisk, by kontynuować.
+PERMA_UNLOCK_BODY|Bez wskrzeszania. Śmierć jest ostateczna.<br>Największe wyzwanie.
+PERMA_UNLOCK_TITLE|TRYB {STALOWEJ DUSZY=STEEL SOUL}
+PERMA_UNLOCK_UNLOCK|Odblokowano
+TUTORIAL_CREDIT_GAME|gra studia
+TUTORIAL_CREDIT_SCORE|Dźwięk i muzyka
+# Credits List: nazwiska i nazwy własne, bez zmian (żeby nie trafiały na listę brakujących tekstów)
+CREDITS_ADDITIONAL_STRINGS_NAME|Budapest Scoring
+CREDITS_CHARVOICES_NAMES_L|Ditte Wad Andersen<br>Adam Atkins<br>Eric Barone<br>Tyler Bartley<br>Juni Beaux<br>Beau Fitzgerald<br>Matthew Fitzgerald<br>Nassim “Simo” Gebrail<br>Nic (Bitter Bits)<br>Matthew Griffin<br>Lillian Hollitt
+CREDITS_CHARVOICES_NAMES_R|Lauren Koopowitz<br>Anna Braunack-Mayer<br>Monte Masi<br>Lex Pellen<br>Thomas Pellen<br>Victoria Pellen<br>Zara Pellen<br>Ned Rogers<br>Peter Yong<br>Benjamin Zarb
+CREDITS_CHARVOICE_HORNET|Hornet
+CREDITS_CHARVOICE_HORNET_NAME|Makoto Koji
+CREDITS_CHARVOICE_LACE|Lace
+CREDITS_CHARVOICE_LACE_NAME|Mitsuki Hashimoto
+CREDITS_CHARVOICE_TROBBIO_NAME|Matthew Trobbiani
+CREDITS_CHAR_DESIGN_ADDIT_NAME|Makoto Koji
+CREDITS_ENVIRONDRESSING_NAME|Tyler Bartley<br>Nathan Elmer<br>James Ross McNab
+CREDITS_GAME_BY_NAME|Team Cherry
+CREDITS_KNIGHTS_OF_U_SUPPORT|The Knights of U
+CREDITS_KNIGHTS_OF_U_SUPPORT_NAME|Kamil Kloc<br>Jan Mróz<br>Jakub Augustyniak<br>Karol Fornalczyk
+CREDITS_KNIGHTS_OF_U_SUPPORT_NAME_L|Kamil Kloc<br>Jan Mróz
+CREDITS_KNIGHTS_OF_U_SUPPORT_NAME_R|Jakub Augustyniak<br>Karol Fornalczyk
+CREDITS_MIC_ENGINEERING_NAME|Lachlan Bramble
+CREDITS_MUSIC_CREATURE_VOCALS_NAME|Tim Whitt
+CREDITS_MUSIC_EDITING_NAME|Hew Wagner
+CREDITS_MUSIC_SINGERS_ADDITIONAL_NAME_L|Victoria Coxhill<br>Michael Denholm<br>Christian Evans<br>Adam Goodburn<br>Sidonie Henbest<br>Brock Roberts
+CREDITS_MUSIC_SINGERS_ADDITIONAL_NAME_R|James Scott<br>Courtney Turner<br>Gerry Masi<br>Hew Wagner<br>Brooke Window 
+CREDITS_MUSIC_SINGERS_NAME|Amelia Holds<br>Jamie Moffatt<br>Siobhan Owen
+CREDITS_MUSIC_STRINGS_NAME_L|Lachlan Bramble<br>Timothy Cheel<br>Linda Garrett<br>Belinda Gehlert
+CREDITS_MUSIC_STRINGS_NAME_R|Belinda Kendall-Smith<br>Emma Perkins<br>Gemma Phillips
+CREDITS_MUSIC_WIND_BRASS_NAME_L|Mitch Berick<br>Nathan Cummins<br>Peter Duggan<br>Samantha Hennessy<br>Ed Koltun
+CREDITS_MUSIC_WIND_BRASS_NAME_R|Hannah Kovilpillai<br>Kathryn Moorhead<br>Jackie Newcomb<br>Joshua Oates
+CREDITS_ORCHESTRA_TYPESET_NAME|Nathan Cummins
+CREDITS_PROGRAM_ADDIT_NAME|Huy Le
+CREDITS_SCORE_NAME|Christopher Larkin
+CREDITS_SOUND_ASSIST_NAME|Tim Whitt
+CREDITS_TESTERS_NAMES_L|Ditte Wad Andersen<br>Matthew Griffin<br>Sam Griffin<br>Daniel James Freer<br>Matthew Trobbiani<br>Peter Yong
+CREDITS_TEST_LEAD_NAME_L|Nassim “Simo” Gebrail
+CREDITS_TEST_LEAD_NAME_R|Benjamin Zarb
+CREDITS_TEST_QA_NAME|Nassim “Simo” Gebrail<br>Benjamin Zarb
+CREDITS_THANKS_NAME|Ed Bernard<br>Rohan Fraser<br>Harrison Gibbins<br>David Kazi<br>Lukas Stobie
+CREDITS_TRANSLATE_CHINESE_NAME|Finn Wu 吴华锋<br>Hertzz Liu 刘辉洲
+CREDITS_TRANSLATE_CHINESE_TRADITIONAL_NAME|craft (indienova)
+CREDITS_TRANSLATE_FRENCH_NAME|Juni Beaux
+CREDITS_TRANSLATE_GERMAN_ADDITIONAL_NAME|Tobias Gut
+CREDITS_TRANSLATE_JAPAN_NAME|Kakehashi Games<br>Ryu Ito
+CREDITS_TRANSLATE_TEAM_CART_FIX|Team Cart Fix 修车组
+CREDITS_UNITY_TECH_SUPPORT_NAME_L|Paul Burslem<br>Attilio Carotenuto<br>Paul Georges
+CREDITS_UNITY_TECH_SUPPORT_NAME_R|Sebastian Hein<br>Kjetil Kalla<br>Karolis Ozerovas
+CREDITS_USSPEAKING|Universally Speaking
+CREDITS_USS_BPORTUGUESE_NAME|Simone Verdi Fronza<br>Cristine Martin<br>Rafael Antunes Dotti
+CREDITS_USS_GERMAN_NAME|Alexander Faisst<br>Christoph Bechtel
+CREDITS_USS_ITALIAN_NAME|Laura Innocenti<br>Oliver Cozzio
+CREDITS_USS_KOREAN_NAME|Haejung Lee<br>Inwoo Lee
+CREDITS_USS_RUSSIAN_NAME|Dmitry Usov<br>Yuliia Tatsenko
+CREDITS_USS_SPANISH_NAME|Gabriel Pérez-Ayala Huertas<br>Débora Ferroni Avi
+TUTORIAL_CREDIT_NAME_01|Ari Gibson
+TUTORIAL_CREDIT_NAME_02|William Pellen
+TUTORIAL_CREDIT_NAME_03|Jasmine Vine
+TUTORIAL_CREDIT_NAME_04|Matthew Griffin
+TUTORIAL_CREDIT_NAME_05|Matthew Griffin
+# Bay: wewnętrzne nazwy zapisów, bez zmian
+GAINED_SEAFARER|GotSeafarerCrest
+OCEAN_BEGINNING|DiscoveredOcean
+PRE_ARMADA|PreHatcheryRock
+UPGRADED_SEAFARER|EvolvedSeafarerCrest
