@@ -5,7 +5,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 
 | Było | Jest | Dlaczego |
 |---|---|---|
-| „Może wam odpowiadać, jest tam bezpiecznie.” (Hornet do Pchlego Mistrza, 2 miejsca) | „Powinno się wam nadać, jest tam bezpiecznie.” | zdanie bez podmiotu czytało się jak „może wam odpowiedzieć”; w oryginale „That place may well suit your needs for safety” |
+| „Może wam odpowiadać, jest tam bezpiecznie.” (Hornet do Pchlego Mistrza, 2 miejsca) | „Tam możecie znaleźć bezpieczeństwo, którego szukacie.” | zdanie bez podmiotu czytało się jak „może wam odpowiedzieć”; w oryginale „That place may well suit your needs for safety”, a pchły szukają właśnie bezpiecznego domu (po drodze odrzucone: „Powinno się wam nadać”, za potoczne dla Hornet) |
 
 ## 2.1.3 (2026-12-27)
 
