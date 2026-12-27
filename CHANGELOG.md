@@ -29,7 +29,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „Bliżej, niż sama śmiałabym się dokopać" (2 miejsca) | „Bliżej sedna, niż sama śmiałabym się dokopać" | zdanie urywało się bez dopełnienia; oryginał ma „closer", więc „bliżej" zostaje |
 | „może się wydawać sama radość i urok" | „samą radością i urokiem" | błąd przypadka |
 | „Chyba, ale to chyba nie sądzisz" | „Chyba, och, chyba nie sądzisz" | pomieszane zdanie („Surely, oh surely") |
-| pasożyt „trochę się rozwiązał" | „trochę się rozluźnił" | kalka z „unbound" |
+| pasożyt „trochę się rozwiązał" | „został… po części rozplątany" | scena po operacji: „has been unbound somewhat" to strona bierna i odwrócenie wcześniejszego „Cała oplątana" („all bound up") |
 | „strachliwą gonitwą" | „pełną strachu gonitwą" | strachliwy bywa ktoś, nie gonitwa |
 | „Biedactwo był tak roztrzęsiony" | „Biedak był tak roztrzęsiony" | niezgodny rodzaj |
 | „Jakimże cudem jesteś, że wciąż..." | „Cóż z ciebie za cud, że wciąż..." | czytało się jako „jakim cudem", a chodzi o „what a marvel you are" |
