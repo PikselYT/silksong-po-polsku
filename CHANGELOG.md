@@ -18,6 +18,8 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „Ty i twoja dostawa, oboje możecie być krusi!” | „Ty i twoje dostawy, jedno i drugie bywa kruche!” | „oboje” nie pasuje do osoby i paczki |
 | „Myślę, że masz bystrzejszy wzrok.” (Hornet do wartownika) | „Myślę, że widzisz więcej.” | „more perceptive than that”: zdanie urywało porównanie |
 | „o niewidzialnym jarzmie, które rodzi się przez całe życie?” (Hornet do Evy o herbie) | „…które dźwiga się przez całe życie?” | „yoke born through a lifetime”: jarzmo się dźwiga, „born” czytamy jako „borne”; tak samo rozumie to ręczne tłumaczenie i pięć z sześciu sprawdzonych oficjalnych wersji gry (niemiecka, francuska, włoska, portugalska, rosyjska; hiszpańska ma dosłownie „zrodzone”) |
+| „Ale mniejsza z tym... to był serdeczny gest” (naprawiacz z Kościanego Dna) | „A co ważniejsze... to był serdeczny gest” | odwrócony sens: „More than that, though” to „co ważniejsze”, a nie „mniejsza z tym”; zgodnie mówią to wszystkie sprawdzone oficjalne wersje („Und vor allem”, „Mais surtout”, „Ma c’è di più”, „Mas mais que isso”) |
+| „Wyśpiewaliśmy wasze łańcuchy...” (wspomnienie pontyfika) | „Wyśpiewaliśmy twoje łańcuchy...” | angielskie „your” nie zdradza liczby; niemiecka, francuska, włoska i hiszpańska wersja mają liczbę pojedynczą, bo pontyfik mówi do uwięzionego Boskiego Jedwabiu, a nie do robaków |
 
 ## 2.1.3 (2026-12-27)
 
