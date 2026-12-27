@@ -1,5 +1,15 @@
 # Zmiany
 
+## Poprawki tekstów po 2.1.0
+Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania. Uwagi z grania.
+
+| Było | Jest | Dlaczego |
+|---|---|---|
+| „Szkoda ich na taką starą nikogo jak ja." | „Szkoda ich na taką nic nieznaczącą staruszkę jak ja." | kalka z „an old nobody like me" |
+| „robaki w woalach", „zawoalowane robaki" | „zasłonięte robaki", a przy pierwszej wzmiance „robaki o twarzach zasłoniętych welonami" | „woal" jest rzadki, a „the veiled bugs" to w grze stałe przezwisko sług Cytadeli, więc potrzebna była krótka nazwa zamiast powtarzanego opisu |
+| „Zasłaniają się woalami w służbie wiary" | „Zasłaniają się w służbie wiary" | bez trzeciego powtórzenia w jednej rozmowie |
+| „trzymaj broń w pogotowiu" (3 miejsca) | „trzymaj broń w gotowości" | brzmi naturalniej |
+
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
 - Zmiana opcji w zakładce Mody od razu odświeża mapę i pozostałe napisy.
