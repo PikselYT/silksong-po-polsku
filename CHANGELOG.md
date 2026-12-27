@@ -12,6 +12,11 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „Winą niech dzielą się ci, co przyjdą po nas, jak im się podoba.” | „Winę niech rozdzielają wedle uznania ci, co przyjdą po nas.” | „apportion blame” to rozdzielać winę, a „dzielić się winą” znaczy co innego |
 | „Ciało dobrze stworzone do walki” | „Ciało stworzone do walki” | kalka z „well suited for combat” |
 | „Może być, że czeka cię jeszcze jakiś wzrost...” (Twórca Masek) | „…jeszcze jakiś rozwój...” | „growth” o postaci to rozwój; „wzrost” brzmiał sztywno. Potoczne „Może być, że” zostaje, bo tak mówi postać („Could be there's…”) |
+| „Sięgnąć wysokości, które chcieliśmy ukryć, i pokłonić się prawdziwej władczyni tej krainy?” (Ostatni Dyrygent) | „Sięgnij wysokości… i pokłoń się prawdziwej władczyni tej krainy.” | w oryginale to polecenie („Reach those heights… and bow”), a u nas było trzecim pytaniem z rzędu |
+| „Warto wiedzieć, gdzie ich szukać.” (opis znacznika handlarzy) | „Tym znacznikiem oznaczysz sobie, gdzie ich szukać.” | zdanie gubiło sam przedmiot („keep track of their locations with this pin”) |
+| „…najbardziej z najbardziej młodych, żeby ich zebrać i wyhodować na silnych.” | „…a młodych najbardziej z najbardziej, żeby ich zebrać i żeby rośli silni.” | „our young most of most” to „przede wszystkim młodych”, a nie „najmłodszych z młodych”; łamana mowa pchły zostaje |
+| „Ty i twoja dostawa, oboje możecie być krusi!” | „Ty i twoje dostawy, jedno i drugie bywa kruche!” | „oboje” nie pasuje do osoby i paczki |
+| „Myślę, że masz bystrzejszy wzrok.” (Hornet do wartownika) | „Myślę, że widzisz więcej.” | „more perceptive than that”: zdanie urywało porównanie |
 
 ## 2.1.3 (2026-12-27)
 
