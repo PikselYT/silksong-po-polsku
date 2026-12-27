@@ -6,6 +6,11 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | Było | Jest | Dlaczego |
 |---|---|---|
 | „Może wam odpowiadać, jest tam bezpiecznie.” (Hornet do Pchlego Mistrza, 2 miejsca) | „Tam możecie znaleźć bezpieczeństwo, którego szukacie.” | zdanie bez podmiotu czytało się jak „może wam odpowiedzieć”; w oryginale „That place may well suit your needs for safety”, a pchły szukają właśnie bezpiecznego domu (po drodze odrzucone: „Powinno się wam nadać”, za potoczne dla Hornet) |
+| „Cieszę się, że wam odpowiada, Pchli Mistrzu.” (2 miejsca) | „Cieszę się, że to miejsce wam odpowiada, Pchli Mistrzu.” | ten sam kłopot co wyżej: bez podmiotu „odpowiada” czyta się jak odpowiedź; oryginał ma „the location suits” |
+| „To ciche jezioro i jego brzeg mogą się nadać.” | „…mogą okazać się odpowiednie.” | „may prove suitable”; „nadać się” za potoczne dla Hornet |
+| „Nie wyjdziesz dobrze na tym, że zrobisz sobie ze mnie wroga.” | „Źle na tym wyjdziesz, jeśli zrobisz sobie ze mnie wroga.” | kalka z „You would not fare well to make an enemy of me” |
+| „Winą niech dzielą się ci, co przyjdą po nas, jak im się podoba.” | „Winę niech rozdzielają wedle uznania ci, co przyjdą po nas.” | „apportion blame” to rozdzielać winę, a „dzielić się winą” znaczy co innego |
+| „Ciało dobrze stworzone do walki” | „Ciało stworzone do walki” | kalka z „well suited for combat” |
 
 ## 2.1.3 (2026-12-27)
 
