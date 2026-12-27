@@ -722,7 +722,7 @@ RB_HINT_SWAMP|W wodach zduszonych czerwiami i błotem.
 RB_HINT_UNDERSEA|Pływają w rozległym, ciemnym morzu.
 RB_HINT_UNDERSTORE|W hutniczych sadzawkach, zakopanych pod złoconą stolicą.
 RB_HINT_VERDANIA|Żyło niegdyś w zielonych jaskiniach zagubionych w czasie. Czy mogło przetrwać?
-RB_HINT_WEAVE|Obok mchu, w kaplicy pająków.
+RB_HINT_WEAVE|Obok mchu, w kapliczce pająków.
 RB_HINT_WHITELAKE|Pływa płytko w najczystszych, najbledszych wodach.
 RB_HINT_WISP|Ponad szarymi równinami, w gęsto zarośniętym gaju.
 SALT_SATCHEL_DESC|Gruby worek soli z {Podmorza=Undersea}, żrącej dla skorup robaków.<br><br>Zwiększa siłę naładowanych ciosów {Igłą=Needle}.
@@ -1571,14 +1571,14 @@ CARETAKER_BEAST|Hmpf. Dzwonniczko, może masz mnie za tępaka, ale ja rozumiem t
 CARETAKER_DELIVERY|<hpage>Opiekunie, przynoszę zapasy z miasta dzwonów pod {Cytadelą=Citadel}.<page>A bardzo ich nam trzeba, panno dzwonniczko. Z tą zgrają marne szukanie i zbieranie, skoro ci z chóru łażą po komnatach obok.
 CARETAKER_DELIVERY_POST|Weź parę paciorków za fatygę, panno dzwonniczko, i wiedz, że dzięki tobie ta smutna gromada pożyje trochę dłużej.
 CARETAKER_LACE_DEFEATED|<hpage>Panie, otworzyłam drogę ponad te sale i pokonałam białą rycerkę, która jej strzegła.<hpage>Na koniec nazwała się dzieckiem monarchini i jej skorupa zdawała się to potwierdzać: istota zrodzona z samego, ciasno utkanego {Jedwabiu=Silk}. <hpage>Że też coś takiego jest możliwe... Widywałam już życie utkane z {Jedwabiu=Silk}, ale maleńkie, ulotne... Nigdy takie...<page>Ano, dzwonniczko! Zaiste cud zabiłaś... No, przynajmniej cud ze skazą.<page>Lepiej było trzymać się od niej z daleka, przynajmniej nam, śmiertelnym. Wygląd dziecka i umysł do pary, ale chodziła po tej {Cytadeli=Citadel} dłużej niż większość. Nawet w czasie długiej ciszy, zanim przyszłaś i obudziłaś jej gniew. <page>Może uważała się za obrończynię tego miejsca, skoro trzymała tu porządek i ciszę. Tyle że cisza znaczyła, że prawie każdy, kto wszedł jej w drogę, ginął boleśnie od jej szpili.<page>Podziękowałbym za to zabicie, ale skoro reszta skorup się zbudziła i rozjuszyła, szanse robaka dużo nie wzrosły.
-CARETAKER_LV1_MEET|No proszę, proszę! Zobacz, co narobiłaś swoim bezczelnym zachowaniem, dzwonniczko!<page>Dokładnie jak mówiłem, w tym spokojnym niegdyś schronieniu roi się teraz od wszelkich typów. Rodzi nam się tu licha osada, cała stłoczona wokół starej kaplicy!<hpage>Te biedne robaki to ofiary {Cytadeli=Citadel} i jej zdradliwego uroku. To miejsce ściąga je w górę, prosto w swoją paszczę, i pożera bez reszty.<page>Ano, w środku i z wierzchu to tylko wielkie, złocone kłamstwo. Cóż, przynajmniej tych paru maruderów zazna chwili spokoju. Biedni głupcy...
+CARETAKER_LV1_MEET|No proszę, proszę! Zobacz, co narobiłaś swoim bezczelnym zachowaniem, dzwonniczko!<page>Dokładnie jak mówiłem, w tym spokojnym niegdyś schronieniu roi się teraz od wszelkich typów. Rodzi nam się tu licha osada, cała stłoczona wokół starej kapliczki!<hpage>Te biedne robaki to ofiary {Cytadeli=Citadel} i jej zdradliwego uroku. To miejsce ściąga je w górę, prosto w swoją paszczę, i pożera bez reszty.<page>Ano, w środku i z wierzchu to tylko wielkie, złocone kłamstwo. Cóż, przynajmniej tych paru maruderów zazna chwili spokoju. Biedni głupcy...
 CARETAKER_LV2_MEET|Tyle się napracowałaś, i patrz! Ciągle ktoś przychodzi. Robaków tu teraz bez liku. Bezradne, słabe, ale żywe!<hpage>Mnie wydają się raczej przestraszone niż słabe. Miło wiedzieć, że tych kilku przeżyło pod twoją opieką.<page>To twoja robota, dzwonniczko! Nie moja. Dzwonienie i pomaganie! Mam nadzieję, że docenią twój trud, bo ja mało co im daję, a do bitki się nie nadaję, jakby ten Chór ze szpilami kiedyś się tu zjawił.
 CARETAKER_LV3_MEET|Jak dalej będziesz tak pomagać, to jeszcze innych tym zarazisz! Lepiej się poważnie zastanów, co z tego wyniknie, dzwonniczko!<page>Za dużo nadziei może być niebezpieczne, zwłaszcza dla tych robaków, co tak długo jej nie zaznały.
 CARETAKER_MEET_1|Ej! Ty tam!
 CARETAKER_MEET_2|To ty, prawda? To ty walnęłaś przed chwilą w ten wielki, brzękliwy dzwon! Akurat jak próbuję się zdrzemnąć!
-CARETAKER_MEET_3|Przyznaj się! To ty! Ty podejrzana mała dzwonotłuczko!<hpage>Ciekawe miejsce wybrałeś na odpoczynek, panie. Wiesz może coś o tej kaplicy i jej siostrach w krainach na dole?<page>Och, to nie tylko dzwony odcinasz, ale i dziwne pytania zadajesz, co? Pielgrzymem na pewno nie jesteś, ale z Chóru też nie. Nie! Dobrze wiem, coś ty za jedna...<page>Łobuzica od dzwonów! Dziwaczka! Nie rozumiesz, coś narobiła, budząc tę kaplicę?<page>Ten dzwon rozbrzmiał szeroko i daleko! Nędzarze i zagubieni usłyszeli jego wołanie. Już tu na pewno idą.<page>No, co się stało, to się nie odstanie, a co zadzwoniło, to zadzwoniło. Tylko wróć tu niedługo, łobuzico! Pomożesz mi z tymi wszystkimi brudnymi małymi pielgrzymami i zdesperowanymi szabrownikami, co się tu zjawią.
-CARETAKER_MEET_REPEAT|Zbudzona kaplica... ona ich woła, widzisz. „Tu jest bezpiecznie. Chodźcie!”, dzwoni w uszach każdemu zagubionemu pielgrzymowi i każdemu brudasowi, co miał pecha dojść do tej przeklętej {Cytadeli=Citadel} przy zdrowych zmysłach.<page>No, co się stało, to się nie odstanie, a co zadzwoniło, to zadzwoniło. Tylko wróć tu niedługo, łobuzico! Nie będę sam użerał się ze wszystkimi nowymi!<hpage>Jeśli czas pozwoli, robaku, zajrzę tu znowu. 
-CARETAKER_MERCHANT|Podobno to ty uratowałaś naszą drogą handlarkę? Widywałem ją tu, jak się skrada i szpera, jeszcze zanim walnęłaś w dzwon.<page>Przydatna jest, ale niech cię jej wiek nie zmyli, do interesów wciąż ma najbystrzejszy umysł.<page>Tylko patrzeć, a w całej kaplicy nie będzie ani jednego paciorka, który nie trafiłby do jej kieszeni.
+CARETAKER_MEET_3|Przyznaj się! To ty! Ty podejrzana mała dzwonotłuczko!<hpage>Ciekawe miejsce wybrałeś na odpoczynek, panie. Wiesz może coś o tej kapliczce i jej siostrach w krainach na dole?<page>Och, to nie tylko dzwony odcinasz, ale i dziwne pytania zadajesz, co? Pielgrzymem na pewno nie jesteś, ale z Chóru też nie. Nie! Dobrze wiem, coś ty za jedna...<page>Łobuzica od dzwonów! Dziwaczka! Nie rozumiesz, coś narobiła, budząc tę kapliczkę?<page>Ten dzwon rozbrzmiał szeroko i daleko! Nędzarze i zagubieni usłyszeli jego wołanie. Już tu na pewno idą.<page>No, co się stało, to się nie odstanie, a co zadzwoniło, to zadzwoniło. Tylko wróć tu niedługo, łobuzico! Pomożesz mi z tymi wszystkimi brudnymi małymi pielgrzymami i zdesperowanymi szabrownikami, co się tu zjawią.
+CARETAKER_MEET_REPEAT|Zbudzona kapliczka... ona ich woła, widzisz. „Tu jest bezpiecznie. Chodźcie!”, dzwoni w uszach każdemu zagubionemu pielgrzymowi i każdemu brudasowi, co miał pecha dojść do tej przeklętej {Cytadeli=Citadel} przy zdrowych zmysłach.<page>No, co się stało, to się nie odstanie, a co zadzwoniło, to zadzwoniło. Tylko wróć tu niedługo, łobuzico! Nie będę sam użerał się ze wszystkimi nowymi!<hpage>Jeśli czas pozwoli, robaku, zajrzę tu znowu. 
+CARETAKER_MERCHANT|Podobno to ty uratowałaś naszą drogą handlarkę? Widywałem ją tu, jak się skrada i szpera, jeszcze zanim walnęłaś w dzwon.<page>Przydatna jest, ale niech cię jej wiek nie zmyli, do interesów wciąż ma najbystrzejszy umysł.<page>Tylko patrzeć, a w całej kapliczce nie będzie ani jednego paciorka, który nie trafiłby do jej kieszeni.
 CARETAKER_REPEAT|Leżą tu, bezwładne, te wyrzutki, rozczarowani i zużyci.<page>Żałosną osadę tu przywołałaś, panno dzwonniczko, a mnie przeklęty kłopot. Nie wiem, czy mamy im co dać... Nawet nadziei.
 CARETAKER_SNARE_ACCEPT|<hpage>Udziel mi pomocy, panie. Jeśli twoja pułapka otwiera drogę do wolności, i mnie, i robakom z twojej krainy, może rzeczywiście zechcę ją uruchomić.<hpage>Czego teraz ode mnie potrzebujesz, żeby ją zbudować?<page>Trzeba ci będzie siły mojej rodziny, dzwonniczko. Nas, trojga starych robaków, co jeszcze żyją, rozsianych po królestwie, i jednego biednego kuzyna, martwego i wyssanego w zgniłych bagnach.<page>Każde z nas ma moc. Surową, dziką! Oddadzą ci ją, czy to z ciekawości, czy dla dreszczu buntu... albo dlatego, że nie mają wyboru.
 CARETAKER_SNARE_ACCEPT_NO_SNARE|A na koniec, na podstawę, znajdź broń dawnych {Tkaczy=Weavers}. Jedna powinna jeszcze zostać, tam na dole, w ich największym gnieździe: sidła, które zastawiają runę z palącego {Jedwabiu=Silk}. Oplotę je ciasno naszą własną pułapką.
@@ -1614,14 +1614,14 @@ CITY_MERCHANT_ITEM_WARDKEY|Prawdziwie piękny klucz. Na pewno otworzy drogę w j
 CITY_MERCHANT_MEET|Witaj znów, moja droga. Wygląda na to, że obie dotarłyśmy tu całe, jak mówiłaś. I co za szok, że powiedziałaś o tym miejscu prawdę!<page>Taka osada w {Cytadeli=Citadel}, miła i bezpieczna, a w niej tyle robaków przy zdrowych zmysłach! W życiu czegoś takiego nie widziałam ani sobie nie wyobrażałam.<page>O wiele łatwiej sprzedać tu wszystkie moje ładne drobiazgi i błyskotki. W końcu chcę zabrać ze sobą dużo, dużo paciorków, gdy siły mnie wreszcie opuszczą!
 CITY_MERCHANT_MEET_ACT3|Co za nieszczęście spadło na naszą świętą {Cytadelę=Citadel}! W całym swoim długim życiu czegoś takiego nie widziałam.<page>W takich czasach musimy sobie pomagać. Sięgnij głęboko do kieszeni, moja droga, trzeba mi będzie mnóstwo paciorków, żeby przeżyć to, co nadchodzi!
 CITY_MERCHANT_MEET_AFTERBRIDGE|Dobry uczynek tam na górze spełniłaś, moja droga, że uratowałaś mnie przed tymi wrzeszczącymi stadami. Dawno, dawno czegoś takiego nie widziałam.<page>Przyniosłam też mnóstwo nowych cacek. Zobaczmy, czy coś z moich zdobyczy wpadnie ci w oko.
-CITY_MERCHANT_REPEAT|No, zmykaj, moja droga. Jeśli marzą ci się moje świecidełka, możesz wymienić na nie paciorki na górze, przy kaplicy. Błogosławię i żegnam!
+CITY_MERCHANT_REPEAT|No, zmykaj, moja droga. Jeśli marzą ci się moje świecidełka, możesz wymienić na nie paciorki na górze, przy kapliczce. Błogosławię i żegnam!
 CITY_MERCHANT_RUMMAGE_GRAND_FORUM|Ooo, jak dobrze, że się tu wcisnęłam! Jaką obfitość zostawili nam dobroczyńcy, ci hojni Dyrygenci! Giganci wśród robaków, wszystkowidzący i dobrzy!<page>Pięknie tu i cacek pełno. Ale starczy tylko dla jednej, kochana, więc nie bądź chciwa! Wiesz, że byłam pierwsza. Błogosławię i żegnam! 
 CITY_MERCHANT_RUMMAGE_LIBRARY|Szukasz własnych cacek, moja droga? Lepiej omijaj ciemne archiwa tu obok. Mówią, że tamtejsi strażnicy byli zazdrosnymi zbieraczami, jeszcze zanim spadła jedwabna klątwa.<hpage>Znasz {Cytadelę=Citadel} lepiej niż inni, pani. Jak długo już tu żyjesz, wśród nawiedzonych korytarzy?<page>Och, dość długo. W sumie nie jest to taki zły los. Wspomnienia z pielgrzymki dawno mi wyblakły, ale zawsze marzyłam tylko o tym, żeby żyć w złotych salach {Cytadeli=Citadel}.<page>I proszę, moje skromne życzenie się spełniło! Pewnie, najlepsze lata to miejsce ma już za sobą, ale nieładnie byłoby teraz narzekać, prawda?
 CITY_MERCHANT_RUMMAGE_REPEAT|Skoro już masz się tu czaić, gdy pracuję, to mogłabyś coś kupić. Popatrz, moja droga, nie wstydź się!
 CITY_MERCHANT_SAVED_1|Ooo, a to niespodzianka! Bałam się, że w tych salach nie ma już nikogo przy zdrowych zmysłach oprócz mnie. Chyba szczęście starej robaczycy jeszcze się nie przetarło!<hpage>To coś więcej niż szczęście, pani. Obiecałam spełnić życzenie robaków, które się o ciebie martwiły.<hpage>Radzę ci teraz iść do nich, przy starym dzwonie, w górę i na drugą stronę.<hpage>Powstała tam mała osada, a obudzony dzwon odstrasza chyba najgorsze niebezpieczeństwa {Cytadeli=Citadel}.<page>Osada? W tych od dawna nawiedzonych salach? Czy ty aby nie kłamiesz, moja droga? Cóż, chyba nic mi się nie stanie, jak pójdę i sama zobaczę.
 CITY_MERCHANT_SAVED_2|No to idź już, moja droga, i daj mi pozbierać świecidełka i błyskotki.<page>Jeśli w tej twojej osadzie naprawdę mieszkają bezpieczne robaki, zrobię tam niezłe interesy. Błogosławię i żegnam!
 CITY_MERCHANT_SAVED_BRIDGE_1|No proszę, czyż to nie mój własny cień, sprytny czerwony płaszczyk! Dalej za mną łazisz i chcesz podwędzić cacka, które wywęszę?<hpage>Mylisz się co do mnie, pani, i to niezbyt życzliwie. Pielgrzymów z osady na dole martwiła twoja długa nieobecność. To w ich imieniu znów cię wytropiłam.<page>Tak? Co za banda wścibskich zamartwiaczy! Wciąż umiem sama o siebie zadbać!<page>Hmpf... a jednak może i ciepło się robi od tego, że tak o mnie myślą. Nie spodziewałam się. I nie zaprzeczę, że znów oddałaś mi przysługę.<page>Prawdę mówiąc, to okropne stado prawie mnie dopadło. Dalej się zastanawiam, o co ci chodzi, moja droga... ale i tak cię błogosławię!
-CITY_MERCHANT_SAVED_BRIDGE_2|No, może byś wróciła czym prędzej do kaplicy i opowiedziała im, jak świetnie się spisałaś?<page>Po drodze może znajdę jeszcze parę cacek i nie potrzebuję, żebyś się w tym czasie kręciła. Błogosławię i żegnam!
+CITY_MERCHANT_SAVED_BRIDGE_2|No, może byś wróciła czym prędzej do kapliczki i opowiedziała im, jak świetnie się spisałaś?<page>Po drodze może znajdę jeszcze parę cacek i nie potrzebuję, żebyś się w tym czasie kręciła. Błogosławię i żegnam!
 CITY_MERCHANT_SHOP_REPEAT|Przystań i podziel się paroma paciorkami, zanim znów gdzieś umkniesz, moja droga. Na pewno mam coś, co ci się spodoba!
 CITY_MERCHANT_SHOP_REPEAT_ACT3|Wszystko się rozpada, moja droga. Koniecznie podziel się ze mną paciorkami, zanim będzie za późno!
 CITY_MERCHANT_TALK1|Dużo się o tobie śpiewa, moja droga. Zbieranie zapasów, ratowanie zagubionych robaków... dobre uczynki wszelkiej maści!<page>Bardzo sprytnie wyrabiasz sobie sławę. Jak tak dalej pójdzie, szybko zostaniesz legendą wśród tych prostaczków.<hpage>Nie chcę nią być, pani. W swoim długim życiu znałam dość legend i wiele razy patrzyłam, jak rosną, upadają i bledną.<page>Naprawdę, kochana? Jaka ty skromna! Ale wiedz, że stara pielgrzymka ma cię na oku! Nic nie umknie starej Jubilanie!
@@ -1660,7 +1660,7 @@ STATION_NAME_WEAVE|{Gniazdo Tkaczy=Weavenest}
 TUBE_LIST_TITLE|VENTRICA
 TUBE_NAME_ARBORIUM|Memorium
 TUBE_NAME_CITYBELLWAY|{Wielki Dzwonny Szlak=Grand Bellway}
-TUBE_NAME_ENCLAVE|{Pierwsza Kaplica=First Shrine}
+TUBE_NAME_ENCLAVE|{Pierwsza Kapliczka=First Shrine}
 TUBE_NAME_HANG|{Wysokie Sale=High Halls}
 TUBE_NAME_HUB|Terminus
 TUBE_NAME_SONG|{Chóralne Komnaty=Choral Chambers}
@@ -1827,7 +1827,7 @@ BELLTOWN_OUTER_SIGN|Pielgrzymie<br>Ta osada wita wszystkich, którzy kroczą św
 BILEHAVEN_PLAQUE|Nienawiść do ich światła. Nienawiść do ich szpil. Do ich odpadków, które leją się gęsto i bez końca.<page>Napełnijcie serca nienawiścią, bo zdobyliśmy moc i nią wymierzymy karę. 
 BONETOWN_TOP_SIGN|Dziecko, odpowiadam na wezwanie do wspinaczki. Idę w górę, by dołączyć do naszych starszych w tym świętym miejscu, wysoko nad nami. Obyś z czasem miało dość siły, by nas tam spotkać.
 CITADEL_MAP_PROMPT|Maszyna, która pokazuje model {Cytadeli=Citadel}.
-CLOVER_LAKE_PLAQUE|Gdy trzy źródła zapłaczą, wzniesie się nasza święta kaplica.
+CLOVER_LAKE_PLAQUE|Gdy trzy źródła zapłaczą, wzniesie się nasza święta kapliczka.
 CLOVER_LAKE_PLINTH|Podnieście głosy. Poznajcie naszą łaskę.
 CLOVER_MAP_GET_MSG|Mapa Verdanii
 CLOVER_OATH_PLAQUE|Dwoje dzieci zrodzonych splecionych, osobno,<br>Dwoje dzieci przeznaczonych, by rządzić,<page>Tańczyły, śpiewały, w ostrzach nie miały równych,<br>Lecz nikt nie zapomniał ich narodzin,<page>Bo kochankowie zrodzeni w tym samym takcie na zawsze będą przeklęci.
@@ -2068,7 +2068,7 @@ DESC_ROSARY_THIEF|Uciążliwy szabrownik, spotykany w całym Pharloom.
 DESC_SAND_CENTIPEDE|Czerw okryty płytami skorupy, który żyje pod kałużami ruchomych piasków.
 DESC_SCHOLAR|Robak z wysokiej kasty, który wygłasza kazania i prowadzi modlitwy dla tych spoza murów {Szepczących Archiwów=Whispering Vaults}.
 DESC_SCROLLKEEPER|Złocony sługa {Szepczących Archiwów=Whispering Vaults}, zrodzony, by czytać i pamiętać niemal nieskończone zwoje modlitw.
-DESC_SETH|Wieczny obrońca Kaplicy w {Skorupim Borze=Shellwood}. Na jego szpili i talerzu widać wiele śladów walki.
+DESC_SETH|Wieczny obrońca Kapliczki w {Skorupim Borze=Shellwood}. Na jego szpili i talerzu widać wiele śladów walki.
 DESC_SHAKRA|Wojowniczka i kartografka z plemienia ze skraju Pharloom. W walce mogłaby rzucić wyzwanie najlepszym w królestwie.
 DESC_SHELLWOOD_GNAT|Maleńkie, miękkie stworzenie, które robi sobie pancerz z twardych, pustych narośli {Skorupiego Boru=Shellwood}. 
 DESC_SHELLWOOD_WASP|Spiczasty, śmigły owad, który z suchej kory {Skorupiego Boru=Shellwood} buduje mocny ul.
@@ -2306,7 +2306,7 @@ NAME_ROSARY_THIEF|{Mucha Złodziejka=Snitchfly}
 NAME_SAND_CENTIPEDE|{Piaskorzeźbiec=Sandcarver}
 NAME_SCHOLAR|{Strażnik Archiwów=Vaultkeeper}
 NAME_SCROLLKEEPER|{Czytacz Zwojów=Scrollreader}
-NAME_SETH|{Strażnik Kaplicy Seth=Shrine Guardian Seth}
+NAME_SETH|{Strażnik Kapliczki Seth=Shrine Guardian Seth}
 NAME_SHAKRA|Shakra
 NAME_SHELLWOOD_GNAT|{Meszka ze Skorupiego Boru=Shellwood Gnat}
 NAME_SHELLWOOD_WASP|{Leśna Osa=Wood Wasp}
@@ -2853,7 +2853,7 @@ ARBORIUM|Memorium
 ASPID|{Wielka Rozpadlina=Great Chasm}
 BATHHOUSE|{Łaźnia<br>Cytadeli=Citadel<br>Spa}
 BELLHOME|{Dzwonny Dom=Bellhome}
-BELLSHRINE|{Dzwonna Kaplica=Bellshrine}
+BELLSHRINE|{Dzwonna Kapliczka=Bellshrine}
 BELLTOWN|{Dzwonny Gród=Bellhart}
 BELLTOWN_HAUNTED|{Nawiedzony Dzwonny Gród=Haunted Bellhart}
 BELLVEIN|{Dzwonna Żyła=Bellvein}
@@ -2861,7 +2861,7 @@ BONECHURCH|{Zrujnowana Kaplica=Ruined Chapel}
 BONETOWN|{Kościany Dół=Bone Bottom}
 BONETOWN_GRAVEYARD|{Kościany Cmentarz=Bonegrave}
 CAULDRON|{Kocioł=The Cauldron}
-CITADELSHRINE|{Pierwsza Kaplica=First Shrine}
+CITADELSHRINE|{Pierwsza Kapliczka=First Shrine}
 CITADEL_FORUM|{Forum=The Forum}
 CITADEL_STAGE|{Scena=The Stage}
 CITADEL_STATION|{Wielki Dzwonny Szlak=Grand Bellway}
@@ -2941,8 +2941,8 @@ MASK_MAKER_UNMASK_TALK_04|<hpage>Patrzyłam na robaki z twojej krainy, jak wspin
 # Pilgrims
 GATE_PILGRIM_MEET|Brama... brama! O, {Wielka Brama=Grand Gate} do {Cytadeli=Citadel} stoi przed nami!<page>Jesteśmy tak blisko! O potężni zza bramy, błagamy was! Otwórzcie drogę i pozwólcie nam, biednym, nic nieznaczącym małym pielgrzymom, wpełznąć w światło...<hpage>Nie widzę strażników, którzy usłyszeliby twoją prośbę, pielgrzymie, choć ja też chcę wejść do {Cytadeli=Citadel}. Wiesz może, jak otworzyć tę bramę?<page>Ach... Broń się jej nie ima. Nie ma dziurek od klucza. To dzwony, tak mówią! Święte dzwony przy ścieżce otwierają drogę!
 GATE_PILGRIM_MEET_ALT|Brama... brama! O, {Wielka Brama=Grand Gate} do {Cytadeli=Citadel} stoi przed nami!<page>Jesteśmy tak blisko! O potężni zza bramy, błagamy was! Otwórzcie drogę i pozwólcie nam, biednym, nic nieznaczącym małym pielgrzymom, wpełznąć w światło...<hpage>Nie widzę strażników, którzy usłyszeliby twoją prośbę, pielgrzymie, choć mnie też by się przydało, żeby stanęła otworem. Wiesz może, jak przez nią przejść?<page>Ach... Broń się jej nie ima. Nie ma dziurek od klucza. To dzwony, tak mówią! Święte dzwony przy ścieżce otwierają drogę!
-GATE_PILGRIM_MEET_NO_SHRINES|<hpage>Mijałam kilka takich dzwonów, pielgrzymie. Wiem, jak je zbudzić. Powiedz, co wiesz o tym, gdzie są, a odszukam te, które wciąż milczą.<page>Siostro? Sama z siebie podejmujesz się tak wielkiej przysługi! Jaki cudowny dar ofiarujesz swoim bliźnim. <page>Z radością powiem ci o kaplicach i o tym, gdzie stoją, tak jak o nich opowiadają...
-GATE_PILGRIM_MEET_SHRINES|<hpage>Po drodze na górę minęłam wiele wielkich dzwonów w starych kaplicach. Każdy zbudziłam uderzeniem, a brama dalej jest zamknięta. Co jeszcze trzeba zrobić, by przez nią przejść?<page>Dzwony biją? Więc można przekroczyć ten święty próg, bo ostatnie zadanie jest proste! Tylko muzyka, zagrana szczerze i pięknie. Muzyka nastroi dzwony i brama się opuści.<page>To ty musisz nas poprowadzić, siostro! Ty, która przyniosłaś to błogosławieństwo! Graj albo śpiewaj, a my dołączymy.
+GATE_PILGRIM_MEET_NO_SHRINES|<hpage>Mijałam kilka takich dzwonów, pielgrzymie. Wiem, jak je zbudzić. Powiedz, co wiesz o tym, gdzie są, a odszukam te, które wciąż milczą.<page>Siostro? Sama z siebie podejmujesz się tak wielkiej przysługi! Jaki cudowny dar ofiarujesz swoim bliźnim. <page>Z radością powiem ci o kapliczkach i o tym, gdzie stoją, tak jak o nich opowiadają...
+GATE_PILGRIM_MEET_SHRINES|<hpage>Po drodze na górę minęłam wiele wielkich dzwonów w starych kapliczkach. Każdy zbudziłam uderzeniem, a brama dalej jest zamknięta. Co jeszcze trzeba zrobić, by przez nią przejść?<page>Dzwony biją? Więc można przekroczyć ten święty próg, bo ostatnie zadanie jest proste! Tylko muzyka, zagrana szczerze i pięknie. Muzyka nastroi dzwony i brama się opuści.<page>To ty musisz nas poprowadzić, siostro! Ty, która przyniosłaś to błogosławieństwo! Graj albo śpiewaj, a my dołączymy.
 GATE_PILGRIM_REMEET_GOT_SHRINES|Aach... brama! Dzwony się zbudziły! Wzdłuż całej ścieżki. Teraz trzeba tylko muzyki, by je nastroić! <hpage>Niedawno nauczyłam się wydobywać pieśń z {Jedwabiu=Silk}, choć przyznam, że muszę jeszcze poćwiczyć.<page>Och! Och! Nie wątp, siostro! Graj szczerze. Każda muzyka jest dość słodka! Zagraj nam, a dzwony na pewno odpowiedzą! Graj, a my zaśpiewamy!
 GATE_PILGRIM_REMEET_NO_SHRINES|{Cytadela=Citadel} nas wzywa, siostro! Stoimy tak blisko. Wystarczy błogosławieństwo tych dzwonów, a {Wielka Brama=Grand Gate} się otworzy.<hpage>Zbudzę dzwony, pielgrzymie. Przy odrobinie szczęścia nie będziecie długo czekać.
 GATE_PILGRIM_REMEET_SHRINES|Aach... {Wielka Brama=Grand Gate}! Dzwony się zbudziły! <page>Błagamy cię, siostro. Graj albo śpiewaj, a my dołączymy. Zawołaj do dzwonów ścieżki i otwórz bramę!
@@ -3175,7 +3175,7 @@ MQ_TYPE_SAVE|Ratunek
 MQ_TYPE_SEEK|Poszukiwania
 QUESTBOARD_PROMPT|Obiecaj życzenie
 QUESTBOARD_TITLE|{Ściana Życzeń=Wishwall}
-QUEST_ANT_TRAPPER_DESC|Wytrop tego, kto ukradł pamiątkę Gilly, w pobliżu {Dzwonnej Kaplicy=Bellshrine} między {Głębokimi Dokami=Deep Docks} a {Dalekimi Polami=Far Fields}.
+QUEST_ANT_TRAPPER_DESC|Wytrop tego, kto ukradł pamiątkę Gilly, w pobliżu {Dzwonnej Kapliczki=Bellshrine} między {Głębokimi Dokami=Deep Docks} a {Dalekimi Polami=Far Fields}.
 QUEST_ANT_TRAPPER_DESC_READY|Oddaj {Trawiastą Lalkę=Grass Doll} przy ścianie życzeń w {Dzwonnym Grodzie=Bellhart} i odbierz nagrodę.
 QUEST_ANT_TRAPPER_DESC_WALL|Ogromna czerwona skorupa ukradła moją cenną pamiątkę i zniknęła w polach! Proszę, dogoń złodzieja i odzyskaj mój skarb!
 QUEST_ANT_TRAPPER_LOC|Gilly z {Dalekich Pól=Far Fields}
@@ -3407,7 +3407,7 @@ Q_SOUL_SNARE_DESC_GOT|Oddaj zebrane części Opiekunowi {ze Śpiewnej Ostoi=z So
 Q_SOUL_SNARE_LOC|Opiekun {ze Śpiewnej Ostoi=z Songclave}
 Q_SOUL_SNARE_NAME|{Jedwab i Dusza=Silk and Soul}
 Q_SOUL_SNARE_PRE_DESC|Spotkaj się z Opiekunem w {Śpiewnej Ostoi=Songclave}.
-Q_SOUL_SNARE_PRE_DESC_WALL|Ej! Życzę sobie tej uciążliwej dzwonniczki! Czytasz to? To przyjdź na górę, obok kaplicy. Chyba powinniśmy uciąć sobie pogawędkę...
+Q_SOUL_SNARE_PRE_DESC_WALL|Ej! Życzę sobie tej uciążliwej dzwonniczki! Czytasz to? To przyjdź na górę, obok kapliczki. Chyba powinniśmy uciąć sobie pogawędkę...
 SQ_BLACKTHREAD_5_ANT_DESC|Zdobądź Serce Łowczyni.
 SQ_BLACKTHREAD_5_ANT_DESC_END|Serce Łowczyni zdobyte od {Pieśniarki Skarrów Karmelity=Skarrsinger Karmelita}.
 SQ_BLACKTHREAD_5_ANT_NAME|{Serce Dziczy=Heart of the Wild}
@@ -3454,9 +3454,9 @@ UI_PROMPT_PROGRESS|Życzenie zaktualizowane
 UI_TITLE_QUESTS_COMPLETE|Ukończone
 # Shellwood
 SETH_GUARDIAN_DECLINE|Więc nie idź dalej, by między nami trwał pokój.
-SETH_GUARDIAN_MEET|Stój, nieznajoma. Na wieki powierzono mi straż nad świętą kaplicą, która jest dalej.<page>Kto chce przejść, musi skrzyżować broń z moją.
+SETH_GUARDIAN_MEET|Stój, nieznajoma. Na wieki powierzono mi straż nad świętą kapliczką, która jest dalej.<page>Kto chce przejść, musi skrzyżować broń z moją.
 SETH_GUARDIAN_OFFER|Wyzwać strażnika?
-SETH_GUARDIAN_TALK1|Możesz tu zostać i odpocząć, jeśli chcesz. Nie jestem twoim wrogiem. Podniosę na ciebie broń tylko wtedy, gdy spróbujesz pójść dalej.<hpage>Opowiedz mi więc, wojowniku, o kaplicy, której strzeżesz. Te jaskinie na skraju lasu wyglądają na dawno zapomniane.<page>Coś może być ukryte, ale nigdy zapomniane. Kaplica stoi, by pamiętać o pierwszym nasieniu lasu, o tej, która kiedyś była i zawsze jest.<page>Jestem ostatnim, który ma ją chronić. Niestety, w tej służbie wielu padło od mojego ostrza.
+SETH_GUARDIAN_TALK1|Możesz tu zostać i odpocząć, jeśli chcesz. Nie jestem twoim wrogiem. Podniosę na ciebie broń tylko wtedy, gdy spróbujesz pójść dalej.<hpage>Opowiedz mi więc, wojowniku, o kapliczce, której strzeżesz. Te jaskinie na skraju lasu wyglądają na dawno zapomniane.<page>Coś może być ukryte, ale nigdy zapomniane. Kapliczka stoi, by pamiętać o pierwszym nasieniu lasu, o tej, która kiedyś była i zawsze jest.<page>Jestem ostatnim, który ma ją chronić. Niestety, w tej służbie wielu padło od mojego ostrza.
 SETH_GUARDIAN_TALK_REPEAT|Możesz odpocząć w tym świętym miejscu, ale wiedz, że jeśli postanowisz pójść dalej, podniosę broń.
 WOOD_WITCH_CURSE_ACCEPTED|<hpage>Dobrze. Ten ostatni rytuał... co mam zrobić?<page>Czas... narodzin jest bliski. Teraz daj... skorupę. Bądź gospodarzem... ostatniego rytuału.<page>Czas narodzin... jest bliski.
 WOOD_WITCH_CURSE_DECLINED|<hpage>Nie mogę ci pomóc. Nie teraz. Może pomoże inny podróżny.<page>Nikt... nikt już nie przychodzi. Kiedyś wiele robaków. Wiele. Teraz nikt. Ostatni rytuał... czas narodzin się zbliża...
@@ -4881,7 +4881,7 @@ CHEF_SUPER|{Zhańbiony Kucharz=Disgraced Chef}
 CHURCHKEEPER_MAIN|{Służka Kaplicy=Chapel Maid}
 CHURCH_MAIN|{Kaplica=Chapel}
 CHURCH_SUPER|{Zrujnowana=Ruined}
-CITADEL_SHRINE_MAIN|{Kaplica=Shrine}
+CITADEL_SHRINE_MAIN|{Kapliczka=Shrine}
 CITADEL_SHRINE_SUPER|{Pierwsza=First}
 CITY_MERCHANT_MAIN|Jubilana
 CLOVER_DANCERS_MAIN|{Tancerze=Dancers}
@@ -5061,12 +5061,12 @@ PINSTRESS_MAIN|{Szpilmistrzyni=Pinstress}
 SEAMSTRESS_MAIN|{Szwaczka=Seamstress}
 SETH_BC_MAIN|Seth
 SETH_BC_SUB|Autor: Seth Goldman
-SETH_BC_SUPER|{Strażnik Kaplicy=Shrine Guardian}
+SETH_BC_SUPER|{Strażnik Kapliczki=Shrine Guardian}
 SETH_MAIN|Seth
 SETH_NPC_BC_MAIN|Seth
 SETH_NPC_BC_SUB|Autor: Seth Goldman
 SETH_NPC_MAIN|Seth
-SETH_SUPER|{Strażnik Kaplicy=Shrine Guardian}
+SETH_SUPER|{Strażnik Kapliczki=Shrine Guardian}
 SHADOW_MAIN|{Żółciowisko=Bilewater}
 SHELLGRAVE_MAIN|{Skorupi Grób=Shellgrave}
 SHELLWOOD_MAIN|{Skorupi Bór=Shellwood}
@@ -5692,7 +5692,7 @@ TAKE_ITEM_PROMPT|Wziąć: {0}?
 USE_ITEM_PROMPT|Użyć: {0}?
 YESNO_HINT_SILKMACHINE|Maszyna ze znakiem {Jedwabiu=Silk}.
 # Under
-ARCHITECT_AFTER_SHRINE|<hpage>Mistrzyni, połączyłam się z kaplicą na górze. Wasza wiedza jest wyjątkowa, to techniki zrodzone z zębatych serc. Ich opanowanie będzie wymagało ode mnie trochę wysiłku.<page>Robaku-Czerwony, twoja skorupa jako pierwsza organiczna stopiła się z naszą pamięcią. T-t-t-takie zachowanie mój ród uznałby za nieprawdopodobne-niemożliwe. <page>A jednak twój szeroki arsenał wskazywał na silne pokrewieństwo z rzemiosłem m-m-m-mechanicznym. Dość, by dać dostęp do naszego składu-myśli.<hpage>Twój kunszt robi wrażenie, mistrzyni. Jestem wdzięczna za tę wiedzę.
+ARCHITECT_AFTER_SHRINE|<hpage>Mistrzyni, połączyłam się z kapliczką na górze. Wasza wiedza jest wyjątkowa, to techniki zrodzone z zębatych serc. Ich opanowanie będzie wymagało ode mnie trochę wysiłku.<page>Robaku-Czerwony, twoja skorupa jako pierwsza organiczna stopiła się z naszą pamięcią. T-t-t-takie zachowanie mój ród uznałby za nieprawdopodobne-niemożliwe. <page>A jednak twój szeroki arsenał wskazywał na silne pokrewieństwo z rzemiosłem m-m-m-mechanicznym. Dość, by dać dostęp do naszego składu-myśli.<hpage>Twój kunszt robi wrażenie, mistrzyni. Jestem wdzięczna za tę wiedzę.
 ARCHITECT_COG_HEART|Te części s-s-serca-rdzenia, które nosisz... jak udało ci się zdobyć-odzyskać tak rzadki artefakt?<hpage>Leżały rozrzucone po {Cytadeli=Citadel}, każda jakby celowo. Ktoś chciał, by tę rzecz rozłożono, ale miał dość szacunku, by bezpiecznie ją przechować.<page>To serce to natchniona forma, wymyślona przez pierwszą z mojego rodu dla rycerza z trybików i ostrzy.<page>Widzę w nim talent mojej poprzedniczki, ogromny, dziś utracony-zapomniany. Nigdy nie umiałabym stworzyć-skopiować dzieła t-t-tak świetnego.<hpage>A rycerz, który nosił kiedyś to serce? Opowiedz mi o nim.<page>Lśniący zakon, zębaci wartownicy, tak imponujący-majestatyczni w działaniu, że powierzono-n-n-narzucono im najwyższy święty obowiązek.<page>Na długo przed s-s-stworzeniem rdzenia wartownicy ruszali nawet poza te mury, by wszystkie robaki sprowadzić-zmusić bezpiecznie do służby {Cytadeli=Citadel}.<page>Gdyby s-s-s-serce wróciło do skorupy wartownika, czy byłby wdzięczny za przebudzenie? Czy opłakiwałby krainy, których już n-n-nie ma?<hpage>Z czasem, twórczyni, może się przekonam...
 ARCHITECT_MEET|<hpage>Mistrzyni, wygląda na to, że jesteś jedyną twórczynią, jaka została w tej {Cytadeli=Citadel}. Czy jesteś moim wrogiem? Inne tutejsze konstrukty gwałtownie sprzeciwiają się mojej obecności. <page>Robaku-Czerwony? Jestem t-t-twórczynią. Tak. Wrogiem. Nie. Jestem {Architektką=Architect}. Tylko {Architektką=Architect}. Budować-automatyzować to nie wybór. To nasza natura-dyrektywa-k-k-k-klatka. <page>Jesteś typu tkackiego, tak? Pierwsze dziecko? Rzadkie-e-e-wymarłe. Albo, jak widać, nie.<hpage>Dobrze widzisz, mistrzyni. Noszę w sobie ród {Tkaczy=Weavers}, a obok niego inne wątki, równie dziwne.<page>Więc na twoją p-p-prośbę, Robaku-Czerwony, jak żąda dyrektywa, dla pierwszych dzieci Pharloom i-i-i-i naszego królestwa-wiecznego, będę służyć. Będę t-t-tworzyć.
 ARCHITECT_MEET_ACT3|<hpage>Mistrzyni, wygląda na to, że jesteś jedyną twórczynią, jaka została w tej zrujnowanej {Cytadeli=Citadel}. Czy jesteś moim wrogiem? Inne tutejsze konstrukty gwałtownie sprzeciwiały się mojej obecności. <page>Robaku-Czerwony? Jestem t-t-twórczynią. Tak. Wrogiem. Nie. Jestem {Architektką=Architect}. Tylko {Architektką=Architect}. Budować-automatyzować to nasza natura-dyrektywa-k-k-k-klatka.<page>Czemu tu jesteś, Robaku-Czerwony? Pora jest późna. Szukasz-potrzebujesz usług {Architektki=Architect}? Jesteś typu tkackiego, tak? Pierwsze dziecko? Rzadkie-e-e-wymarłe. Albo, jak widać, nie.<hpage>Dobrze widzisz, mistrzyni. Noszę w sobie ród {Tkaczy=Weavers}, a obok niego inne wątki, równie dziwne.<page>Więc na twoją p-p-prośbę, Robaku-Czerwony, jak żąda dyrektywa, dla pierwszych dzieci Pharloom i-i-i-i naszego królestwa-wiecznego, będę t-t-tworzyć.
@@ -5796,7 +5796,7 @@ GREEN_PRINCE_VERDANIA_BOSS_1|Znowu... ujrzeć... tę krainę opuszczoną... zdra
 GREEN_PRINCE_VERDANIA_BOSS_2|<hpage>Może pan czuć winę, że go zabrakło, ale koniec był nieuchronny i przesądzony, czy by pan tu został, czy nie.<page>Nie próbuj mnie pocieszać, wojowniczko... To wspomnienie jest tylko moje... Nie zniosę, że brutalnie się w nie wdzierasz...<page>Skoro śmiesz wkraczać do tej świętej komnaty, przygotuj się... byś nas ujrzała i poznała, władców Verdanii, razem, w najlepszej postaci...
 GREEN_PRINCE_VERDANIA_ENTRY_MEET|Mit, który stworzyliśmy... łaską... ostrzem...<page>Wszyscy kłaniali się nam, zielonym książętom...
 GREEN_PRINCE_VERDANIA_ENTRY_REPEAT|Wszyscy kłaniali się nam, zielonym książętom...
-GREEN_PRINCE_VERDANIA_LAKE_MEET|Te wody, na skraju krainy... i kaplica na szczycie... nasza potajemna ucieczka... krótki odpoczynek od rządów...<page>Tyle chwil prostych... radosnych... wolnych...
+GREEN_PRINCE_VERDANIA_LAKE_MEET|Te wody, na skraju krainy... i kapliczka na szczycie... nasza potajemna ucieczka... krótki odpoczynek od rządów...<page>Tyle chwil prostych... radosnych... wolnych...
 GREEN_PRINCE_VERDANIA_LAKE_REPEAT|Tyle chwil prostych... radosnych... wolnych...
 GREEN_PRINCE_VERDANIA_STAG_MEET|To tu biegł trop jelenia tkniętego bladością... Polowaliśmy na tę łanię i powaliliśmy ją, choć nikomu wcześniej się nie udało...<page>Stała się dowodem naszego majestatu... znakiem naszego boskiego prawa...
 GREEN_PRINCE_VERDANIA_STAG_REPEAT|Oto dowód naszego majestatu... znak naszego boskiego prawa...
@@ -5956,7 +5956,7 @@ MAPPER_ITEM_MAP_DUSTPENS_DESC|Stare drogi i przejścia, które opanowały karalu
 MAPPER_ITEM_MAP_DUSTPENS_NAME|{Mapa Drogi Grzesznika=Sinner’s Road Map}
 MAPPER_ITEM_MAP_GREYMOOR_DESC|Szerokie, mroczne zagłębienia, zadławione szmatami i pyłem. Robaki, które kiedyś dbały o te ziemie, wyraźnie zgubiły drogę.
 MAPPER_ITEM_MAP_GREYMOOR_NAME|{Mapa Szarych Moczarów=Greymoor Map}
-MAPPER_ITEM_MAP_HUNTERSNEST_DESC|Wydrążone ścieżki czerwonych skorup. Pełno tu ich składów i kaplic. Te tunele na pewno dają im szybkie przejście przez pola na dole. 
+MAPPER_ITEM_MAP_HUNTERSNEST_DESC|Wydrążone ścieżki czerwonych skorup. Pełno tu ich składów i kapliczek. Te tunele na pewno dają im szybkie przejście przez pola na dole. 
 MAPPER_ITEM_MAP_HUNTERSNEST_NAME|Mapa Marchii Łowców
 MAPPER_ITEM_MAP_JUDGESTEPS_DESC|Ogromne jaskinie, które wznoszą się ku {Cytadeli=Citadel} Pharloom. Drogi powoli pożera piasek i wyjący wiatr.
 MAPPER_ITEM_MAP_JUDGESTEPS_NAME|{Mapa Smaganych Stopni=Blasted Steps Map}
@@ -6069,15 +6069,15 @@ SHERMA_CARETAKER_REPEAT_FINAL|Moje nadzieje idą z tobą, czerwona panno. Pójd�
 SHERMA_CARETAKER_TALK1|Nasza wielka {Cytadela=Citadel} straciła głos, a teraz czarne nici rosną, by rozerwać jej skorupę. Boję się, że święte Pharloom naprawdę umiera...<page>Ale wciąż mam nadzieję, czerwona panno! Królestwa mogą upadać, lecz życie trwa, a my, robaki, możemy zbudować swoje krainy na nowo!<hpage>Też mam tę nadzieję, Sherma. Pamiętaj jednak, że to, co powstanie, nie należy do przeszłości, tylko do was.<hpage>Masz dobre instynkty. Niech to one cię prowadzą, a nie cześć dla trupa królestwa.<page>Oho, jak ty mi pochlebiasz! Ale prowadzić mnie będą moi bracia i siostry, ci, którzy wciąż śpiewają, nawet w tych zrujnowanych czasach...
 SHERMA_CITADEL_ENTRANCE_MEET|Czerwona panno! Droga siostro! Nareszcie nasza wielka pielgrzymka dobiega końca!<page>Nasza wiara nigdy się nie zachwiała, a teraz czeka tu wspaniała nagroda, lśniąca {Cytadela=Citadel}! Gdzie wszyscy śpiewają jednym głosem!<hpage>Nie powiem ci, żebyś zawrócił, bo wiem, że tego nie zrobisz. Ale proszę, chociaż uważaj. W tej {Cytadeli=Citadel} czają się straszne rzeczy, mały pielgrzymie.<page>Och, siostro! Nie trzeba ostrożności i nie trzeba strachu. Ruszajmy naprzód, niech nas prowadzi wiara!
 SHERMA_CITADEL_ENTRANCE_REPEAT|Chodźmy, siostro! Razem ruszymy naprzód, a poprowadzi nas wiara!
-SHERMA_CITADEL_SPA_ENCLAVE|<hpage>Mały pielgrzymie, w tej łaźni można odetchnąć od niebezpieczeństw, ale jest jeszcze bezpieczniejsze miejsce, wysoko po drugiej stronie {Cytadeli=Citadel}.<hpage>Wokół starej kaplicy powstała tam osada. Dzwon w jej wnętrzu chyba chroni przed {Nawiedzeniem=Haunting}.<hpage>Twoi bracia i siostry, którzy się przy nim tłoczą, na pewno ucieszą się z twojego towarzystwa.<page>Och, jak cudownie! Tak, pójdę tam prędko... tylko jeszcze trochę się popluskam. W tak świętym miejscu chcę się zjawić świeży i czysty!
+SHERMA_CITADEL_SPA_ENCLAVE|<hpage>Mały pielgrzymie, w tej łaźni można odetchnąć od niebezpieczeństw, ale jest jeszcze bezpieczniejsze miejsce, wysoko po drugiej stronie {Cytadeli=Citadel}.<hpage>Wokół starej kapliczki powstała tam osada. Dzwon w jej wnętrzu chyba chroni przed {Nawiedzeniem=Haunting}.<hpage>Twoi bracia i siostry, którzy się przy nim tłoczą, na pewno ucieszą się z twojego towarzystwa.<page>Och, jak cudownie! Tak, pójdę tam prędko... tylko jeszcze trochę się popluskam. W tak świętym miejscu chcę się zjawić świeży i czysty!
 SHERMA_CITADEL_SPA_GREET|Ach, jak miło ciepła woda pieści moje zmęczone nogi. Koi jak psalm, haha!<page>Popluskasz się ze mną w świętej kąpieli, czerwona panno? Możemy śpiewać razem, to szybciej wrócą nam siły!
 SHERMA_CITADEL_SPA_NOENCLAVE|<hpage>Mały pielgrzymie, w tej łaźni można odetchnąć od niebezpieczeństw, ale i tak nie trać czujności.<hpage>Na pewno już widzisz, że robaki tej {Cytadeli=Citadel} dawno uległy {Nawiedzeniu=Haunting}.<page>Ach... niektórzy moi bracia i siostry wyglądali na... jakoś zagubionych, tak. Ale kto się zgubi, ten kiedyś się znajdzie, czy nie tak się śpiewa?<page>Tak... {Cytadela=Citadel} się nimi zajmie. To naprawdę święte miejsce, skoro są tu takie cuda jak ta śliczna ciepła kąpiel!
 SHERMA_CITADEL_SPA_REPEAT|Święta woda, gorąca w sam raz,<br>Do pływania zaprasza nas,<br>Troski leczy raz i dwa,<br>Wskakuj więc... chlap, chlap, chla! Ha ha ha!
 SHERMA_CORAL_BENCH|Ach, lśniąca ławka wyrosła dla nas! Dobroć Pharloom dla pielgrzymów nie zna granic!<page>Odpocznij, czerwona panno, i nie bój się. Nasze królestwo czuwa nad nami wszystkimi!
 SHERMA_CORAL_JUDGE|Czy ci poważni sędziowie nie są mili? Nie mówią ani nie śpiewają, ale za ich lśniącym wzrokiem czuję wielką mądrość!<hpage>Strzeż się ich, mały. Mądrzy czy nie, po ich wyrokach często przychodzi przemoc. Wielu pielgrzymów padło z ich ręki na tych wielkich stopniach.<page>Och...? Ale nawet ci, co padli, czasem znowu wstają, a każda pielgrzymka dobiegnie końca, prawda? Tak słyszałem!
-SHERMA_CORAL_NOBENCH|Widzisz tego bożka przed nami, czerwona panno? Mijałem już takie. Dobrze wyznaczają drogę pielgrzymki.<page>Jeśli mu zaśpiewamy, z ziemi wyrośnie cudowna kaplica i będziemy mieli gdzie odpocząć! Co za cud!<hpage>Tej kaplicy nie budzi pieśń, tylko zapłata w paciorkach.<hpage>Bez paciorków pozostaje ukryta. Spotykałam podobne na drogach Pharloom. To królestwo nie daje odpoczynku za darmo.
-SHERMA_CORAL_NOBENCH_ALT|Widzisz tego bożka przed nami, czerwona panno? Mijałem już takie, dobrze wyznaczają drogę pielgrzymki.<page>Jeśli mu zaśpiewamy, z ziemi wyrośnie cudowna kaplica i będziemy mieli gdzie odpocząć! Co za cud!<hpage>Podejrzewam, że tej kaplicy nie budzi pieśń, tylko zapłata w paciorkach.<hpage>Spotykałam podobne na drogach Pharloom. To królestwo chyba nie daje odpoczynku za darmo.
-SHERMA_CORAL_NOBENCH_REPEAT|Nie bój się, czerwona panno! Ta kaplica na pewno dla nas wyrośnie, trzeba tylko cierpliwie tego pragnąć!
+SHERMA_CORAL_NOBENCH|Widzisz tego bożka przed nami, czerwona panno? Mijałem już takie. Dobrze wyznaczają drogę pielgrzymki.<page>Jeśli mu zaśpiewamy, z ziemi wyrośnie cudowna kapliczka i będziemy mieli gdzie odpocząć! Co za cud!<hpage>Tej kapliczki nie budzi pieśń, tylko zapłata w paciorkach.<hpage>Bez paciorków pozostaje ukryta. Spotykałam podobne na drogach Pharloom. To królestwo nie daje odpoczynku za darmo.
+SHERMA_CORAL_NOBENCH_ALT|Widzisz tego bożka przed nami, czerwona panno? Mijałem już takie, dobrze wyznaczają drogę pielgrzymki.<page>Jeśli mu zaśpiewamy, z ziemi wyrośnie cudowna kapliczka i będziemy mieli gdzie odpocząć! Co za cud!<hpage>Podejrzewam, że tej kapliczki nie budzi pieśń, tylko zapłata w paciorkach.<hpage>Spotykałam podobne na drogach Pharloom. To królestwo chyba nie daje odpoczynku za darmo.
+SHERMA_CORAL_NOBENCH_REPEAT|Nie bój się, czerwona panno! Ta kapliczka na pewno dla nas wyrośnie, trzeba tylko cierpliwie tego pragnąć!
 SHERMA_CORAL_REPEAT|Wielka {Cytadela=Citadel} jest tak blisko, że słyszę, jak wołają nas głosy braci i sióstr pielgrzymów!
 SHERMA_CORAL_REWAKE|Mm, mrm? O, ej, znowu ty!<page>Nie chciałem tak zasnąć. Trudno nie spać w tak przytulnym miejscu, co?
 SHERMA_CORAL_WAKE_1|<hpage>Mały pielgrzymie, śpisz?
@@ -6108,7 +6108,7 @@ SNAILS_ACT3_DEEP_MEMORY_REPEAT|<page=S>Przynieś nam serca, Starsza. Spraw, by b
 SNAILS_ACT3_DESCEND_REPEAT|<page=M>Dość gadania, Starsza. Lepiej schodź na dół. Cokolwiek planujesz, czas gra przeciw tobie.
 SNAILS_ACT3_HEART_HINT_ANT|<page=M>Za ich marchią, na dalekiej granicy tych nizin, szukaj ostatniej królowej mrówczych łowców. Wciąż ją wyczuwamy... ledwo.<page=B>W młodości jej głos zjednoczył dzikie plemiona. Dał im siłę, by opierać się woli bladej monarchini... przynajmniej dłużej niż większość.
 SNAILS_ACT3_HEART_HINT_CORAL|<page=M>Na szczycie jaskiń, które pochłonął wiatr i piasek, spoczywa stary, zaskorupiały władca, niegdyś wielki król-wojownik.<page=M>W najlepszych latach on i jego zakon trzymali pół Pharloom w twardych szponach. Jedne robaki kochały tę siłę. Większość żyła w strachu przed nią.
-SNAILS_ACT3_HEART_HINT_SHELLWOOD|<page=M>W koronach wielkiego lasu, głęboko wśród korzeni, pnączy i gałęzi, znajdź tę istotę, która zasiała pierwsze nasienie.<page=S>To sama esencja tego miejsca, jego sedno. Prawdę mówiąc, to nie całkiem robak, ale i tak potężna istota.<page=M>Podobno {Cytadela=Citadel} zawarła kiedyś niechętną zgodę z tym stworzeniem, słała w hołdzie swoje sługi, a nawet zbudowała tam gdzieś kaplicę. Może warto jej poszukać?
+SNAILS_ACT3_HEART_HINT_SHELLWOOD|<page=M>W koronach wielkiego lasu, głęboko wśród korzeni, pnączy i gałęzi, znajdź tę istotę, która zasiała pierwsze nasienie.<page=S>To sama esencja tego miejsca, jego sedno. Prawdę mówiąc, to nie całkiem robak, ale i tak potężna istota.<page=M>Podobno {Cytadela=Citadel} zawarła kiedyś niechętną zgodę z tym stworzeniem, słała w hołdzie swoje sługi, a nawet zbudowała tam gdzieś kapliczkę. Może warto jej poszukać?
 SNAILS_ACT3_HORNET_MEMORY1|<hpage>Już czas, szamani. Mam serca, tyle, ile trzeba. Wystarczą, by zbudować zaklęcie, prawda?<page=B>Ano. Jesteśmy gotowi. Ale smutny to zestaw. Siła, jaką mało kto pozna... i cała zaraz spłonie, by ocalić Pharloom.<page=S>Uprzedzam, Starsza, pierwsza część może nie być przyjemna, ale wprowadzimy cię tam tak głęboko, jak trzeba.<page=M>Teraz tylko przygotuj się na to, co będzie potem. Połóż się na podwyższeniu i zaczynamy.
 SNAILS_ACT3_HORNET_MEMORY_REOFFER|<page=M>Zaklęcia utkane, wszystko gotowe. Kiedy zechcesz, połóż się na podwyższeniu i zaczynamy.<page=M>Lepiej teraz nie zwlekaj. Pharloom ma mało czasu, a te serca nie będą biły wiecznie.
 SNAILS_ACT3_HORNET_RITUAL_CURSED|<page=M>Stój, Starsza! Ten intruz, który wije się w twojej skorupie... <page=S>Nasz rytuał się nie uda, póki siedzi tam to okrutne stworzenie. Szarpalibyśmy jego wspomnienia tak samo jak twoje.<hpage>Więc uwolnijcie mnie od niego. Na pewno to umiecie?<page=S>Nie tym razem! Nasza moc to sama dusza, a to coś jest całkiem cielesne. Potrzebujesz zwyklejszych narzędzi do leczenia.<page=B>Szukaj wygnanej z {Dzwonnego Grodu=Bellhart}, małej Yarnaby. Ostatnio słyszałem, że przepędzono ją na te przemoczone wrzosowiska.<page=B>Ma do tego narzędzia i dość sprytu, by przeżyć do tej pory.

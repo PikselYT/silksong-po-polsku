@@ -9,6 +9,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | tytuł „Uroczysty Pielgrzym" | „Poważny Pielgrzym" | „solemn" o osobie prowadzącej pogrzeb; uroczysta bywa okazja, nie robak |
 | tytuł „Dawny Pokutnik" | „Stary Pokutnik" | „old" znaczy tu wiek („tak długo siedzę w ciszy"), a „dawny" to „były" |
 | 12 nazw, które przy opcji „Nazwy własne: oryginalne" zostawały po polsku albo mieszały języki („Marchia March", „Festival Pcheł", „Łaźnia Citadel") | przełączają się w całości | brakowało zapisu obu wersji nazwy |
+| „kaplica" tam, gdzie oryginał ma „shrine": Pierwsza Kaplica, Dzwonna Kaplica, Strażnik Kaplicy Seth i 27 miejsc w dialogach | „kapliczka": Pierwsza Kapliczka, Dzwonna Kapliczka, Strażnik Kapliczki Seth | „shrine" i „chapel" były jednym słowem; „kaplica" zostaje dla „chapel" (Kaplica Bestii, Zrujnowana Kaplica) |
 
 ## 2.1.1 (2026-12-27)
 
