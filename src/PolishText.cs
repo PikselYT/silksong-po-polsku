@@ -19,6 +19,10 @@ namespace SilksongPL
         public static bool OriginalNames;
         public static System.Action<bool> OriginalNamesChanged;
         public static int Count => texts.Count;
+        /// <summary>Gra pokazała tekst: (tekst, arkusz, klucz). Słucha tego szybkie przełączanie.</summary>
+        public static System.Action<string, string, string> Shown;
+
+        public static bool Has(string key) => texts.ContainsKey(key);
 
         public static void SetEnabled(bool on)
         {
@@ -58,13 +62,18 @@ namespace SilksongPL
         [HarmonyPatch(typeof(Language), nameof(Language.Get), typeof(string), typeof(string))]
         public static class GetFromSheet
         {
-            private static void Postfix(string key, string sheetTitle, ref string __result)
+            /// <summary>
+            /// __0 to klucz, __1 to arkusz. Parametry są brane po pozycji, bo po nazwie
+            /// przestałyby pasować, gdyby aktualizacja gry je przemianowała.
+            /// </summary>
+            private static void Postfix(string __0, string __1, ref string __result)
             {
-                if (string.IsNullOrEmpty(__result)) return;
-                LiveSwitch.Remember(__result, sheetTitle, key);
-                if (!TryGet(key, out string text)) return;
+                if (MissingTexts.Scanning || string.IsNullOrEmpty(__result)) return;
+                MissingTexts.ScanOnce();
+                Shown?.Invoke(__result, __1, __0);
+                if (!TryGet(__0, out string text)) return;
                 __result = text;
-                LiveSwitch.Remember(text, sheetTitle, key);
+                Shown?.Invoke(text, __1, __0);
             }
         }
     }

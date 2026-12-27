@@ -9,12 +9,13 @@
 
 ## Co dostajesz
 
-* **Całą grę i dodatek Sea of Sorrow po polsku.** Ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, mapa, ekwipunek, menu i osiągnięcia. Po angielsku zostaje tylko lista twórców.
+* **Całą grę i dodatek Sea of Sorrow po polsku.** Ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, mapa, ekwipunek, menu i osiągnięcia. W napisach końcowych po angielsku zostają tylko nazwiska.
 * **Klawisz F3: polski i oryginał na zmianę.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
 * **Nazwy własne po polsku albo oryginalne.** Wolisz Shellwood od Skorupiego Boru? Jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
 * **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
 * **Ustawienia w menu gry.** Zakładka Mody w menu głównym i w opcjach, także z menu pauzy. Bez grzebania w plikach.
 * **Instalację i aktualizację jednym kliknięciem.** `Zainstaluj.bat` sam znajduje grę (Steam albo GOG), a `Aktualizuj.bat` pobiera nowe wydanie i na życzenie najświeższe poprawki tekstów.
+* **Odporność na aktualizacje gry.** Mod nie podmienia plików gry, więc po łatce gra dalej się uruchamia. Jego części (tłumaczenie, klawisz F3, zakładka Mody) startują osobno: gdy łatka zepsuje jedną, pozostałe działają. Nowe teksty z łatki zostają po angielsku, a mod wypisuje je do pliku `brakujace-teksty.txt`.
 * **Nietknięte pliki gry i zapisy.** Mod działa obok gry i odinstalowuje się jednym skryptem.
 
 Dla jasności: tłumaczenie przygotowało AI (Claude), a poprawki nanosimy na bieżąco. Działa na Windowsie. Jeśli wolisz tłumaczenie pisane przez ludzi, zajrzyj do sekcji [Inne polskie spolszczenia](#inne-polskie-spolszczenia).
@@ -88,6 +89,8 @@ Zmiana w zakładce działa od następnego wyświetlonego tekstu, bez restartu gr
 
 Tłumaczenie przygotowało AI (Claude) na podstawie wszystkich tekstów gry. Podstawki nikt jeszcze nie przeszedł po polsku od początku do końca, więc na pewno trafią się pomyłki.
 Zgłoś je w [Issues](https://github.com/PikselYT/silksong-po-polsku/issues), najlepiej ze zrzutem ekranu.
+
+Jeśli po aktualizacji gry widzisz angielskie zdania, to nowe teksty, których mod jeszcze nie zna. Ich lista jest w `BepInEx\plugins\SilksongPL\brakujace-teksty.txt` (plik powstaje tylko wtedy, gdy czegoś brakuje). Możesz dołączyć go do zgłoszenia.
 
 Wszystkie teksty są w jednym pliku, `spolszczenie.txt`, i można je poprawiać w Notatniku (w grze leży w `BepInEx\plugins\SilksongPL`):
 

@@ -35,6 +35,10 @@ namespace SilksongPL
         public static bool HotkeyEnabled = true;
         public static Action<bool> HotkeyEnabledChanged;
         public static Key Hotkey = Key.F3;
+        /// <summary>Klawisz zmienił ustawienie: zakładka Mody musi pokazać nową wartość.</summary>
+        public static Action Toggled;
+        /// <summary>Ekran zakładki Mody: jego napisy odświeża sama zakładka.</summary>
+        public static Func<Transform> OwnScreen;
 
         public static void SetHotkeyEnabled(bool on)
         {
@@ -49,10 +53,13 @@ namespace SilksongPL
 
         public static void Install(Harmony harmony)
         {
-            harmony.PatchAll(typeof(ConversationShown));
+            PolishText.Shown = Remember;
             var go = new GameObject("SilksongPL") { hideFlags = HideFlags.HideAndDontSave };
             DontDestroyOnLoad(go);
             go.AddComponent<LiveSwitch>();
+            // Bez tej łatki klawisz dalej przełącza napisy, tylko otwarty dialog zmieni język od następnej rozmowy.
+            try { harmony.PatchAll(typeof(ConversationShown)); }
+            catch (Exception e) { Log.Error("otwarty dialog nie przełączy się z tą wersją gry: " + e.Message); }
         }
 
         /// <summary>Okno dialogu dzieli rozmowę na kwestie i czyta je z tej listy po kolei, więc wystarczy ją zapamiętać.</summary>
@@ -76,7 +83,7 @@ namespace SilksongPL
         public static void Toggle()
         {
             PolishText.SetEnabled(!PolishText.Enabled);
-            ModsMenu.Refresh();
+            Toggled?.Invoke();
             RefreshShown();
         }
 
@@ -107,7 +114,7 @@ namespace SilksongPL
         {
             if (places == null) FindPlaces();
             // wiersze zakładki Mody mają własne napisy, których nie wolno brać za teksty gry
-            Transform own = ModsMenu.Screen ? ModsMenu.Screen.transform : null;
+            Transform own = OwnScreen?.Invoke();
             int switched = 0;
             foreach (TMP_Text t in FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 if (t != dialogue && InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }

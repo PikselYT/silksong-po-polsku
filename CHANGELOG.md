@@ -1,7 +1,19 @@
 # Zmiany
 
-## Poprawki tekstów po 2.1.0
-Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania. Uwagi z grania.
+## 2.1.1 (2026-12-27)
+
+Wydanie po pierwszym pełnym przeczytaniu tłumaczenia i po wzmocnieniu moda na wypadek aktualizacji gry.
+
+### Odporność na aktualizacje gry
+- Mod podpina się do funkcji gry po pozycji parametrów, a nie po ich nazwach. Przemianowanie parametru w łatce gry nie odłącza już tłumaczenia.
+- Części moda startują osobno: tłumaczenie, polskie litery w foncie, klawisz F3 i zakładka Mody. Awaria jednej po łatce gry nie wyłącza pozostałych, a powód trafia do logu. Gdy nie da się podpiąć otwartego dialogu, klawisz F3 dalej przełącza pozostałe napisy.
+- Przy starcie gry mod porównuje teksty gry ze swoimi i wypisuje brakujące do `BepInEx\plugins\SilksongPL\brakujace-teksty.txt`, w tym samym zapisie co `spolszczenie.txt`. Gdy niczego nie brakuje, pliku nie ma.
+
+### Nowe teksty
+- Napisy końcowe (nazwy działów, podziękowania, gratulacje), ekran ukończenia gry oraz ekrany trybu Stalowej Duszy. Wykrył je nowy mechanizm brakujących tekstów: 121 tekstów arkusza napisów końcowych nie było w tłumaczeniu. Nazwiska zostają bez zmian.
+
+### Poprawki tekstów
+Cały plik został przeczytany i porównany z oryginałem. Najważniejsze zmiany, z powodami (pełna historia jest w opisach commitów):
 
 | Było | Jest | Dlaczego |
 |---|---|---|
