@@ -1,5 +1,12 @@
 # Zmiany
 
+## Poprawki tekstów po 2.1.3
+Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania.
+
+| Było | Jest | Dlaczego |
+|---|---|---|
+| „Może wam odpowiadać, jest tam bezpiecznie.” (Hornet do Pchlego Mistrza, 2 miejsca) | „Powinno się wam nadać, jest tam bezpiecznie.” | zdanie bez podmiotu czytało się jak „może wam odpowiedzieć”; w oryginale „That place may well suit your needs for safety” |
+
 ## 2.1.3 (2026-12-27)
 
 Wydanie z nowymi sposobami instalacji. Kod moda bez zmian.
