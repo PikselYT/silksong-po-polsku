@@ -38,6 +38,13 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „To małe ciepło prawie już zapomniałam" | „O tym małym cieple prawie już zapomniałam" | błąd składni |
 | „Na ile byś nie została" | „Na jak długo byś nie została" | błąd składni |
 | „idzie z tobą cała nasza wiara i nasze życzenia" | „towarzyszy ci cała nasza wiara i nasze dobre życzenia" | kalka z „go with you" |
+| „Ale kto to tak rzadko dba o cudzą skorupę?" | „Ale kto to taki rzadki, co dba o cudzą skorupę?" | odwrócony sens: w oryginale „who is this rare carer", czyli rzadki jest ten, kto dba |
+| „Dajcie mi czas na badania, a odkryję, dlaczego" | „Z czasem, dzięki badaniom, odkryję dlaczego" | w oryginale „With time and study", nikt nikogo o czas nie prosi |
+| „I niech cię to zasmuci, ale to moja igła zadała jej koniec" (2 miejsca) | „I muszę ci ze smutkiem powiedzieć, że to moja igła położyła jej kres" | zły tryb („you may sadly know") i kalka „zadać koniec" |
+| „Trudno to wyjaśnić po prostu" (2 miejsca) | „Trudno to prosto wyjaśnić" | szyk |
+| „Dobrze ci poszło, że dotarłeś aż tutaj" | „Dobrze się spisałeś, skoro dotarłeś aż tutaj" | kalka z „you've done well to make it" |
+| „Jakby zła jesteś, Starsza" | „Wyglądasz na niezadowoloną, Starsza" | niezgrabne, oryginał „You seem displeased" |
+| „Niech zabiją, zaciekle i po raz ostatni" (2 miejsca) | „Spraw, by biły, zaciekle i po raz ostatni" | chodzi o bicie serc („Make'em beat"), a „niech zabiją" czytało się jak zabijanie |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
