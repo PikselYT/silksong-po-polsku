@@ -45,6 +45,9 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „Dobrze ci poszło, że dotarłeś aż tutaj" | „Dobrze się spisałeś, skoro dotarłeś aż tutaj" | kalka z „you've done well to make it" |
 | „Jakby zła jesteś, Starsza" | „Wyglądasz na niezadowoloną, Starsza" | niezgrabne, oryginał „You seem displeased" |
 | „Niech zabiją, zaciekle i po raz ostatni" (2 miejsca) | „Spraw, by biły, zaciekle i po raz ostatni" | chodzi o bicie serc („Make'em beat"), a „niech zabiją" czytało się jak zabijanie |
+| „idą z tobą nasze najserdeczniejsze życzenia" (Pchli Mistrz) | „niech ci towarzyszą nasze najserdeczniejsze życzenia" | kalka z „go with you", jak wcześniej u Pavo |
+| „opowiadają o jego uczynkach w samą porę" | „opowiadają, jak rycerz zjawiał się w samą porę" | kalka z „timely deeds" |
+| „Ofiaruj swoją najpobożniejszą osobę" | „Ofiaruj swe najpobożniejsze ja" | „osoba" w tym znaczeniu zgrzyta („your most devout self") |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
