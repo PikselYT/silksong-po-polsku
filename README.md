@@ -7,6 +7,8 @@
   <img alt="Windows" src="https://img.shields.io/badge/system-Windows-0078d4">
 </p>
 
+<p align="center"><a href="https://pikselyt.github.io/silksong-po-polsku/"><b>Strona projektu</b></a>: pokaz przełączania języka i zrzuty z gry.</p>
+
 ## Co dostajesz
 
 * **Całą grę i dodatek Sea of Sorrow po polsku.** Ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, mapa, ekwipunek, menu, osiągnięcia, pieśni postaci i napisy końcowe. Po angielsku zostają tylko nazwiska twórców.
