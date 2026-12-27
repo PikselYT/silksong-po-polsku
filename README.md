@@ -26,8 +26,13 @@ Dla jasności: tłumaczenie przygotowało AI (Claude). Od wersji 2.1.1 cały tek
 |---|---|
 | ![Sherma śpiewa pod kościaną bramą](docs/dialog.jpg) | ![Rozmowa z Córką Kuźni](docs/corka-kuzni.jpg) |
 | ![Spotkanie z karawaną pcheł](docs/pchla-karawana.jpg) | ![Menu główne po polsku z przyciskiem Mody](docs/menu-glowne.jpg) |
+| ![Pierwsze spotkanie ze Szwaczką](docs/szwaczka.jpg) | ![Tytuł krainy Szare Moczary](docs/szare-moczary.jpg) |
 
-Zrzuty pochodzą z początku gry.
+Zrzuty pochodzą z pierwszego aktu gry.
+
+**Klawisz F3** podmienia tekst na ekranie, bez wychodzenia z rozmowy. Ta sama kwestia przed naciśnięciem i po nim:
+
+<p align="center"><img src="docs/f3.jpg" alt="Ta sama kwestia dialogu po polsku i w oryginale, przełączona klawiszem F3" width="660"></p>
 
 ## Co nowego
 
