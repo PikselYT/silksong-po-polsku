@@ -92,6 +92,9 @@ function Find-GameDir {
         Fail "'$GameDir' nie wygląda na folder gry (brakuje $GameName.exe)."
     }
     if (Test-GameDir $Here) { return $Here }
+    # skrypt uruchomiony z BepInEx\plugins\SilksongPL: gra jest trzy foldery wyżej
+    $above = [IO.Path]::GetFullPath((Join-Path $Here '..\..\..'))
+    if (Test-GameDir $above) { return $above }
     foreach ($lib in Get-SteamLibraries) {
         $candidate = Join-Path $lib "steamapps\common\$GameName"
         if (Test-GameDir $candidate) { return $candidate }
@@ -143,10 +146,10 @@ try {
     }
     New-Item -ItemType Directory -Force $dest | Out-Null
     Copy-Item (Join-Path $Here "SilksongPL.dll"), (Join-Path $Here "spolszczenie.txt") $dest -Force
-    # skrypt aktualizacji leży obok moda, żeby był pod ręką także po usunięciu tej paczki
-    foreach ($f in 'Aktualizuj.bat', 'update.ps1') { if (Test-Path (Join-Path $Here $f)) { Copy-Item (Join-Path $Here $f) $dest -Force } }
+    # aktualizacja i odinstalowanie leżą obok moda, żeby były pod ręką także bez tej paczki (instalator .exe jej nie zostawia)
+    foreach ($f in 'Aktualizuj.bat', 'update.ps1', 'Odinstaluj.bat', 'uninstall.ps1') { if (Test-Path (Join-Path $Here $f)) { Copy-Item (Join-Path $Here $f) $dest -Force } }
 } catch [System.UnauthorizedAccessException] {
-    Fail "Windows nie pozwala zapisywać w folderze gry. Kliknij Zainstaluj.bat prawym przyciskiem i wybierz 'Uruchom jako administrator'."
+    Fail "Windows nie pozwala zapisywać w folderze gry. Kliknij instalator prawym przyciskiem i wybierz 'Uruchom jako administrator'."
 }
 
 Write-Host ""

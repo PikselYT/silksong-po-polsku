@@ -1,4 +1,5 @@
-﻿# Buduje plugin i pakuje do release\ dwie paczki oraz SHA256SUMS.txt:
+﻿# Buduje plugin i pakuje do release\ instalator, dwie paczki oraz SHA256SUMS.txt:
+#   SilksongPL-setup-<wersja>.exe         instalator w jednym pliku (ta sama zawartość co paczka niżej)
 #   SilksongPL-<wersja>.zip               instalator, BepInEx i spolszczenie
 #   SilksongPL-<wersja>-sam-plugin.zip    samo spolszczenie, do rozpakowania w folderze gry
 # Potrzebne: .NET SDK i gra z zainstalowanym BepInEx 5. Uruchom: powershell -File build.ps1 -GameDir "D:\Gry\Hollow Knight Silksong"
@@ -60,9 +61,17 @@ New-Zip $easy "$easy.zip"
 $light = Join-Path $release "SilksongPL-$version-sam-plugin"
 $pluginDir = Join-Path $light "BepInEx\plugins\SilksongPL"
 New-Item -ItemType Directory -Force $pluginDir | Out-Null
-Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1" $pluginDir
+Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1", "$root\installer\Odinstaluj.bat", "$root\installer\uninstall.ps1" $pluginDir
 New-Zip $light "$light.zip"
 
-$lines = foreach ($f in "$easy.zip", "$light.zip") { "{0} *{1}" -f (Get-Sha256 $f), (Split-Path -Leaf $f) }
+# Instalator w jednym pliku: paczka z instalatorem wbudowana w mały program, który ją rozpakowuje i uruchamia install.ps1.
+$setup = Join-Path $release "SilksongPL-setup-$version.exe"
+$info = Join-Path $root "build\SetupInfo.cs"
+[System.IO.File]::WriteAllText($info, "[assembly: System.Reflection.AssemblyTitle(`"Silksong po polsku - instalator`")]`n[assembly: System.Reflection.AssemblyProduct(`"Silksong po polsku`")]`n[assembly: System.Reflection.AssemblyVersion(`"$version.0`")]`n[assembly: System.Reflection.AssemblyFileVersion(`"$version.0`")]`n")
+$csc = Join-Path $env:WINDIR "Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+& $csc /nologo /target:exe /optimize+ /platform:anycpu "/out:$setup" "/resource:$easy.zip,paczka.zip" /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll "$root\installer-exe\Setup.cs" $info
+if ($LASTEXITCODE -ne 0) { throw "kompilacja instalatora .exe nie powiodła się" }
+
+$lines = foreach ($f in $setup, "$easy.zip", "$light.zip") { "{0} *{1}" -f (Get-Sha256 $f), (Split-Path -Leaf $f) }
 [System.IO.File]::WriteAllText((Join-Path $release "SHA256SUMS.txt"), ($lines -join "`n") + "`n")
 $lines

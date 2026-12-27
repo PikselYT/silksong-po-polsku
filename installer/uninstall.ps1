@@ -1,13 +1,14 @@
 ﻿# Odinstalowuje spolszczenie. Zamiast tego pliku uruchom Odinstaluj.bat.
 param(
     [string]$GameDir = "",
+    [string]$From = "",     # folder, z którego uruchomiono Odinstaluj.bat (sam skrypt działa z kopii w folderze tymczasowym)
     [switch]$NoPause,
     [switch]$RemoveBepInEx   # usuwa BepInEx bez pytania (tylko jeśli wgrał go ten instalator i nie ma innych modów)
 )
 
 $ErrorActionPreference = "Stop"
 $GameName = "Hollow Knight Silksong"
-$Here = Split-Path -Parent $MyInvocation.MyCommand.Path
+$Here = if ($From) { [IO.Path]::GetFullPath($From) } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
 
 function Done([int]$code) {
     if (-not $NoPause) { Read-Host "Naciśnij Enter, żeby zamknąć" | Out-Null }
@@ -61,6 +62,9 @@ function Find-GameDir {
         Fail "'$GameDir' nie wygląda na folder gry (brakuje $GameName.exe)."
     }
     if (Test-GameDir $Here) { return $Here }
+    # skrypt uruchomiony z BepInEx\plugins\SilksongPL: gra jest trzy foldery wyżej
+    $above = [IO.Path]::GetFullPath((Join-Path $Here '..\..\..'))
+    if (Test-GameDir $above) { return $above }
     foreach ($lib in Get-SteamLibraries) {
         $candidate = Join-Path $lib "steamapps\common\$GameName"
         if (Test-GameDir $candidate) { return $candidate }
@@ -88,6 +92,8 @@ Write-Host "=== Usuwanie spolszczenia Silksonga ===" -ForegroundColor Cyan
 Write-Host "Folder gry: $game"
 
 $bepInEx = Join-Path $game "BepInEx"
+# skrypt może leżeć w folderze, który zaraz usunie, a Windows nie usuwa folderu bieżącego
+Set-Location $env:TEMP
 foreach ($p in (Join-Path $bepInEx "plugins\SilksongPL"), (Join-Path $bepInEx "config\pikselyt.silksong.pl.cfg")) {
     if (Test-Path $p) { Remove-Item $p -Recurse -Force }
 }
