@@ -12,7 +12,7 @@ BAY_ASSAULT_OUTRO_1|A więc złodziejka wciąż żyje! Żeby morza postanowiły 
 BAY_ASSAULT_OUTRO_2|<page>Ha! Masz się więc za bohaterkę, lądołazko? Za wybawicielkę tych przemoczonych mieszczuchów?<page>Wiedz, że twój trud jest na nic! Ta marna mieścina nie ma skarbu, po który warto by sięgnąć, ani śladu pradawnej mocy, za którą dziś gonimy.<page>Wzywa nas ostatnia zdobycz i ruszamy po nią! Po siłę, która wstrząśnie dnem tych mórz i wybawi nas od smutku!
 BAY_BLUEISLAND|Gamorga
 BAY_BLUEISLAND_MAIN|Gamorga
-BAY_BLUEISLAND_SUPER|Przeklęta burzami
+BAY_BLUEISLAND_SUPER|{Przeklęta burzami=Storm Cursed}
 BAY_BLUE_ANGEL_MAIN|Plasmidia
 BAY_BLUE_WHALE_BC_MAIN|Plasmalax
 BAY_BLUE_WHALE_BC_SUB|Autor: John Weaver
@@ -36,7 +36,7 @@ BAY_CHAPEL_SEAFARER_01|...Bezkresna obietnica...
 BAY_CHAPEL_SEAFARER_02|...Głęboka solanka...
 BAY_CHAPEL_SEAFARER_03|...Tajemnice i zgroza...
 BAY_CHAPEL_SEAFARER_04|...Wolność... Zachwyt...
-BAY_CHAPEL_SUPER|Kaplica
+BAY_CHAPEL_SUPER|{Kaplica=Chapel of the}
 BAY_CLAM|{Kłapiąca Zatoczka=Clambite Cove}
 BAY_CLAM_MAIN|{Kłapiąca Zatoczka=Clambite Cove}
 BAY_CREATURE_01|Czekaj i uderz...
@@ -139,7 +139,7 @@ BAY_PIRATE_BOSS_KELP_02|...Zgubiona...
 BAY_PIRATE_BOSS_KELP_03|...Wzburzone...
 BAY_PIRATE_BOSS_KELP_04|...Morza...
 BAY_PIRATE_BOSS_MAIN|{Błękitnokrwisty=Blueblood}
-BAY_PIRATE_BOSS_SUPER|Kapitan
+BAY_PIRATE_BOSS_SUPER|{Kapitan=Captain}
 BAY_PIRATE_GENERIC_01|Nad falą i pod nią, tu morze nasz dom...
 BAY_PIRATE_GENERIC_02|Przez burzę i szkwał nas niesie, i grom!
 BAY_PIRATE_GENERIC_03|Zbudzimy, złupimy, spalimy, co stoi!
@@ -156,7 +156,7 @@ BAY_REEF|{Ostra Rafa=Sharpshoal Reef}
 BAY_REEF_MAIN|{Rafa=Reef}
 BAY_REEF_SUPER|{Ostra=Sharpshoal}
 BAY_SHIP_MAIN|Dauntilus
-BAY_SHIP_SUPER|Okręt
+BAY_SHIP_SUPER|{Okręt=The}
 BAY_SHOPKEEPER_01|Do mnie, do mnie! Skorupinki!
 BAY_SHOPKEEPER_02|Skarb jest mój! Cap, cap!
 BAY_SHOPKEEPER_03|Wstrętne haki! Ostre, ostre!
@@ -2851,7 +2851,7 @@ ABYSS|{Otchłań=The Abyss}
 AQUEDUCT|{Zgniłe Kanały=Putrified Ducts}
 ARBORIUM|Memorium
 ASPID|{Wielka Rozpadlina=Great Chasm}
-BATHHOUSE|Łaźnia<br>{Cytadeli=Citadel}
+BATHHOUSE|{Łaźnia<br>Cytadeli=Citadel<br>Spa}
 BELLHOME|{Dzwonny Dom=Bellhome}
 BELLSHRINE|{Dzwonna Kaplica=Bellshrine}
 BELLTOWN|{Dzwonny Gród=Bellhart}
@@ -2867,7 +2867,7 @@ CITADEL_STAGE|{Scena=The Stage}
 CITADEL_STATION|{Wielki Dzwonny Szlak=Grand Bellway}
 CITY_OF_SONG|{Cytadela=The Citadel}
 CLOVER|Verdania
-COG_CORE|Zębaty <br>Rdzeń
+COG_CORE|{Zębaty <br>Rdzeń=Cogwork <br>Core}
 COG_CORE_SHORT|{Rdzeń Trybików=Cog Core}
 CRADLE|{Kołyska=The Cradle}
 CRAWLSPACE|{Czerwie Korytarze=Wormways}
@@ -2886,7 +2886,7 @@ HALFWAY_HOUSE|{Gospoda w Pół Drogi=Halfway Home}
 HANG|{Wysokie Sale=High Halls}
 HIGH_HALLS|{Chóralne Komnaty=Choral Chambers}
 HOT_SPRING|{Gorące Źródło=Hot Spring}
-HUNTERS_NEST|Marchia Łowców
+HUNTERS_NEST|{Marchia Łowców=Hunter’s March}
 ICECORE|{Jasna Żyła=Brightvein}
 JUDGE_STEPS|{Smagane Stopnie=Blasted Steps}
 LIBRARY|{Szepczące Archiwa=Whispering Vaults}
@@ -4820,8 +4820,8 @@ ZAZA_LONE_02|Łowczyni w czerwieni...
 ZAZA_LONE_03|Szybko za mną!
 ZAZA_LONE_04|Przyjaciółko pajęczyco...
 # Titles
-ABANDONED_TOWN_MAIN|Miasto
-ABANDONED_TOWN_SUPER|Bezimienne
+ABANDONED_TOWN_MAIN|{Miasto=Town}
+ABANDONED_TOWN_SUPER|{Bezimienne=Nameless}
 ABYSS_MAIN|{Otchłań=Abyss}
 ABYSS_MASS_MAIN|{Zbawiciel=Saviour}
 ABYSS_MASS_SUPER|{Wezwany=Summoned}
@@ -4862,7 +4862,7 @@ BONEBOTTOM_MAIN|{Kościany Dół=Bone Bottom}
 BONEFOREST_MAIN|{Szpik=Marrow}
 BONEFOREST_SUPER| 
 BONETOWN_FUNERAL_LEADER_MAIN|{Pielgrzym=Pilgrim}
-BONETOWN_FUNERAL_LEADER_SUPER|{Uroczysty=Solemn}
+BONETOWN_FUNERAL_LEADER_SUPER|{Poważny=Solemn}
 BROODMOTHER_MAIN|{Matka Lęgu=Broodmother}
 BROODMOTHER_TINY_MAIN|{Lęgówka=Broodling}
 CARETAKER_MAIN|{Opiekun=Caretaker}
@@ -4964,7 +4964,7 @@ FLEA_BOUNCE_SUPER|{Pchle=Flea}
 FLEA_DODGE_MAIN|{Uniki=Dodge}
 FLEA_DODGE_SUPER|{Pchle=Flea}
 FLEA_GAMES_MAIN|{Festiwal=Festival}
-FLEA_GAMES_SUB|Pcheł
+FLEA_GAMES_SUB|{Pcheł=Of the Flea}
 FLEA_JUGGLE_MAIN|{Żonglerka=Juggle}
 FLEA_JUGGLE_SUPER|{Pchla=Flea}
 FLEA_LECH_MAIN|Kratt
@@ -5003,7 +5003,7 @@ HH_PATRON_LEFT_SUPER|{Sędziwy=Aged}
 HH_PATRON_RIGHT_MAIN|{Pielgrzym=Pilgrim}
 HH_PATRON_RIGHT_SUPER|{Wyczerpany=Exhausted}
 HUNTERS_MARCH_MAIN|{Łowców=March}
-HUNTERS_MARCH_SUPER|Marchia
+HUNTERS_MARCH_SUPER|{Marchia=Hunter’s}
 HUNTER_FAN_MAIN|Nuu
 HUNTER_QUEEN_BC_MAIN|Karmelita
 HUNTER_QUEEN_BC_SUB|Autor: Juan Camus
@@ -5012,7 +5012,7 @@ HUNTER_QUEEN_MAIN|Karmelita
 HUNTER_QUEEN_SUPER|{Pieśniarka Skarrów=Skarrsinger}
 HUNTER_TRAPPER_MAIN|Gurr
 HUNTER_TRAPPER_SUB|{Wyrzutek=The Outcast}
-HUNTRESS_MAIN|Łowczyni
+HUNTRESS_MAIN|{Łowczyni=Huntress}
 HUNTRESS_RUNT_MAIN|{Mikrus=Runt}
 ICECORE_MAIN|{Jasna Żyła=Brightvein}
 JUDGE_GATE_PILGRIM_MAIN|{Pielgrzym=Pilgrim}
@@ -5072,14 +5072,14 @@ SHELLGRAVE_MAIN|{Skorupi Grób=Shellgrave}
 SHELLWOOD_MAIN|{Skorupi Bór=Shellwood}
 SHELLWOOD_WITCH_MAIN|{Szarokorzeń=Greyroot}
 SHERMA_MAIN|Sherma
-SHERMA_PILGRIM_MAIN|{Pielgrzym=Pilgrim}
-SHERMA_PILGRIM_SUPER|{Znużony=Weary}
+SHERMA_PILGRIM_MAIN|{Pątniczka=Pilgrim}
+SHERMA_PILGRIM_SUPER|{Znużona=Weary}
 SILK_MAIN|{Jedwab=Silk}
 SILK_SUPER|{Wielka Matka=Grand Mother}
 SKULL_KING_MAIN|{Czaszkowy Tyran=Skull Tyrant}
 SLAB_MAIN|{Kamienna Płyta=Slab}
 SLAB_PRISONER_MAIN|{Pokutnik=Penitent}
-SLAB_PRISONER_SUPER|{Dawny=Old}
+SLAB_PRISONER_SUPER|{Stary=Old}
 SLAB_SUPER| 
 SNAIL_SHAMANS_MAIN|{Szamani=Shamans}
 SNAIL_SHAMANS_SUPER|{Ślimaczy=Snail}
