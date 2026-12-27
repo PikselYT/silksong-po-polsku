@@ -54,6 +54,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | dodatek: „Mistrzu pcheł" (2 miejsca) | „Pchli Mistrzu" | niespójność z podstawką („Fleamaster") |
 | dodatek: Nuu mówi „duża panienko" | „panno dorosła" | niespójność z podstawką („miss grown-up") |
 | dodatek: „Zango" nieodmieniane (3 miejsca) | „Zanga", „z Zangiem" | w podstawce imię jest odmieniane |
+| dodatek: badacz Plazmium mówi „Asystencie… Wróciłeś nareszcie, przyjacielu?" (4 formy męskie) | „Asystentko… Wróciłaś nareszcie, przyjaciółko?" | niespójność z podstawką; z kontekstu wynika, że mówi do Hornet, a nie do dawnego asystenta |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
