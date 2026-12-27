@@ -64,6 +64,9 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | osiągnięcia: „Jedwabne Umiejętności", „życzenie Zwiastuna", „Potrójna Pieśń" | „Umiejętności Jedwabiu", „życzenie Herolda", „Potrójna Melodia" | te same rzeczy nazywały się w osiągnięciach inaczej niż w grze |
 | pieśni: „Ta pajęczasta pajęczyna", „Uciekajcie, wstrętne zwierzę!" | „Ta pajęcza pajęczyca", „Zmykaj stąd, ty wstrętne zwierzę!" | „spiderling" to pajęczyca, nie sieć; liczba mnoga nie zgadzała się z rzeczownikiem |
 | „tkane po mistrzowsku, ale już z widocznym wiekiem" | „…ale widać już po nim wiek" | kalka z „showing signs of age" |
+| pieśni bez rymu albo z rymem wymuszonym: Pan Grzyb, Nuu, Szpilmistrzyni, Szwaczka, handlarze pyłu, przewoźniczka z zatoki | zrymowane tak jak w oryginale (np. „pogadać wypada / rdza zjada / w pył się rozpada / radę da") | oryginał rymuje, u nas był przekład dosłowny |
+| piosenki Shermy: „Druha mojego strzeż, blasku słoń-ca!", „Pływać mi pozwoliła", „radę jutru" | „Mą przyjaciółkę, proszę, zacho-owaj!", „Do pływania zaprasza nas", „troski porzucić" | Sherma nazywał Hornet „druhem"; wypełniacze dla rymu, których nie ma w oryginale |
+| zagadka Pana Grzyba: „ten grzyb świadkiem przeszłości" | „By wiek mógł przeminąć w tego grzyba obecności" | grzyb ma być świadkiem przemijania wieku, nie przeszłości; wskazówki do miejsc bez zmian |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
