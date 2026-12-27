@@ -9,7 +9,7 @@
 
 ## Co dostajesz
 
-* **Całą grę i dodatek Sea of Sorrow po polsku.** Ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, mapa, ekwipunek, menu i osiągnięcia. W napisach końcowych po angielsku zostają tylko nazwiska.
+* **Całą grę i dodatek Sea of Sorrow po polsku.** Ponad 6200 tekstów: dialogi, notatki, zadania, dziennik, mapa, ekwipunek, menu, osiągnięcia, pieśni postaci i napisy końcowe. Po angielsku zostają tylko nazwiska twórców.
 * **Klawisz F3: polski i oryginał na zmianę.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
 * **Nazwy własne po polsku albo oryginalne.** Wolisz Shellwood od Skorupiego Boru? Jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
 * **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
@@ -18,7 +18,7 @@
 * **Odporność na aktualizacje gry.** Mod nie podmienia plików gry, więc po łatce gra dalej się uruchamia. Jego części (tłumaczenie, klawisz F3, zakładka Mody) startują osobno: gdy łatka zepsuje jedną, pozostałe działają. Nowe teksty z łatki zostają po angielsku, a mod wypisuje je do pliku `brakujace-teksty.txt`.
 * **Nietknięte pliki gry i zapisy.** Mod działa obok gry i odinstalowuje się jednym skryptem.
 
-Dla jasności: tłumaczenie przygotowało AI (Claude), a poprawki nanosimy na bieżąco. Działa na Windowsie. Jeśli wolisz tłumaczenie pisane przez ludzi, zajrzyj do sekcji [Inne polskie spolszczenia](#inne-polskie-spolszczenia).
+Dla jasności: tłumaczenie przygotowało AI (Claude). Od wersji 2.1.1 cały tekst jest przeczytany i porównany z oryginałem, a poprawki z grania nanosimy na bieżąco. Działa na Windowsie. Jeśli wolisz tłumaczenie pisane przez ludzi, zajrzyj do sekcji [Inne polskie spolszczenia](#inne-polskie-spolszczenia).
 
 <p align="center"><img src="docs/mszysta-grota.jpg" alt="Pierwsza lokacja w grze z polskim tytułem Mszysta Grota" width="760"></p>
 
@@ -28,6 +28,14 @@ Dla jasności: tłumaczenie przygotowało AI (Claude), a poprawki nanosimy na bi
 | ![Spotkanie z karawaną pcheł](docs/pchla-karawana.jpg) | ![Menu główne po polsku z przyciskiem Mody](docs/menu-glowne.jpg) |
 
 Zrzuty pochodzą z początku gry.
+
+## Co nowego
+
+* **2.1.2:** przegląd nazw. Moczary zamiast wrzosowisk (mapa i postacie nazywały tę samą krainę różnie), boss Skrzydło Moczarów, kapliczka dla „shrine” i kaplica dla „chapel”, poprawione tytuły postaci.
+* **2.1.1:** odporność na aktualizacje gry i plik `brakujace-teksty.txt`, napisy końcowe i ekrany Stalowej Duszy po polsku, kilkadziesiąt poprawek po przeczytaniu całego tłumaczenia, rymy w pieśniach tam, gdzie rymuje oryginał.
+* **2.1.0:** klawisz F3, `Aktualizuj.bat`, poprawki po porównaniu z ręcznym spolszczeniem.
+
+Każda poprawka tekstu jest opisana w [CHANGELOG](CHANGELOG.md) jako „było, jest, dlaczego”.
 
 ## Instalacja
 
@@ -87,7 +95,7 @@ Zmiana w zakładce działa od następnego wyświetlonego tekstu, bez restartu gr
 
 ## Znalazłeś błąd w tłumaczeniu?
 
-Tłumaczenie przygotowało AI (Claude) na podstawie wszystkich tekstów gry. Podstawki nikt jeszcze nie przeszedł po polsku od początku do końca, więc na pewno trafią się pomyłki.
+Tłumaczenie przygotowało AI (Claude) na podstawie wszystkich tekstów gry. Cały plik został potem przeczytany i porównany z oryginałem, a miejsca podejrzane sprawdzone w kontekście sceny. Gry nikt jeszcze nie przeszedł po polsku od początku do końca, więc zdania, które dobrze wyglądają na papierze, a zgrzytają na ekranie, na pewno się trafią.
 Zgłoś je w [Issues](https://github.com/PikselYT/silksong-po-polsku/issues), najlepiej ze zrzutem ekranu.
 
 Jeśli po aktualizacji gry widzisz angielskie zdania, to nowe teksty, których mod jeszcze nie zna. Ich lista jest w `BepInEx\plugins\SilksongPL\brakujace-teksty.txt` (plik powstaje tylko wtedy, gdy czegoś brakuje). Możesz dołączyć go do zgłoszenia.
@@ -106,7 +114,7 @@ Nie jesteśmy jedyni i dobrze, im więcej Silksonga po polsku, tym lepiej.
 
 **[Spolszczenie zespołu NO DEER ALLOWED](https://hydall.github.io/Silksong-PL/)** to ręczne tłumaczenie podstawowej gry, robione i ogrywane przez ludzi. Działa na Windowsie, Linuksie i macOS, a polski pojawia się w nim jako zwykły język w opcjach gry. Ma świetne, pomysłowe nazwy własne i bardzo naturalną polszczyznę. Jeśli chcesz przejść podstawkę w tłumaczeniu pisanym przez ludzi, zacznij od niego.
 
-Porównaliśmy oba tłumaczenia tekst po tekście (stan na grudzień 2026, ich wersja 1.3.1) i sporo się z tego nauczyliśmy. Po tej lekturze poprawiliśmy u siebie między innymi angielskie wykrzykniki, „muszle” w miejscach, gdzie chodziło o skorupy robaków, oraz zbyt dosłowne nazwy krain. Nazwy i teksty są nasze, nie kopiowaliśmy cudzych, ale inspirację uczciwie odnotowujemy.
+Porównaliśmy oba tłumaczenia tekst po tekście (stan na grudzień 2026, ich wersja 1.3.1) i sporo się z tego nauczyliśmy. Po tej lekturze poprawiliśmy u siebie między innymi angielskie wykrzykniki, „muszle” w miejscach, gdzie chodziło o skorupy robaków, oraz zbyt dosłowne nazwy krain. Potem przeczytaliśmy całe własne tłumaczenie od początku do końca. Nazwy i teksty są nasze, nie kopiowaliśmy cudzych, ale inspirację uczciwie odnotowujemy.
 
 Czym się różnimy: nasze spolszczenie obejmuje też dodatek Sea of Sorrow, nie podmienia plików gry i pozwala jednym przełącznikiem wrócić do oryginalnych nazw własnych.
 
@@ -115,9 +123,10 @@ Znasz inne polskie spolszczenie Silksonga albo Hollow Knighta? Daj znać w [Issu
 ## Kiedy coś nie działa
 
 * **Teksty są po angielsku**: sprawdź język gry i opcję *Spolszczenie* w zakładce *Mody*.
-* **Nie ma przycisku Mody**: samo wypakowanie paczki nie wystarczy, uruchom `Zainstaluj.bat`. Jeśli nie pomoże, zgłoś błąd i dołącz `BepInEx\LogOutput.log` z folderu gry.
+* **Nie ma przycisku Mody**: samo wypakowanie paczki nie wystarczy, uruchom `Zainstaluj.bat`. Jeśli nie pomoże, zgłoś błąd i dołącz dwa logi: `BepInEx\LogOutput.log` z folderu gry oraz `Player.log` z `%USERPROFILE%\AppData\LocalLow\Team Cherry\Hollow Knight Silksong`. Wpisy moda zaczynają się od `[SilksongPL]`.
 * **Antywirus ostrzega przed `winhttp.dll`**: to część BepInEx, przez którą wczytują się mody. Sumę kontrolną oficjalnego archiwum znajdziesz w [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-* **Przestało działać po aktualizacji gry**: sprawdź, czy jest nowsza wersja moda.
+* **Po aktualizacji gry część tekstów jest po angielsku**: to nowe teksty z łatki. Uruchom `Aktualizuj.bat`, a jeśli nic nie zmieni, zgłoś to i dołącz `brakujace-teksty.txt` z folderu `BepInEx\plugins\SilksongPL`.
+* **Po aktualizacji gry przestała działać jedna funkcja** (na przykład F3 albo zakładka Mody): pozostałe powinny działać dalej. Powód jest w `Player.log` we wpisie `[SilksongPL] część … nie działa z tą wersją gry`. Zgłoś błąd z tym logiem.
 
 Sprawdzone na wersji GOG 1.1.33502 z BepInEx 5.4.23.6 na Windows 11. Na Steamie jeszcze nie testowałem.
 
