@@ -26,7 +26,7 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „cierpimy i tak nas osądzają" | „cierpimy i po tym się nas sądzi" | „i tak" czytało się jako „mimo wszystko" |
 | „zostaniesz mocno w miejscu" | „ustoisz pewnie w miejscu" | kalka z „remain firmly in place" |
 | „przez skalę twojej walki", „dąż do spokojniejszych zakończeń" | „przez to, jak wielką walkę rozpętałaś", „postaraj się o spokojniejszy finał" | sztywne kalki |
-| „Bliżej, niż sama śmiałabym się dokopać" (2 miejsca) | „Głębiej, niż sama śmiałabym kopać" | dokopuje się głębiej, nie bliżej |
+| „Bliżej, niż sama śmiałabym się dokopać" (2 miejsca) | „Bliżej sedna, niż sama śmiałabym się dokopać" | zdanie urywało się bez dopełnienia; oryginał ma „closer", więc „bliżej" zostaje |
 | „może się wydawać sama radość i urok" | „samą radością i urokiem" | błąd przypadka |
 | „Chyba, ale to chyba nie sądzisz" | „Chyba, och, chyba nie sądzisz" | pomieszane zdanie („Surely, oh surely") |
 | pasożyt „trochę się rozwiązał" | „trochę się rozluźnił" | kalka z „unbound" |
