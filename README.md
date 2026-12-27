@@ -44,6 +44,16 @@ Każda poprawka tekstu jest opisana w [CHANGELOG](CHANGELOG.md) jako „było, j
 
 ## Instalacja
 
+**[Pobierz najnowszą wersję](https://github.com/PikselYT/silksong-po-polsku/releases/latest)** · Windows · sprawdzone na Silksong 1.1.33502 (Sea of Sorrow) w wersji GOG · na Steamie powinno działać tak samo, ale nie było jeszcze testowane
+
+W skrócie:
+
+1. **Pobierz i wypakuj** `SilksongPL-<wersja>.zip`.
+2. **Uruchom `Zainstaluj.bat`**, sam znajdzie grę.
+3. **Ustaw w grze język angielski.** Gotowe, gra jest po polsku.
+
+### Krok po kroku
+
 **Samo wypakowanie paczki nie wystarczy**, po nim trzeba jeszcze uruchomić instalator. Całość trwa około minuty.
 
 1. **Pobierz** `SilksongPL-<wersja>.zip` z [najnowszego wydania](https://github.com/PikselYT/silksong-po-polsku/releases/latest) (sekcja *Assets* na dole strony).
