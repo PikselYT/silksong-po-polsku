@@ -22,6 +22,22 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | „robaki podróżowały nimi" | „robaki nimi jeździły" | sztywna kalka |
 | „Daj gulasz!" | „Damy gulasz!" | druid daje, a nie prosi („Grant the stew!") |
 | cudzysłowy “…” (37 miejsc) | „…” | polska typografia |
+| „nieczystości depczą nam po piętach" | „nieczyste siły depczą nam po piętach" | „nieczystości" to po polsku ścieki, a chodzi o „impurities" w sensie religijnym |
+| „cierpimy i tak nas osądzają" | „cierpimy i po tym się nas sądzi" | „i tak" czytało się jako „mimo wszystko" |
+| „zostaniesz mocno w miejscu" | „ustoisz pewnie w miejscu" | kalka z „remain firmly in place" |
+| „przez skalę twojej walki", „dąż do spokojniejszych zakończeń" | „przez to, jak wielką walkę rozpętałaś", „postaraj się o spokojniejszy finał" | sztywne kalki |
+| „Bliżej, niż sama śmiałabym się dokopać" (2 miejsca) | „Głębiej, niż sama śmiałabym kopać" | dokopuje się głębiej, nie bliżej |
+| „może się wydawać sama radość i urok" | „samą radością i urokiem" | błąd przypadka |
+| „Chyba, ale to chyba nie sądzisz" | „Chyba, och, chyba nie sądzisz" | pomieszane zdanie („Surely, oh surely") |
+| pasożyt „trochę się rozwiązał" | „trochę się rozluźnił" | kalka z „unbound" |
+| „strachliwą gonitwą" | „pełną strachu gonitwą" | strachliwy bywa ktoś, nie gonitwa |
+| „Biedactwo był tak roztrzęsiony" | „Biedak był tak roztrzęsiony" | niezgodny rodzaj |
+| „Jakimże cudem jesteś, że wciąż..." | „Cóż z ciebie za cud, że wciąż..." | czytało się jako „jakim cudem", a chodzi o „what a marvel you are" |
+| „twoje szpony wodzą te przeklęte nici" | „kierują tymi przeklętymi nićmi" | zły czasownik |
+| „Tylko ja jeden, jaki żyje, umiem" | „Tylko ja jeden z żyjących umiem" | niezgrabna składnia |
+| „To małe ciepło prawie już zapomniałam" | „O tym małym cieple prawie już zapomniałam" | błąd składni |
+| „Na ile byś nie została" | „Na jak długo byś nie została" | błąd składni |
+| „idzie z tobą cała nasza wiara i nasze życzenia" | „towarzyszy ci cała nasza wiara i nasze dobre życzenia" | kalka z „go with you" |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
