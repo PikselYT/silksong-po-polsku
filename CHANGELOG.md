@@ -1,7 +1,8 @@
 # Zmiany
 
-## Poprawki tekstów po 2.1.1
-Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania.
+## 2.1.2 (2026-12-27)
+
+Wydanie z samymi poprawkami tekstów, po przeglądzie nazw (tytuły postaci i nazwy na mapie). Kod moda bez zmian.
 
 | Było | Jest | Dlaczego |
 |---|---|---|
