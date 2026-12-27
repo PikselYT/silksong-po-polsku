@@ -780,7 +780,7 @@ ALL_MASKS_DESC|Zdobądź wszystkie {Odłamki Maski=Mask Shards}
 ALL_MASKS_NAME|{Zamaskowana=Masked}
 ALL_SILK_HEARTS_DESC|Zdobądź wszystkie Jedwabne Serca
 ALL_SILK_HEARTS_NAME|{Zregenerowana=Regenerated}
-ALL_SILK_SKILLS_DESC|Zwiąż wszystkie Jedwabne Umiejętności
+ALL_SILK_SKILLS_DESC|Zwiąż wszystkie Umiejętności {Jedwabiu=Silk}
 ALL_SILK_SKILLS_NAME|{Utkana=Woven}
 ALL_SILK_SPOOLS_DESC|Zdobądź wszystkie Fragmenty Szpuli
 ALL_SILK_SPOOLS_NAME|{Przedłużona=Extended}
@@ -792,7 +792,7 @@ BELLWAYS_FULL_DESC|Otwórz wszystkie {Dzwonne Szlaki=Bellways} Pharloom
 BELLWAYS_FULL_NAME|{Połączona=Connected}
 BELLWAY_MELODY_DESC|Naucz się {Zewu Bestyjki=Beastling Call}
 BELLWAY_MELODY_NAME|{Zżyte=Bonded}
-CITADEL_SONG_DESC|Naucz się Potrójnej Pieśni {Cytadeli=Citadel}
+CITADEL_SONG_DESC|Naucz się Potrójnej Melodii {Cytadeli=Citadel}
 CITADEL_SONG_NAME|{Harmonijna=Harmonious}
 COMPLETION_DESC|Ukończ grę, osiągając 100% postępu
 COMPLETION_NAME|Ukończenie
@@ -842,7 +842,7 @@ FIRST_CREST_DESC|Zdobądź swój pierwszy herb
 FIRST_CREST_NAME|{Zdobyty=Claimed}
 FIRST_MASK_DESC|Zdobądź 4 {Odłamki Maski=Mask Shards}
 FIRST_MASK_NAME|{Chroniona=Protected}
-FIRST_SILK_SKILL_DESC|Zwiąż swoją pierwszą Jedwabną Umiejętność
+FIRST_SILK_SKILL_DESC|Zwiąż swoją pierwszą Umiejętność {Jedwabiu=Silk}
 FIRST_SILK_SKILL_NAME|{Związana=Bound}
 FIRST_SILK_SPOOL_DESC|Zdobądź 2 Fragmenty Szpuli
 FIRST_SILK_SPOOL_NAME|{Odnowiona=Restored}
@@ -860,7 +860,7 @@ GOURMAND_WISH_DESC|Nasyć Wielkiego Smakosza
 GOURMAND_WISH_NAME|{Żarłok=Glutton}
 HEART_OF_PHARLOOM_DESC|Zdobądź wszystkie pozostałe trofea
 HEART_OF_PHARLOOM_NAME|{Serce Pharloom=Pharloom’s Heart}
-HERALD_WISH_DESC|Spełnij życzenie Zwiastuna i ukończ grę
+HERALD_WISH_DESC|Spełnij życzenie Herolda i ukończ grę
 HERALD_WISH_NAME|{Przemijanie Epoki=Passing of the Age}
 HIDDEN_ACHIEVEMENT|To osiągnięcie jest ukryte
 HIDDEN_ACHIEVEMENT_ALT|Ten wyczyn jest ukryty
@@ -1819,7 +1819,7 @@ ABYSS_MAP_GET_MSG|Mapa {Otchłani=Abyss}
 AQUEDUCT_MAP|Stara mapa {Zgniłych Kanałów=Putrified Ducts}.
 AQUEDUCT_MAP_GET_MSG|Mapa {Zgniłych Kanałów=Putrified Ducts}
 ARBORIUM_MAP_GET_MSG|Mapa Memorium
-ARBORIUM_ORDERS|Izolacja zawodzi. Pamięć utracona. Wyciąć zewnętrzne. Utrzymać wewnętrzne.<br>Zastój {Skorupiego Boru=Shellwood} utrzymany - Pamiętać.<br>Zastój Szpikowych Krain krytyczny - Pamiętać.<br>Środowisko Verdanii przekroczone - Skazane na zapomnienie.
+ARBORIUM_ORDERS|Izolacja zawodzi. Pamięć utracona. Odciąć zewnętrzne. Utrzymać wewnętrzne.<br>Stazis {Skorupiego Boru=Shellwood} utrzymany - Pamiętać.<br>Stazis krain Szpiku krytyczny - Pamiętać.<br>Środowisko Verdanii przekroczone - Skazane na zapomnienie.
 ARBORIUM_PLAQUE|Tu powstało, za świętą zgodą Dyrygentów,<br>Memorium Pharloom.<br><br>Co Pamiętane, Nigdy Nie Ginie.
 BANK_DOOR_INSPECT|Ozdobne drzwi zamknięte na prosty zamek.
 BELLTOWN_HOUSE_LOCKED|Zamknięty dzwonny dom.
@@ -1953,7 +1953,7 @@ DESC_CLOVERSTAG|Spokojny mieszkaniec Verdanii. Jego skóra wiernie naśladuje ta
 DESC_CLOVERSTAG_WHITE|Legendarny pierwszy {Koniczynowy Jeleń=Cloverstag} z dzikich ostępów Verdanii. Rozkazuje trawom i liściom, by wspierały jego atak. 
 DESC_CLOVER_DANCER|Dwoje książąt dawnej Verdanii. Poddani kochali ich za wdzięk i za balet śmierci, którym witali obcych.
 DESC_CONDUCTOR_BOSS|Udręczona wola niezliczonych pustych skorup, która objawiła się w dole pełnym jedwabnych mętów.
-DESC_CORAL_BIG_JELLYFISH|Duże, galaretowate, unosi się w wodzie. Przegania zagrożenie, miotając swoim cielskiem.
+DESC_CORAL_BIG_JELLYFISH|Duże, galaretowate dryfujące stworzenie. Przegania zagrożenie, miotając swoim cielskiem.
 DESC_CORAL_BRAWLER|Ciężki szarżujący wojownik o twardej skorupie, który polega na masie i sile. 
 DESC_CORAL_BUBBLE_BRUTE|Przerośnięty starszy wojownik, który z koralowej skorupy potrafi wypuszczać palące bąble.
 DESC_CORAL_CONCH_DRILLER|Mały robak, który robi sobie skorupę z zaostrzonego korala. Kręci nią błyskawicznie i tnie skałę oraz kość.
@@ -1968,9 +1968,9 @@ DESC_CORAL_GOOMBA_LARGE|Koralowy olbrzym o gęstej skorupie, wyhodowany do ogrom
 DESC_CORAL_HUNTER|Skoczny łowca z minionej epoki. Najszybszy w swoim zakonie, po mistrzowsku włada wirującymi ostrzami.
 DESC_CORAL_JUDGE|Złocony strażnik {Smaganych Stopni=Blasted Steps}, z talerzem i pałką.
 DESC_CORAL_JUDGE_CHILD|Wijąca się młoda larwa, która żyje w ciemności. 
-DESC_CORAL_KING|Zahartowany władca wojowników z minionej epoki, któremu słucha się koralowa skorupa.
+DESC_CORAL_KING|Zahartowany władca wojowników z minionej epoki, któremu posłuszna jest koralowa skorupa.
 DESC_CORAL_SPIKE_GOOMBA|Robak o ciemnym futrze, który chroni się pod kolczastym koralowym orzechem.
-DESC_CORAL_SWIMMER_FAT|Pulchny i liczny, unosi się od koralowej przeszłości. 
+DESC_CORAL_SWIMMER_FAT|Pulchne, liczne dryfujące stworzenie z koralowej przeszłości. 
 DESC_CORAL_SWIMMER_LARGE|Zamaskowany koralowy pływak, większy od swoich liczniejszych towarzyszy.
 DESC_CORAL_SWIMMER_SMALL|Galaretowaty koralowy pływak o prostym umyśle i łagodnym usposobieniu.
 DESC_CORAL_WARRIOR|Wierny i wprawny szermierz z kwitnącej niegdyś krainy, którą pochłonął czas.
@@ -2135,7 +2135,7 @@ DESC_UNDERSTORE_MITE_GIANT|Dorosły roztocz z {Cytadeli=Citadel}, okryty starą 
 DESC_UNDERSTORE_POKER|Wycieńczony robotnik na skraju załamania. Pochłonęło go {Nawiedzenie=Haunting}, więc pracuje daleko ponad śmiertelne siły.
 DESC_UNDERSTORE_SMALL|Słabowity sługa {Podwarsztatów=Underworks} z długą kręconą szpilą i twardą skorupą.
 DESC_UNDERSTORE_THROWER|Wyczerpany robak, schorowany od dymu {Podwarsztatów=Underworks}. Kręcone szpile, niegdyś narzędzia, służą mu teraz za wirujące pociski.
-DESC_VAMPIRE_GNAT|Skrzydlata bestia z rodu roztoczy, wyhodowana na wielką, by łapać robotników, którzy próbowali uciec od pracy.
+DESC_VAMPIRE_GNAT|Skrzydlata bestia z rodu roztoczy, wyhodowana do wielkich rozmiarów, by łapać robotników, którzy próbowali uciec od pracy.
 DESC_WEAVER_SERVITOR|Mała konstrukcja dawnych {Tkaczy=Weavers}, ożywiona wplecionymi w nią jedwabnymi runami.
 DESC_WEAVER_SERVITOR_LARGE|Zepsuta konstrukcja dawnych {Tkaczy=Weavers}. Strzela skupionym promieniem jedwabnego światła, którym wykuwa sale i komnaty w lodzie i kości. 
 DESC_WHITE_PALACE_FLY|Fałszywa mucha ze skorupą rytą w runy. Uwięziono w niej udręczoną mieszankę duszy i pustki.
@@ -2480,7 +2480,7 @@ NOTE_FIELDS_GOOMBA|Nie ma czym się bronić. Może przeżyć tylko wtedy, gdy kt
 NOTE_FIRST_WEAVER|Ta skorupa kryła mistrzowski talent: tkała z {Jedwabiu=Silk} płonące runy. W swoim życiu widziałam runy tkane do wielu celów. Czy to ona pierwsza doskonaliła tę sztukę?
 NOTE_FLOWER_DRIFTER|Całkiem piękne stworzenie. Na dworze mojego królestwa byłoby bardzo cenione jako ozdobny zwierzak.
 NOTE_FLOWER_QUEEN|Jej obecność utrzymywała pewnie kiedyś kruchy porządek lasu i pozwalała robakom bezpiecznie chodzić po jego gałęziach.
-NOTE_GARMOND|Tragiczny los szlachetnego niegdyś robaka. Te nici nasączone pustką... Ich siła fizyczna to nic wobec tego, jak każą duszę.
+NOTE_GARMOND|Tragiczny los szlachetnego niegdyś robaka. Te nici nasączone pustką... Ich siła fizyczna to nic wobec spustoszenia, jakie sieją w duszy.
 NOTE_GARMOND_ZAZA|Oni też szukają zjawy w sercu {Nawiedzenia=Haunting}, ale obawiam się, że taki wróg przerasta ich śmiertelne siły.
 NOTE_GIANT_CENTIPEDE|Potwór jak z klasycznych opowieści z młodości. Zabiła go w równej mierze moja waleczna towarzyszka podróży, co ja sama.
 NOTE_GIANT_FLEA|Nie przypuszczałabym, że istnieje tak duża i wspaniała pchła. Cieszę się, że wrócił jej rozsądek, zanim musiałam zadać śmiertelny cios.
@@ -3277,7 +3277,7 @@ QUEST_HUNTRESS_DESC|Narzędziami zdobądź różne rodzaje organów, żeby Łowc
 QUEST_HUNTRESS_DESC_READY|Wróć do Łowczyni z organami.
 QUEST_HUNTRESS_GIVE_NAME|{Organy=Organs}
 QUEST_HUNTRESS_LOC|Łowczyni, w {Zgniłych Kanałach=Putrified Ducts}.
-QUEST_HUNTRESS_NAME|{Uczta z Lęgu=Broodfeast}
+QUEST_HUNTRESS_NAME|{Uczta dla Lęgu=Broodfeast}
 QUEST_JOURNAL_DESC|Pokonaj stworzenia Pharloom i wypełnij Dziennik Łowcy.
 QUEST_JOURNAL_DESC_READY|Pokaż wypełniony Dziennik Łowcy Nuu w {Gospodzie w Pół Drogi=Halfway Home} w {Szarych Moczarach=Greymoor}.
 QUEST_JOURNAL_LOC|Nuu w {Gospodzie w Pół Drogi=Halfway Home}
@@ -3342,15 +3342,15 @@ QUEST_SAVE_COURIER_TALL_DESC_WALL|Trzeba pomocy-pomocy, prędko! Mój brat Pill 
 QUEST_SAVE_COURIER_TALL_NAME|{Mój Zaginiony Brat=My Missing Brother}
 QUEST_SAVE_SHERMA_DESC|Szukaj śladów pielgrzyma Shermy i ustal, gdzie jest.<br><br>Sherma szedł do {Białego Oddziału=Whiteward} {Cytadeli=Citadel}.
 QUEST_SAVE_SHERMA_DESC_WALL|Dla dobra naszych cierpiących braci i sióstr zejdę do świętego {Białego Oddziału=Whiteward} i poszukam środków leczniczych. Kto może, niech do mnie dołączy! W towarzystwie praca idzie dużo weselej.
-QUEST_SAVE_SHERMA_LOC|Sherma z {Śpiewnej Ostoi=Songclave}
+QUEST_SAVE_SHERMA_LOC|Sherma {ze Śpiewnej Ostoi=z Songclave}
 QUEST_SAVE_SHERMA_NAME|{Balsam dla Rannych=Balm for the Wounded}
 QUEST_SHAKRA_FINAL_DESC_INV|Szukaj Shakry i jej mistrzyni w {Żółciowisku=Bilewater}.<br><br>Shakrę zdradzają pozostawione pierścienie.
 QUEST_SHAKRA_FINAL_DESC_WALL|Dziecię z {Igłą=Needle}, w tych dotkniętych plagą bagnach obok {Cytadeli=Citadel} złapałam świeży trop mojej mistrzyni. Proszę, byś poszła za mną, byśmy spotkały się u kresu szlaku.
 QUEST_SHAKRA_FINAL_LOC|Shakra
 QUEST_SHAKRA_FINAL_TITLE|{Kres Szlaku=Trail’s End}
 QUEST_SHELL_FLOWER_DESC_INV|Zbierz Serca Pollipa z fioletowych kwiatów {Skorupiego Boru=Shellwood}.
-QUEST_SHELL_FLOWER_DESC_READY|Oddaj Serca Pollipa Szarokorzeniowi z {Skorupiego Boru=Shellwood}.
-QUEST_SHELL_FLOWER_LOC|{Szarokorzeń=Greyroot} z {Skorupiego Boru=Shellwood}
+QUEST_SHELL_FLOWER_DESC_READY|Oddaj Serca Pollipa Szarokorzeniowi {ze Skorupiego Boru=z Shellwood}.
+QUEST_SHELL_FLOWER_LOC|{Szarokorzeń=Greyroot} {ze Skorupiego Boru=z Shellwood}
 QUEST_SHELL_FLOWER_TITLE|{Rytuał Pollipa=Rite of the Pollip}
 QUEST_SHININGCOGS_DESC_INV|Poluj na zębate automaty w {Zębatym Rdzeniu=Cogwork Core} i zbieraj {Lśniące Trybiki=Shining Cogs}.
 QUEST_SHININGCOGS_DESC_READY|Oddaj {Lśniące Trybiki=Shining Cogs} przy ścianie życzeń w {Śpiewnej Ostoi=Songclave} i odbierz nagrodę.
@@ -3372,7 +3372,7 @@ QUEST_SONGCLAVE_DONATE_1_TITLE|{Budowa Śpiewnej Ostoi=Building Up Songclave}
 QUEST_SONGCLAVE_DONATE_2_DESC_INV|Przekaż paciorki na pomoc mieszkańcom {Śpiewnej Ostoi=Songclave}.
 QUEST_SONGCLAVE_DONATE_2_DESC_WALL|Jakim cudem te wszystkie nędzne, zagubione robaki ciągle tu trafiają?! Każdy głodny i drze się o schronienie! Trzeba nam więcej paciorków, więc opróżnij kieszenie.
 QUEST_SONGCLAVE_DONATE_2_TITLE|{Wzmocnienie Śpiewnej Ostoi=Strengthening Songclave}
-QUEST_SONGCLAVE_DONATE_LOC|Opiekun z {Śpiewnej Ostoi=Songclave}
+QUEST_SONGCLAVE_DONATE_LOC|Opiekun {ze Śpiewnej Ostoi=z Songclave}
 QUEST_SONGCLAVE_LOC|Mieszkańcy {Śpiewnej Ostoi=Songclave}
 QUEST_SONGPILGRIM_CLOAKS_DESC_INV|Poluj na robaki z Chóru {Cytadeli=Citadel}, które noszą płaszcze, i zbieraj z ich ciał Płaszcze Chóru.
 QUEST_SONGPILGRIM_CLOAKS_DESC_READY|Oddaj Płaszcze Chóru przy ścianie życzeń w {Śpiewnej Ostoi=Songclave} i odbierz nagrodę.
@@ -3394,7 +3394,7 @@ QUEST_STEELSENTINEL_DESC_READY|Zbadaj miejsce rytuału obok {Kościanego Cmentar
 QUEST_STEELSENTINEL_TITLE|{Utracony Wasal=A Vassal Lost}
 QUEST_THREADCORES_DESC|Niszcz Masy {Pustki=Void} w całym Pharloom.
 QUEST_THREADCORES_DESC_READY|Wróć do ściany życzeń w {Dzwonnym Grodzie=Bellhart}, by odebrać nagrodę.
-QUEST_THREADCORES_DESC_WALL|Taka groza na drogach! Te czarne kopce z pustych skorup i robaków, które każą wszystko wokół. Gdyby tylko ktoś je wyciął i dał tym biednym duszom spokój!
+QUEST_THREADCORES_DESC_WALL|Taka groza na drogach! Te czarne kopce z pustych skorup i robaków, które zatruwają wszystko wokół. Gdyby tylko ktoś je wyciął i dał tym biednym duszom spokój!
 QUEST_THREADCORES_TITLE|{Mroczne Serca=Dark Hearts}
 QUEST_TROBBIO_2_DESC_INV|Wróć na Scenę {Cytadeli=Citadel}, obok {Szepczących Archiwów=Whispering Vaults}.
 QUEST_TROBBIO_2_DESC_WALL|W najgłębszym cieniu wszystko staje się jasne. Pharloom wydaje ostatnie tchnienie, a my, nieliczni pozostali, musimy dźwigać jego śmiertelny ból. Przyjdź na Scenę {Cytadeli=Citadel} i cierpmy razem.
@@ -3403,8 +3403,8 @@ QUEST_TROBBIO_2_TITLE|{Ból, Męka i Niedola=Pain, Anguish and Misery}
 QUEST_WITCH_CURSE_DESC|Zwiąż {Skręcony Pąk=Twisted Bud}.
 QUEST_WITCH_CURSE_TITLE|{Rytuał Odrodzenia=Rite of Rebirth}
 Q_SOUL_SNARE_DESC|Zdobądź części potrzebne do budowy potężnej pułapki.
-Q_SOUL_SNARE_DESC_GOT|Oddaj zebrane części Opiekunowi z {Śpiewnej Ostoi=Songclave}.
-Q_SOUL_SNARE_LOC|Opiekun z {Śpiewnej Ostoi=Songclave}
+Q_SOUL_SNARE_DESC_GOT|Oddaj zebrane części Opiekunowi {ze Śpiewnej Ostoi=z Songclave}.
+Q_SOUL_SNARE_LOC|Opiekun {ze Śpiewnej Ostoi=z Songclave}
 Q_SOUL_SNARE_NAME|{Jedwab i Dusza=Silk and Soul}
 Q_SOUL_SNARE_PRE_DESC|Spotkaj się z Opiekunem w {Śpiewnej Ostoi=Songclave}.
 Q_SOUL_SNARE_PRE_DESC_WALL|Ej! Życzę sobie tej uciążliwej dzwonniczki! Czytasz to? To przyjdź na górę, obok kaplicy. Chyba powinniśmy uciąć sobie pogawędkę...
@@ -3745,7 +3745,7 @@ CRADLE_ACT3_05|...Poświęceni...
 CRADLE_ACT3_06|...Oddani...
 CRAWFATHER_01|Słuchajcie mnie, słuchajcie!
 CRAWFATHER_02|O klekocący chórze!
-CRAWFATHER_03|Ta pajęczasta pajęczyna...
+CRAWFATHER_03|Ta pajęcza pajęczyca...
 CRAWFATHER_04|Grzesznica! Powiadam, grzesznica!
 CRAWFATHER_05|Potępiam! Karzę!
 CRAWFATHER_06|Zgubna zbrodniarka!
@@ -4503,7 +4503,7 @@ STEEL_SERVANT_04|Iglice... i pod nimi...
 STEEL_SERVANT_05|Zawsze patrzeć...
 STEEL_SERVANT_06|W pętach... na zawsze...
 STICK_INSECT_01|Tu się chowam, tutaj leżę!
-STICK_INSECT_02|Uciekajcie, wstrętne zwierzę!
+STICK_INSECT_02|Zmykaj stąd, ty wstrętne zwierzę!
 STICK_INSECT_03|Bracie, bracie, baw się ze mną!
 STICK_INSECT_04|Siostro, siostro, będzie ciemno!
 SWAMP_CREATURE_01|Przetrwać w smogu...
@@ -5382,7 +5382,7 @@ INV_DESC_DRESS_APP_FLY_FULL|Mocno pachnie muchą.
 INV_DESC_DRESS_APP_FLY_HALF|Lekko pachnie muchą.
 INV_DESC_DRESS_BROLLY|Proste odzienie ochronne, przeszyte giętkimi kolcami.
 INV_DESC_DRESS_DJ|Odzienie ochronne podszyte miękkim puchem Fayforna i przeszyte giętkimi kolcami.
-INV_DESC_DRESS_REG|Proste odzienie ochronne, tkane po mistrzowsku, ale już z widocznym wiekiem.
+INV_DESC_DRESS_REG|Proste odzienie ochronne, tkane po mistrzowsku, ale widać już po nim wiek.
 INV_DESC_FARSIGHT|Złożony przyrząd obserwacyjny {Tkaczy=Weaver}. Po zmontowaniu pozwala patrzeć na ogromne odległości.  <br><br>{Dalekowzrok=Farsight} można złożyć w domu.
 INV_DESC_FINEPIN|Zwykła broń z Pharloom, mimo długiego używania wciąż w dobrym stanie. Mistrzowsko wykonany metalowy pręt z ostrym końcem.
 INV_DESC_FIXER_IDOL|Mała rzeźba, wykonana bez wprawy, ale z wielkim trudem, jako symbol trwałej przyjaźni.
@@ -5670,7 +5670,7 @@ RELIC_SEAL_CHIT_MEMORIUM_DESC|Raport o Memorium i jego utrzymaniu.<br><br>„Izo
 RELIC_SEAL_CHIT_SILK_SIPHON|Podarty dekret {Cytadeli=Citadel}.<br><br>„Robaku o ochrypłym głosie lub zwątlałej skorupie, wybrano cię do najświętszego obowiązku.<br><br>Zostań naszym światłem, przewodnikiem w ciemności, by inni godni mogli się wspiąć i dołączyć do świętej pieśni”.
 RELIC_SEAL_CHIT_SLABCORPSE_DESC|Wyrok wydany przez Ministrów {Cytadeli=Citadel}.<br><br>„Wybrańcu Chóru, z łaski naszych wspaniałomyślnych Dyrygentów okazano ci litość. Gdy wyjdziesz z tej klatki jako stary robak o zmazanych grzechach, wrócisz do naszej trzody i poczujesz nasze światło, a twój głos już nigdy nie zamilknie”.
 RELIC_SEAL_CHIT_WARDCORPSE_DESC|Polecenia chirurga.<br><br>„Wierny zmarł podczas zszywania {Jedwabiem=Silk}. Nie daje się ocucić. Popełniono grzech. Nie zezwalać na obrzędy.<br><br>Skorupa oznaczona do spopielenia. Odzyskać resztki”.
-RELIC_WEAVER_RECORD_CONDUCTOR_DESC|Ostatnie słowa {Tkaczy=Weavers}.<br><br>„Siostry, pająki, brzemię przekazane. Te proste robaki poniosą je w pełni. Bez ustanku. Bez ciszy.<br><br>My umrzemy i będziemy czekać, i modlić się, by nadeszła istota o jedwabnej sile, która zdoła nas wyplątać”.
+RELIC_WEAVER_RECORD_CONDUCTOR_DESC|Ostatnie słowa {Tkaczy=Weavers}.<br><br>„Siostry, pajęczyce, brzemię przekazane. Te proste robaki poniosą je w pełni. Bez ustanku. Bez ciszy.<br><br>My umrzemy i będziemy czekać, i modlić się, by nadeszła istota o jedwabnej sile, która zdoła nas wyplątać”.
 RELIC_WEAVER_RECORD_SPRINT_DESC|Błaganie {Tkaczki=Weaver} z najdalszego skraju Pharloom.<br><br>„Uciekajcie, siostry. Uciekajcie, póki starczy sił, tak daleko, by wreszcie umknąć jej jedwabnym oczom.<br><br>By zacząć od nowa, by przetrwać, bez sieci i wiecznej służby”.
 RELIC_WEAVER_RECORD_WEAVE08_DESC|Słowa {Tkaczki=Weaver} z gniazda pod {Kościanym Dołem=Bone Bottom}.<br><br>„Ukryjcie ją głęboko, wzgardzone dziecko, nasz wstyd w skorupie z żelaza. Jest życzeniem rzuconym na próżno, boskością naśladowaną w zbyt kruchej postaci”.
 RELIC_WEAVER_TOTEM_BONETOWN_DESC|Rzeźba Camory, {Tkaczki=Weaver} uzdrawiania. Wyryto na niej modlitwę.<br><br>„{Tkaczko=Weaver}, ulecz moich synów, ich lękliwe serca, ich nogi drżące przed wspinaczką. Prosimy, daj choć przebłysk swej siły, byś ujrzała robaki wolne od strachu, gdy staniemy przed twą boskością”.

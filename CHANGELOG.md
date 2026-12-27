@@ -55,6 +55,15 @@ Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejd�
 | dodatek: Nuu mówi „duża panienko" | „panno dorosła" | niespójność z podstawką („miss grown-up") |
 | dodatek: „Zango" nieodmieniane (3 miejsca) | „Zanga", „z Zangiem" | w podstawce imię jest odmieniane |
 | dodatek: badacz Plazmium mówi „Asystencie… Wróciłeś nareszcie, przyjacielu?" (4 formy męskie) | „Asystentko… Wróciłaś nareszcie, przyjaciółko?" | niespójność z podstawką; z kontekstu wynika, że mówi do Hornet, a nie do dawnego asystenta |
+| „jak każą duszę", „które każą wszystko wokół" | „spustoszenia, jakie sieją w duszy", „które zatruwają wszystko wokół" | forma od „kazić" jest poprawna, ale czyta się jak „kazać" (EN „corruption", „corrupting") |
+| dziennik: „unosi się od koralowej przeszłości", „któremu słucha się koralowa skorupa", „wyhodowana na wielką", „unosi się w wodzie" | „dryfujące stworzenie z koralowej przeszłości", „któremu posłuszna jest…", „wyhodowana do wielkich rozmiarów", „dryfujące stworzenie" | niezgrabne konstrukcje; „w wodzie" nie ma w oryginale („drifter") |
+| „Uczta z Lęgu" | „Uczta dla Lęgu" | Łowczyni karmi swój lęg, nie zjada go („Broodfeast") |
+| tabliczka w Memorium: „Wyciąć zewnętrzne… Zastój… Szpikowych Krain" | „Odciąć zewnętrzne… Stazis… krain Szpiku" | ten sam tekst był przetłumaczony inaczej niż w opisie relikwii |
+| „Siostry, pająki" (zapis Tkaczy) | „Siostry, pajęczyce" | spójność z resztą tekstów Tkaczy |
+| „z Śpiewnej Ostoi" (4 miejsca), „z Skorupiego Boru" (2 miejsca) | „ze Śpiewnej Ostoi", „ze Skorupiego Boru" | przyimek przed zbitką spółgłosek; przy oryginalnych nazwach zostaje „z Songclave" |
+| osiągnięcia: „Jedwabne Umiejętności", „życzenie Zwiastuna", „Potrójna Pieśń" | „Umiejętności Jedwabiu", „życzenie Herolda", „Potrójna Melodia" | te same rzeczy nazywały się w osiągnięciach inaczej niż w grze |
+| pieśni: „Ta pajęczasta pajęczyna", „Uciekajcie, wstrętne zwierzę!" | „Ta pajęcza pajęczyca", „Zmykaj stąd, ty wstrętne zwierzę!" | „spiderling" to pajęczyca, nie sieć; liczba mnoga nie zgadzała się z rzeczownikiem |
+| „tkane po mistrzowsku, ale już z widocznym wiekiem" | „…ale widać już po nim wiek" | kalka z „showing signs of age" |
 
 ## 2.1.0 (2026-12-26)
 - Aktualizacja jednym kliknięciem: `Aktualizuj.bat` w folderze moda pobiera nowe wydanie (ze sprawdzeniem sumy kontrolnej), a na życzenie najświeższe teksty z repozytorium.
