@@ -1,7 +1,10 @@
 # Zmiany
 
-## Poprawki tekstów po 2.1.3
-Dostępne od razu przez `Aktualizuj.bat` (opcja najświeższych tekstów), wejdą też do następnego wydania.
+## 2.1.4 (2026-12-28)
+
+Wydanie z poprawkami tekstu. Kod moda bez zmian.
+
+Piętnaście poprawek z trzech przeglądów: zdania, które brzmiały nienaturalnie po polsku (pierwsze wyłapane na zrzucie z gry), porównanie z ręcznym spolszczeniem NO DEER ALLOWED zdanie po zdaniu (5543 wspólne kwestie) oraz sprawdzenie miejsc dwuznacznych w angielskim w sześciu oficjalnych wersjach językowych gry (niemieckiej, francuskiej, hiszpańskiej, włoskiej, portugalskiej i rosyjskiej).
 
 | Było | Jest | Dlaczego |
 |---|---|---|

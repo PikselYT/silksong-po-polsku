@@ -38,6 +38,7 @@ Zrzuty pochodzą z pierwszego aktu gry.
 
 ## Co nowego
 
+* **2.1.4:** piętnaście poprawek tekstu po trzech przeglądach: zdania nienaturalne po polsku, porównanie z ręcznym spolszczeniem zdanie po zdaniu oraz sprawdzenie dwuznacznych miejsc w sześciu oficjalnych wersjach językowych gry.
 * **2.1.3:** instalator w jednym pliku `.exe` (bez wypakowywania), eksperymentalny skrypt `install.sh` dla Linuksa, Steam Decka i macOS, odinstalowanie prosto z folderu moda.
 * **2.1.2:** przegląd nazw. Moczary zamiast wrzosowisk (mapa i postacie nazywały tę samą krainę różnie), boss Skrzydło Moczarów, kapliczka dla „shrine” i kaplica dla „chapel”, poprawione tytuły postaci.
 * **2.1.1:** odporność na aktualizacje gry i plik `brakujace-teksty.txt`, napisy końcowe i ekrany Stalowej Duszy po polsku, kilkadziesiąt poprawek po przeczytaniu całego tłumaczenia, rymy w pieśniach tam, gdzie rymuje oryginał.
