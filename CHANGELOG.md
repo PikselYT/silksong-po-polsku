@@ -6,7 +6,9 @@ Już w repozytorium, trafią do następnego wydania. `Aktualizuj.bat` pobiera je
 
 | Było | Jest | Dlaczego |
 |---|---|---|
-| „Zasłaniają się w służbie wiary, a może jako niewolnicy czegoś większego...” (opiekunka z Kościanego Dna o robakach z Cytadeli) | „Noszą welony w służbie wiary, a może jako niewolnicy czegoś większego...” | „They veil themselves in service to their faith, or perhaps as slaves to something greater”. To jedyne zdanie w grze, które wiąże welon ze służbą i zniewoleniem. Po polsku „zasłaniać się czymś” znaczy też „wymawiać się”, a „welon” niesie skojarzenie ze ślubami zakonnymi (ang. „take the veil”). Tak samo oddają to wersje francuska („portent un voile”), hiszpańska („llevan velos”) i włoska („si vestono di veli”). Nazwa „zasłonięte robaki” zostaje. |
+| „zasłonięte robaki” (stałe określenie robaków z Cytadeli, 8 zdań: opiekunka, Hornet, Córka Kuźni, szwaczka, kowal szpil, opis zadania) | „zakapturzone robaki” | „veiled bugs”. Słowo „veiled” opisuje strój, nie opętanie, a jednostki z Cytadeli mają na głowach kaptury. Sama gra nazywa to nakrycie kapturem: „forced to cowl their face forever more”, „shackled and cowled”, „remain cowled”, i te miejsca mieliśmy już jako „kaptur”. Tak samo zrobiła oficjalna wersja portugalska („insetos encapuzados”); pozostałe mają welon, który po polsku kojarzy się ze ślubem. Kaptur zachowuje skojarzenie zakonne. |
+| „Pojmały mnie dziwne robaki o twarzach zasłoniętych welonami.” | „Pojmały mnie dziwne robaki w kapturach zasłaniających twarze.” | pierwszy opis tych samych robaków, spójnie z nowym określeniem |
+| „Zasłaniają się w służbie wiary, a może jako niewolnicy czegoś większego...” | „Zakrywają twarze w służbie wiary, a może jako niewolnicy czegoś większego...” | „They veil themselves in service to their faith, or perhaps as slaves to something greater”. Jedyne zdanie w grze, które wiąże zasłoniętą twarz ze służbą i zniewoleniem. „Zasłaniać się czymś” znaczy po polsku także „wymawiać się”. |
 
 ## 2.1.4 (2026-12-28)
 
