@@ -1,5 +1,13 @@
 # Zmiany
 
+## Poprawki tekstów po 2.1.4
+
+Już w repozytorium, trafią do następnego wydania. `Aktualizuj.bat` pobiera je od razu.
+
+| Było | Jest | Dlaczego |
+|---|---|---|
+| „Zasłaniają się w służbie wiary, a może jako niewolnicy czegoś większego...” (opiekunka z Kościanego Dna o robakach z Cytadeli) | „Noszą welony w służbie wiary, a może jako niewolnicy czegoś większego...” | „They veil themselves in service to their faith, or perhaps as slaves to something greater”. To jedyne zdanie w grze, które wiąże welon ze służbą i zniewoleniem. Po polsku „zasłaniać się czymś” znaczy też „wymawiać się”, a „welon” niesie skojarzenie ze ślubami zakonnymi (ang. „take the veil”). Tak samo oddają to wersje francuska („portent un voile”), hiszpańska („llevan velos”) i włoska („si vestono di veli”). Nazwa „zasłonięte robaki” zostaje. |
+
 ## 2.1.4 (2026-12-28)
 
 Wydanie z poprawkami tekstu. Kod moda bez zmian.
