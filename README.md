@@ -15,7 +15,7 @@
 * **Klawisz F3: polski i oryginał na zmianę.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
 * **Nazwy własne po polsku albo oryginalne.** Wolisz Shellwood od Skorupiego Boru? Jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
 * **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
-* **Ustawienia w menu gry.** Zakładka Mody w menu głównym i w opcjach, także z menu pauzy. Bez grzebania w plikach. Jeśli zainstalujesz inne nasze mody, ich opcje będą w tej samej zakładce.
+* **Ustawienia w menu gry.** Zakładka Mody w menu głównym i w opcjach, także z menu pauzy. Bez grzebania w plikach. Jeśli zainstalujesz [inne nasze mody](#nasze-pozostałe-mody), ich opcje będą w tej samej zakładce.
 * **Instalację i aktualizację jednym kliknięciem.** `Zainstaluj.bat` sam znajduje grę (Steam albo GOG), a `Aktualizuj.bat` pobiera nowe wydanie i na życzenie najświeższe poprawki tekstów.
 * **Odporność na aktualizacje gry.** Mod nie podmienia plików gry, więc po łatce gra dalej się uruchamia. Jego części (tłumaczenie, klawisz F3, zakładka Mody) startują osobno: gdy łatka zepsuje jedną, pozostałe działają. Nowe teksty z łatki zostają po angielsku, a mod wypisuje je do pliku `brakujace-teksty.txt`.
 * **Nietknięte pliki gry i zapisy.** Mod działa obok gry i odinstalowuje się jednym skryptem.
@@ -38,6 +38,7 @@ Zrzuty pochodzą z pierwszego aktu gry.
 
 ## Co nowego
 
+* **2.2.0:** zakładka Mody wspólna z naszymi pozostałymi modami, polskie litery bez zmiany kroju po przełączeniu języka gry, podpis „Dzwonny Gród” mieści się na dużej mapie. W tekstach między innymi Szpon Grozy zamiast Grozoszponu i zakapturzone robaki zamiast zasłoniętych.
 * **2.1.4:** piętnaście poprawek tekstu po trzech przeglądach: zdania nienaturalne po polsku, porównanie z ręcznym spolszczeniem zdanie po zdaniu oraz sprawdzenie dwuznacznych miejsc w sześciu oficjalnych wersjach językowych gry.
 * **2.1.3:** instalator w jednym pliku `.exe` (bez wypakowywania), eksperymentalny skrypt `install.sh` dla Linuksa, Steam Decka i macOS, odinstalowanie prosto z folderu moda.
 * **2.1.2:** przegląd nazw. Moczary zamiast wrzosowisk (mapa i postacie nazywały tę samą krainę różnie), boss Skrzydło Moczarów, kapliczka dla „shrine” i kaplica dla „chapel”, poprawione tytuły postaci.
@@ -57,6 +58,8 @@ W skrócie:
 3. **Ustaw w grze język angielski.** Gotowe, gra jest po polsku.
 
 Wolisz widzieć, co uruchamiasz? Pobierz `SilksongPL-<wersja>.zip`, wypakuj go i uruchom `Zainstaluj.bat`. To ten sam instalator jako zwykły skrypt, opisany niżej krok po kroku.
+
+Chcesz od razu także inne nasze mody? Spolszczenie jest też we [wspólnym instalatorze](https://pikselyt.github.io/silksong-mody/pl/), w którym zaznaczasz, co ma trafić do gry.
 
 ### Krok po kroku
 
@@ -98,7 +101,7 @@ Ustawienia zostają. Poprzednie teksty skrypt zachowuje obok jako `spolszczenie.
 
 ### Odinstalowanie
 
-Zamknij grę i kliknij dwukrotnie `Odinstaluj.bat`. Jeśli BepInEx wgrał ten instalator i nie masz innych modów, zapyta, czy usunąć też jego. Mod nie zmienia plików gry ani zapisów.
+Zamknij grę i kliknij dwukrotnie `Odinstaluj.bat` w folderze `BepInEx\plugins\SilksongPL` w grze (jest też w pobranej paczce). Jeśli BepInEx wgrał ten instalator i nie masz innych modów, zapyta, czy usunąć też jego. Mod nie zmienia plików gry ani zapisów.
 
 ## Ustawienia
 
@@ -122,7 +125,7 @@ W paczce jest też skrypt `install.sh`. Wypakuj paczkę, otwórz terminal w jej 
 bash install.sh
 ```
 
-Skrypt znajduje grę w bibliotekach Steama, rozpoznaje jej wersję (linuksowa, macOS albo windowsowa uruchamiana przez Protona), pobiera pasujący BepInEx 5 z jego oficjalnego repozytorium, sprawdza sumę kontrolną i kopiuje spolszczenie. Na końcu wypisuje, co wpisać w opcjach uruchamiania gry w Steamie. Gdy nie znajdzie gry, podaj folder sam: `bash install.sh --game-dir "/ścieżka/do/gry"`. Odinstalowanie: `bash install.sh --uninstall`.
+Skrypt znajduje grę w bibliotekach Steama, rozpoznaje jej wersję (linuksowa, macOS albo windowsowa uruchamiana przez Protona), pobiera pasujący BepInEx 5 z jego oficjalnego repozytorium, sprawdza sumę kontrolną i kopiuje spolszczenie. Na końcu wypisuje, co wpisać w opcjach uruchamiania gry w Steamie. Gdy nie znajdzie gry, podaj folder sam: `bash install.sh --game-dir "/ścieżka/do/gry"`. Odinstalowanie: `bash install.sh --uninstall`. Uwaga: jeśli BepInEx wgrał ten skrypt, usunie go razem z innymi modami, które w nim są.
 
 Uczciwie o stanie: logika skryptu jest sprawdzona na Ubuntu na atrapie folderu gry, ale samej gry z modem nikt jeszcze nie uruchomił na Linuksie ani na macOS. Jeśli spróbujesz, daj znać w [zgłoszeniach](https://github.com/PikselYT/silksong-po-polsku/issues), czy zadziałało.
 
@@ -153,6 +156,14 @@ Czym się różnimy: nasze spolszczenie obejmuje też dodatek Sea of Sorrow, nie
 
 Znasz inne polskie spolszczenie Silksonga albo Hollow Knighta? Daj znać w [Issues](https://github.com/PikselYT/silksong-po-polsku/issues), dopiszemy.
 
+## Nasze pozostałe mody
+
+* **[Statystyki](https://pikselyt.github.io/silksong-stats/pl/)**: paski zdrowia przeciwników i bossów, obrażenia broni i umiejętności w ekwipunku.
+* **[Wygoda](https://pikselyt.github.io/silksong-qol/pl/)**: powrót do ławki z menu pauzy, zestawy narzędzi, szybsze dialogi i oznaczenia na mapie.
+* **[Walki z bossami](https://pikselyt.github.io/silksong-boss-rematch/pl/)**: jeszcze raz stajesz do walki z pokonanym bossem, a mod mierzy czas.
+
+Wszystkie są na [stronie zbiorczej](https://pikselyt.github.io/silksong-mody/pl/) razem ze wspólnym instalatorem. *English: [Silksong Mods](https://pikselyt.github.io/silksong-mody/).*
+
 ## Kiedy coś nie działa
 
 * **Teksty są po angielsku**: sprawdź język gry i opcję *Spolszczenie* w zakładce *Mody*.
@@ -161,7 +172,7 @@ Znasz inne polskie spolszczenie Silksonga albo Hollow Knighta? Daj znać w [Issu
 * **Po aktualizacji gry część tekstów jest po angielsku**: to nowe teksty z łatki. Uruchom `Aktualizuj.bat`, a jeśli nic nie zmieni, zgłoś to i dołącz `brakujace-teksty.txt` z folderu `BepInEx\plugins\SilksongPL`.
 * **Po aktualizacji gry przestała działać jedna funkcja** (na przykład F3 albo zakładka Mody): pozostałe powinny działać dalej. Powód jest w `Player.log` we wpisie `[SilksongPL] część … nie działa z tą wersją gry`. Zgłoś błąd z tym logiem.
 
-Sprawdzone na wersji GOG 1.1.33502 z BepInEx 5.4.23.6 na Windows 11. Na Steamie jeszcze nie testowałem.
+Sprawdzone na wersji GOG 1.1.33502 z BepInEx 5.4.23.6 na Windows 11. Na Steamie jeszcze nie testowane.
 
 ## Budowanie
 
@@ -173,5 +184,5 @@ powershell -File build.ps1 -GameDir "D:\Gry\Hollow Knight Silksong"
 
 ## Informacje prawne
 
-Nieoficjalny projekt fanowski, niezwiązany z Team Cherry. Repozytorium nie zawiera kodu, grafik ani fontów z gry, a do działania potrzebna jest własna kopia gry.
+Nieoficjalny projekt fanowski, niezwiązany z Team Cherry. Repozytorium nie zawiera kodu, fontów ani plików wyjętych z gry, a do działania potrzebna jest własna kopia gry. Zrzuty ekranu i oficjalne grafiki dodatku na stronie projektu należą do Team Cherry.
 Kod moda jest na licencji [MIT](LICENSE), prawa do oryginalnych tekstów ma Team Cherry.

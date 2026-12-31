@@ -1,16 +1,18 @@
 # Zmiany
 
-## 2.2.0 (w przygotowaniu)
+## 2.2.0
 
-* Zakładka Mody pokazuje listę modów, a ustawienia spolszczenia mają w niej własny ekran. Inne nasze mody dopiszą się do tej samej listy.
-* Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator wgrywa go razem ze spolszczeniem.
+Spolszczenie ma teraz wspólną zakładkę Mody z naszymi pozostałymi modami. Do tego poprawione polskie litery, podpis na mapie i kilka tekstów.
+
+### Zmiany w modzie
+
+* Zakładka Mody pokazuje listę modów, a ustawienia spolszczenia mają w niej własny ekran: **Mody > Silksong po polsku**. Inne nasze mody dopisują się do tej samej listy.
+* Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator i `Aktualizuj.bat` wgrywają go razem ze spolszczeniem.
 * Polskie litery nie zmieniają kroju na grubszy po przełączeniu języka gry. Wcześniej pomagało dopiero ponowne uruchomienie.
 * Podpis „Dzwonny Gród” na dużej mapie łamie się na dwie linie i mieści w swojej krainie.
 * Dotychczasowe ustawienia zostają.
 
-## Poprawki tekstów po 2.1.4
-
-Już w repozytorium, trafią do następnego wydania. `Aktualizuj.bat` pobiera je od razu.
+### Poprawki tekstów
 
 | Było | Jest | Dlaczego |
 |---|---|---|
