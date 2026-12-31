@@ -182,6 +182,11 @@ Potrzebne są .NET SDK i gra z zainstalowanym BepInEx 5.
 powershell -File build.ps1 -GameDir "D:\Gry\Hollow Knight Silksong"
 ```
 
+## Autorzy
+
+* **PikselYT:** pomysł, decyzje o tłumaczeniu i wyglądzie, granie po polsku i wyłapywanie błędów.
+* **Claude (AI firmy Anthropic):** tłumaczenie i jego porównanie z oryginałem, kod moda, instalator, strona i automatyczne próby w grze.
+
 ## Informacje prawne
 
 Nieoficjalny projekt fanowski, niezwiązany z Team Cherry. Repozytorium nie zawiera kodu, fontów ani plików wyjętych z gry, a do działania potrzebna jest własna kopia gry. Zrzuty ekranu i oficjalne grafiki dodatku na stronie projektu należą do Team Cherry.
