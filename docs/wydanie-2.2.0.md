@@ -15,7 +15,7 @@ Powody każdej zmiany są w [CHANGELOG](https://github.com/PikselYT/silksong-po-
 
 **Aktualizacja:** zamknij grę i uruchom `Aktualizuj.bat` w folderze `BepInEx\plugins\SilksongPL`. Ustawienia zostają.
 
-**Razem z innymi modami:** spolszczenie jest też we wspólnym instalatorze na stronie https://pikselyt.github.io/silksong-mody/pl/
+**Razem z innymi modami:** spolszczenie jest też we wspólnym instalatorze na stronie https://pikselyt.github.io/silksong-mods-hub/pl/
 
 Masz już BepInEx 5? Wystarczy wypakować `SilksongPL-2.2.0-sam-plugin.zip` do folderu gry.
 

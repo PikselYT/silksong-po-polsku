@@ -59,7 +59,7 @@ W skrócie:
 
 Wolisz widzieć, co uruchamiasz? Pobierz `SilksongPL-<wersja>.zip`, wypakuj go i uruchom `Zainstaluj.bat`. To ten sam instalator jako zwykły skrypt, opisany niżej krok po kroku.
 
-Chcesz od razu także inne nasze mody? Spolszczenie jest też we [wspólnym instalatorze](https://pikselyt.github.io/silksong-mody/pl/), w którym zaznaczasz, co ma trafić do gry.
+Chcesz od razu także inne nasze mody? Spolszczenie jest też we [wspólnym instalatorze](https://pikselyt.github.io/silksong-mods-hub/pl/), w którym zaznaczasz, co ma trafić do gry.
 
 ### Krok po kroku
 
@@ -162,7 +162,7 @@ Znasz inne polskie spolszczenie Silksonga albo Hollow Knighta? Daj znać w [Issu
 * **[Wygoda](https://pikselyt.github.io/silksong-qol/pl/)**: powrót do ławki z menu pauzy, zestawy narzędzi, szybsze dialogi i oznaczenia na mapie.
 * **[Walki z bossami](https://pikselyt.github.io/silksong-boss-rematch/pl/)**: jeszcze raz stajesz do walki z pokonanym bossem, a mod mierzy czas.
 
-Wszystkie są na [stronie zbiorczej](https://pikselyt.github.io/silksong-mody/pl/) razem ze wspólnym instalatorem. *English: [Silksong Mods](https://pikselyt.github.io/silksong-mody/).*
+Wszystkie są na [stronie zbiorczej](https://pikselyt.github.io/silksong-mods-hub/pl/) razem ze wspólnym instalatorem. *English: [Silksong Mods](https://pikselyt.github.io/silksong-mods-hub/).*
 
 ## Kiedy coś nie działa
 
