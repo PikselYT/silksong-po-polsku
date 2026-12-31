@@ -26,6 +26,7 @@ namespace SilksongPL
             Start("polskie znaki w czcionkach", () => PolishFont.Install(harmony));
             Start("szybkie przełączanie", StartLiveSwitch);
             Start("podpis na mapie", () => MapLabel.Install(harmony));
+            Start("tytuł Wielkiej Matki", () => ImageTitle.Install(harmony));
             if (texts) Log.Info("wczytano tekstów: " + PolishText.Count);
         }
 
@@ -76,6 +77,7 @@ namespace SilksongPL
         /// <summary>Po zmianie ustawień napisy na ekranie od razu pokazują nowy stan.</summary>
         private void RefreshShown()
         {
+            ImageTitle.Refresh();
             if (liveSwitchWorks) LiveSwitch.RefreshShown();
             else if (GameManager.SilentInstance) GameManager.SilentInstance.RefreshLocalization();
         }
