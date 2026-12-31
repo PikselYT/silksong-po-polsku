@@ -15,6 +15,7 @@ h1,h2{font-family:var(--display);font-weight:500;margin:0;letter-spacing:.03em}
 h1{font-size:clamp(2.9rem,6.6vw,5.4rem);line-height:1;text-shadow:0 2px 30px rgba(3,10,12,.9)}
 h2{font-size:clamp(1.9rem,3.3vw,2.8rem);line-height:1.15}
 code{font-family:inherit;font-weight:700;color:var(--bone)}
+.steps code{white-space:nowrap}
 button{font:inherit;color:inherit;cursor:pointer}
 
 /* Góra: grafika dodatku na całą szerokość, tekst po lewej, cztery cechy w pasie na dole */
@@ -80,6 +81,20 @@ main>section{position:relative;padding-block:clamp(2.6rem,4.5vw,4rem)}
 .steps strong{color:var(--bone);font-weight:700}
 .split .fine{max-width:62ch}
 
+/* Pod krokami: aktualizacja i usuwanie, potem uwagi */
+.later{grid-column:1/-1;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem 2.5rem}
+.later dt{font-weight:700;font-size:1.3rem}
+.later dd{margin:0;color:var(--bone-dim);font-size:1.18rem;line-height:1.4;overflow-wrap:anywhere}
+.split .wide{grid-column:1/-1;max-width:none}
+
+/* Pozostałe mody: nazwy jak pozycje w menu gry */
+.others{background:linear-gradient(180deg,var(--abyss),var(--deep))}
+.mods{list-style:none;margin:1.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 2.5rem}
+.mods li{color:var(--bone-dim);font-size:1.2rem;line-height:1.4}
+.mods a{display:block;width:fit-content;font:500 1.6rem/1.2 var(--display);color:var(--bone);margin-bottom:.5rem;text-decoration-thickness:1px;text-decoration-color:var(--bell);text-underline-offset:.3em}
+.mods a:hover{color:#fff;text-decoration-thickness:2px}
+.others .fine{max-width:80ch}
+
 footer{padding-block:2.2rem 2.6rem;color:var(--bone-dim);font-size:1.1rem;border-top:1px solid var(--line);background:var(--abyss)}
 footer p{margin:0 0 .4rem;max-width:80ch}
 footer .about{color:var(--bone);font-size:1.3rem;max-width:58ch}
@@ -90,7 +105,7 @@ footer .about{color:var(--bone);font-size:1.3rem;max-width:58ch}
   .hero-art{position:relative;right:auto;top:auto;transform:none;width:100%;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
   .hero-text{padding-block:1.2rem 2.5rem}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .split>div,.steps,.triptych{grid-template-columns:minmax(0,1fr)}
+  .split>div,.steps,.later,.mods,.triptych{grid-template-columns:minmax(0,1fr)}
   .slider input{width:calc(100% - 5rem)}
   /* telefon: zrzuty na całą szerokość i przycięte do okna dialogu, żeby tekst z gry dało się przeczytać */
   .screen{aspect-ratio:3/2;margin-inline:-1.5rem;border-inline:0}
