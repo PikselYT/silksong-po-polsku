@@ -104,7 +104,7 @@ Zamknij grę i kliknij dwukrotnie `Odinstaluj.bat`. Jeśli BepInEx wgrał ten in
 
 W grze, w **Mody > Silksong po polsku** w menu głównym albo w **Opcje > Mody > Silksong po polsku** (działa też z menu pauzy). Przy wyłączonym spolszczeniu zakładka nazywa się *Mods*.
 
-<p align="center"><img src="docs/menu.png" alt="Zakładka Mody w opcjach gry" width="660"></p>
+<p align="center"><img src="docs/menu.png" alt="Ekran spolszczenia w zakładce Mody" width="660"></p>
 
 | Opcja | Co robi |
 |---|---|
