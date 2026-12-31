@@ -23,7 +23,7 @@ namespace SilksongPL
         private void Awake()
         {
             bool texts = Start("tłumaczenie", StartTexts);
-            Start("polskie znaki w czcionkach", PolishFont.Install);
+            Start("polskie znaki w czcionkach", () => PolishFont.Install(harmony));
             Start("szybkie przełączanie", StartLiveSwitch);
             if (texts) Log.Info("wczytano tekstów: " + PolishText.Count);
         }
@@ -42,9 +42,11 @@ namespace SilksongPL
         {
             // Tagi mówią wspólnemu menu (PikselytMenu.dll), jak pokazać opcję. Zmiana z menu, klawisza albo kodu przychodzi przez SettingChanged.
             var on = Config.Bind("Spolszczenie", "Wlaczone", true, new ConfigDescription(
-                "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.", null, "nazwa=Spolszczenie", "zakladka=Mods|Mody"));
+                "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.", null, "nazwa=Spolszczenie", "zakladka=Mods|Mody",
+                "mod.en=Polish Translation", "nazwa.en=Polish Translation", "opis.en=The whole game and Sea of Sorrow in Polish. Requires the game set to English."));
             var names = Config.Bind("Spolszczenie", "OryginalneNazwy", false, new ConfigDescription(
-                "Miejsca, postacie i przedmioty, na przykład Skorupi Bór albo Shellwood.", null, "nazwa=Nazwy własne", "wartosci=Po polsku|Oryginalne"));
+                "Miejsca, postacie i przedmioty, na przykład Skorupi Bór albo Shellwood.", null, "nazwa=Nazwy własne", "wartosci=Po polsku|Oryginalne",
+                "nazwa.en=Proper Names", "wartosci.en=In Polish|Original", "opis.en=Places, characters and items, for example Skorupi Bór or Shellwood."));
             PolishText.Enabled = on.Value;
             PolishText.EnabledChanged = v => on.Value = v;
             on.SettingChanged += (s, e) => { PolishText.Enabled = on.Value; RefreshShown(); };
@@ -64,7 +66,8 @@ namespace SilksongPL
             LiveSwitch.Install(harmony);
             liveSwitchWorks = true;
             var hotkeyOn = Config.Bind("Spolszczenie", "PrzelaczanieKlawiszem", true, new ConfigDescription(
-                "Klawisz w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.", null, "nazwa=Szybkie przełączanie", "wartosci=Wyłączone|Klawisz " + hotkey));
+                "Klawisz w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.", null, "nazwa=Szybkie przełączanie", "wartosci=Wyłączone|Klawisz " + hotkey,
+                "nazwa.en=Quick Switch", "wartosci.en=Off|" + hotkey + " Key", "opis.en=A key that switches between Polish and the original text at any time, even in an open dialogue."));
             LiveSwitch.HotkeyEnabled = hotkeyOn.Value;
             hotkeyOn.SettingChanged += (s, e) => LiveSwitch.HotkeyEnabled = hotkeyOn.Value;
         }

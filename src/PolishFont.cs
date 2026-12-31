@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using HarmonyLib;
 using TMProOld;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -23,10 +24,20 @@ namespace SilksongPL
 
         private class Piece { public int[] Sdf; public int W, H; public float X, Top; }
 
-        public static void Install()
+        public static void Install(Harmony harmony)
         {
             SceneManager.sceneLoaded += (a, b) => AddMissing();
             AddMissing();
+            // Bez tej łatki polskie litery psują się dopiero po zmianie języka gry i wracają po jej ponownym uruchomieniu.
+            try { harmony.PatchAll(typeof(FontsReplaced)); }
+            catch (Exception e) { Log.Error("po zmianie języka gry polskie litery wrócą dopiero po jej ponownym uruchomieniu: " + e.Message); }
+        }
+
+        /// <summary>Przy każdej zmianie języka gra układa listy zapasowych czcionek od nowa, więc nasze litery trzeba dopisać jeszcze raz.</summary>
+        [HarmonyPatch(typeof(FontManager), nameof(FontManager.ChangedLanguage))]
+        private static class FontsReplaced
+        {
+            private static void Postfix() => AddMissing();
         }
 
         /// <summary>Uzupełnia każdy wczytany font, który ma polskie znaki diakrytyczne osobno, ale nie ma gotowych liter.</summary>
@@ -35,14 +46,14 @@ namespace SilksongPL
             FixMenuFont();
             foreach (var font in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
             {
-                if (added.ContainsKey(font) || !font.atlas || !font.material || font.characterDictionary == null) continue;
+                if (added.TryGetValue(font, out TMP_FontAsset ready)) { AddFallback(font, ready); continue; }
+                if (!font.atlas || !font.material || font.characterDictionary == null) continue;
                 var has = font.characterDictionary;
                 if (has.ContainsKey('ę') || new[] { Acute, Dot, Ogonek, 'é', 'É' }.Concat(Bases).Any(c => !has.ContainsKey(c))) continue;
                 try
                 {
                     added[font] = Build(font);
-                    if (font.fallbackFontAssets == null) font.fallbackFontAssets = new List<TMP_FontAsset>();
-                    font.fallbackFontAssets.Insert(0, added[font]);
+                    AddFallback(font, added[font]);
                     Log.Info("polskie litery dodane do fontu " + font.name);
                 }
                 catch (Exception e)
@@ -51,6 +62,13 @@ namespace SilksongPL
                     Log.Error("nie da się dodać polskich liter do fontu " + font.name + ": " + e);
                 }
             }
+        }
+
+        private static void AddFallback(TMP_FontAsset font, TMP_FontAsset letters)
+        {
+            if (!letters) return;
+            if (font.fallbackFontAssets == null) font.fallbackFontAssets = new List<TMP_FontAsset>();
+            if (!font.fallbackFontAssets.Contains(letters)) font.fallbackFontAssets.Insert(0, letters);
         }
 
         /// <summary>Menu używa Perpetui jako zwykłego fontu. Brakujące litery brał gruby zamiennik, a szeryfowy pasuje dużo lepiej.</summary>

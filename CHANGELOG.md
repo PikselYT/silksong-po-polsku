@@ -4,6 +4,7 @@
 
 * Zakładka Mody pokazuje listę modów, a ustawienia spolszczenia mają w niej własny ekran. Inne nasze mody dopiszą się do tej samej listy.
 * Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator wgrywa go razem ze spolszczeniem.
+* Polskie litery nie zmieniają kroju na grubszy po przełączeniu języka gry. Wcześniej pomagało dopiero ponowne uruchomienie.
 * Dotychczasowe ustawienia zostają.
 
 ## Poprawki tekstów po 2.1.4
@@ -12,6 +13,7 @@ Już w repozytorium, trafią do następnego wydania. `Aktualizuj.bat` pobiera je
 
 | Było | Jest | Dlaczego |
 |---|---|---|
+| „Grozoszpon” (kapitan piratów, boss dodatku) | „Szpon Grozy” | „Dreadclaw”. Zrost był dosłowną kalką i brzmiał sztucznie; dwa słowa brzmią jak prawdziwy przydomek kapitana. |
 | „zasłonięte robaki” (stałe określenie robaków z Cytadeli, 8 zdań: opiekunka, Hornet, Córka Kuźni, szwaczka, kowal szpil, opis zadania) | „zakapturzone robaki” | „veiled bugs”. Słowo „veiled” opisuje strój, nie opętanie, a jednostki z Cytadeli mają na głowach kaptury. Sama gra nazywa to nakrycie kapturem: „forced to cowl their face forever more”, „shackled and cowled”, „remain cowled”, i te miejsca mieliśmy już jako „kaptur”. Tak samo zrobiła oficjalna wersja portugalska („insetos encapuzados”); pozostałe mają welon, który po polsku kojarzy się ze ślubem. Kaptur zachowuje skojarzenie zakonne. |
 | „Pojmały mnie dziwne robaki o twarzach zasłoniętych welonami.” | „Pojmały mnie dziwne robaki w kapturach zasłaniających twarze.” | pierwszy opis tych samych robaków, spójnie z nowym określeniem |
 | „Zasłaniają się w służbie wiary, a może jako niewolnicy czegoś większego...” | „Zakrywają twarze w służbie wiary, a może jako niewolnicy czegoś większego...” | „They veil themselves in service to their faith, or perhaps as slaves to something greater”. Jedyne zdanie w grze, które wiąże zasłoniętą twarz ze służbą i zniewoleniem. „Zasłaniać się czymś” znaczy po polsku także „wymawiać się”. |
