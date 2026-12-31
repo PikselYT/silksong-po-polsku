@@ -7,7 +7,7 @@ Spolszczenie ma teraz wspólną zakładkę Mody z naszymi pozostałymi modami. D
 ### Zmiany w modzie
 
 * Zakładka Mody pokazuje listę modów, a ustawienia spolszczenia mają w niej własny ekran: **Mody > Silksong po polsku**. Inne nasze mody dopisują się do tej samej listy.
-* Lista modów pokazuje, które są włączone. Gdy spolszczenie jest wyłączone, jego pozostałe opcje są wyszarzone.
+* Wyłączone mody są na liście przygaszone. Gdy spolszczenie jest wyłączone, jego pozostałe opcje są wyszarzone.
 * Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator i `Aktualizuj.bat` wgrywają go razem ze spolszczeniem.
 * Polskie litery nie zmieniają kroju na grubszy po przełączeniu języka gry. Wcześniej pomagało dopiero ponowne uruchomienie.
 * Podpis „Dzwonny Gród” na dużej mapie łamie się na dwie linie i mieści w swojej krainie.
