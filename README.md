@@ -125,7 +125,7 @@ W paczce jest też skrypt `install.sh`. Wypakuj paczkę, otwórz terminal w jej 
 bash install.sh
 ```
 
-Skrypt znajduje grę w bibliotekach Steama, rozpoznaje jej wersję (linuksowa, macOS albo windowsowa uruchamiana przez Protona), pobiera pasujący BepInEx 5 z jego oficjalnego repozytorium, sprawdza sumę kontrolną i kopiuje spolszczenie. Na końcu wypisuje, co wpisać w opcjach uruchamiania gry w Steamie. Gdy nie znajdzie gry, podaj folder sam: `bash install.sh --game-dir "/ścieżka/do/gry"`. Odinstalowanie: `bash install.sh --uninstall`. Uwaga: jeśli BepInEx wgrał ten skrypt, usunie go razem z innymi modami, które w nim są.
+Skrypt znajduje grę w bibliotekach Steama, rozpoznaje jej wersję (linuksowa, macOS albo windowsowa uruchamiana przez Protona), pobiera pasujący BepInEx 5 z jego oficjalnego repozytorium, sprawdza sumę kontrolną i kopiuje spolszczenie. Na końcu wypisuje, co wpisać w opcjach uruchamiania gry w Steamie. Gdy nie znajdzie gry, podaj folder sam: `bash install.sh --game-dir "/ścieżka/do/gry"`. Odinstalowanie: `bash install.sh --uninstall`. BepInEx zostaje, jeśli używają go inne mody.
 
 Uczciwie o stanie: logika skryptu jest sprawdzona na Ubuntu na atrapie folderu gry, ale samej gry z modem nikt jeszcze nie uruchomił na Linuksie ani na macOS. Jeśli spróbujesz, daj znać w [zgłoszeniach](https://github.com/PikselYT/silksong-po-polsku/issues), czy zadziałało.
 

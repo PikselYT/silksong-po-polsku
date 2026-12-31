@@ -4,7 +4,7 @@
 #   ./install.sh                      znajduje grę i instaluje spolszczenie
 #   ./install.sh --game-dir "ŚCIEŻKA" instaluje we wskazanym folderze gry
 #   ./install.sh --dry-run            tylko pokazuje, co by zrobił
-#   ./install.sh --uninstall          usuwa spolszczenie (i BepInEx, jeśli sam go zainstalował)
+#   ./install.sh --uninstall          usuwa spolszczenie (i BepInEx, jeśli wgrał go nasz instalator, a innych modów nie ma)
 #
 # Co robi:
 #   1. znajduje folder gry (biblioteki Steama, GOG) albo bierze go z --game-dir
@@ -126,18 +126,23 @@ dest="$game_dir/BepInEx/plugins/SilksongPL"
 if [ "$uninstall" = 1 ]; then {
   if [ "$dry_run" = 1 ]; then echo "[próba] usunąłbym '$dest'"; exit 0; fi
   rm -rf "$dest"
+  rm -f "$game_dir/BepInEx/config/pikselyt.silksong.pl.cfg"
   echo "Spolszczenie usunięte."
   # ustawienia wspólnego menu znikają z ostatnim modem, który je niósł
   if [ -z "$(find "$game_dir/BepInEx/plugins" -name PikselytMenu.dll -print 2>/dev/null)" ]; then
     rm -f "$game_dir/BepInEx/config/pikselyt.silksong.menu.cfg"
   fi
-  if [ -f "$game_dir/$MARKER" ]; then
+  others="$(find "$game_dir/BepInEx/plugins" "$game_dir/BepInEx/patchers" -mindepth 1 -print 2>/dev/null | head -n 1 || true)"
+  ours="$(find "$game_dir/BepInEx" -maxdepth 1 -name '.installed_by_*' -print 2>/dev/null | head -n 1 || true)"
+  if [ -n "$others" ]; then
+    echo "BepInEx zostawiam, bo używają go inne mody."
+  elif [ -n "$ours" ]; then
     rm -rf "$game_dir/BepInEx"
     rm -f "$game_dir/winhttp.dll" "$game_dir/doorstop_config.ini" "$game_dir/.doorstop_version" \
           "$game_dir/changelog.txt" "$game_dir/run_bepinex.sh" "$game_dir/libdoorstop.so" "$game_dir/libdoorstop.dylib"
     echo "BepInEx usunięty. Usuń też wpis z opcji uruchamiania gry."
   else
-    echo "BepInEx zostawiam, bo nie instalował go ten skrypt."
+    echo "BepInEx zostawiam, bo nie wgrał go nasz instalator."
   fi
   exit 0
 }; fi

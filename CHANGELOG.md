@@ -10,6 +10,7 @@ Spolszczenie ma teraz wspólną zakładkę Mody z naszymi pozostałymi modami. D
 * Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator i `Aktualizuj.bat` wgrywają go razem ze spolszczeniem.
 * Polskie litery nie zmieniają kroju na grubszy po przełączeniu języka gry. Wcześniej pomagało dopiero ponowne uruchomienie.
 * Podpis „Dzwonny Gród” na dużej mapie łamie się na dwie linie i mieści w swojej krainie.
+* `install.sh --uninstall` (Linux, Steam Deck, macOS) nie usuwa już BepInEx, jeśli używają go inne mody. Wcześniej znikały razem z nim.
 * Dotychczasowe ustawienia zostają.
 
 ### Poprawki tekstów

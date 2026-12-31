@@ -105,8 +105,10 @@ if (-not $otherMenu -and (Test-Path $menuConfig)) { Remove-Item $menuConfig -For
 
 $plugins = Join-Path $bepInEx "plugins"
 $otherMods = (Test-Path $plugins) -and (Get-ChildItem $plugins -Force | Select-Object -First 1)
-if ((Test-Path (Join-Path $bepInEx ".installed_by_silksongpl")) -and -not $otherMods) {
-    $answer = if ($RemoveBepInEx) { "t" } else { Read-Host "BepInEx wgrał ten instalator, a innych modów nie ma. Usunąć go też? (t/N)" }
+# znacznik zostawia ten instalator (.installed_by_silksongpl) albo wspólny (.installed_by_pikselyt)
+$ours = (Test-Path $bepInEx) -and (Get-ChildItem $bepInEx -Force -Filter ".installed_by_*" | Select-Object -First 1)
+if ($ours -and -not $otherMods) {
+    $answer = if ($RemoveBepInEx) { "t" } else { Read-Host "BepInEx wgrał nasz instalator, a innych modów nie ma. Usunąć go też? (t/N)" }
     if ($answer -match '^[tTyY]') {
         foreach ($item in 'winhttp.dll', 'doorstop_config.ini', '.doorstop_version', 'changelog.txt', 'BepInEx') {
             $p = Join-Path $game $item
