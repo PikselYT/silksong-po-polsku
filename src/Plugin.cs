@@ -43,7 +43,7 @@ namespace SilksongPL
         {
             // Tagi mówią wspólnemu menu (PikselytMenu.dll), jak pokazać opcję. Zmiana z menu, klawisza albo kodu przychodzi przez SettingChanged.
             var on = Config.Bind("Spolszczenie", "Wlaczone", true, new ConfigDescription(
-                "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.", null, "nazwa=Spolszczenie", "zakladka=Mods|Mody",
+                "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.", null, "nazwa=Spolszczenie", "wlacznik", "zakladka=Mods|Mody",
                 "mod.en=Polish Translation", "nazwa.en=Polish Translation", "opis.en=The whole game and Sea of Sorrow in Polish. Requires the game set to English."));
             var names = Config.Bind("Spolszczenie", "OryginalneNazwy", false, new ConfigDescription(
                 "Miejsca, postacie i przedmioty, na przykład Skorupi Bór albo Shellwood.", null, "nazwa=Nazwy własne", "wartosci=Po polsku|Oryginalne",
