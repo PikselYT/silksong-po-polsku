@@ -25,6 +25,7 @@ namespace SilksongPL
             bool texts = Start("tłumaczenie", StartTexts);
             Start("polskie znaki w czcionkach", () => PolishFont.Install(harmony));
             Start("szybkie przełączanie", StartLiveSwitch);
+            Start("podpis na mapie", () => MapLabel.Install(harmony));
             if (texts) Log.Info("wczytano tekstów: " + PolishText.Count);
         }
 

@@ -5,6 +5,7 @@
 * Zakładka Mody pokazuje listę modów, a ustawienia spolszczenia mają w niej własny ekran. Inne nasze mody dopiszą się do tej samej listy.
 * Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator wgrywa go razem ze spolszczeniem.
 * Polskie litery nie zmieniają kroju na grubszy po przełączeniu języka gry. Wcześniej pomagało dopiero ponowne uruchomienie.
+* Podpis „Dzwonny Gród” na dużej mapie łamie się na dwie linie i mieści w swojej krainie.
 * Dotychczasowe ustawienia zostają.
 
 ## Poprawki tekstów po 2.1.4
