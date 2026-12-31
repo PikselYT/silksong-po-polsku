@@ -104,7 +104,8 @@ $otherMenu = Get-ChildItem (Join-Path $bepInEx "plugins") -Recurse -Filter "Piks
 if (-not $otherMenu -and (Test-Path $menuConfig)) { Remove-Item $menuConfig -Force }
 
 $plugins = Join-Path $bepInEx "plugins"
-$otherMods = (Test-Path $plugins) -and (Get-ChildItem $plugins -Force | Select-Object -First 1)
+# patchers to drugie miejsce, w którym BepInEx trzyma cudze mody
+$otherMods = $plugins, (Join-Path $bepInEx "patchers") | Where-Object { Test-Path -LiteralPath $_ } | Get-ChildItem -Force | Select-Object -First 1
 # znacznik zostawia ten instalator (.installed_by_silksongpl) albo wspólny (.installed_by_pikselyt)
 $ours = (Test-Path $bepInEx) -and (Get-ChildItem $bepInEx -Force -Filter ".installed_by_*" | Select-Object -First 1)
 if ($ours -and -not $otherMods) {
