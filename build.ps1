@@ -39,6 +39,12 @@ $csproj = Join-Path $root "src\SilksongPL.csproj"
 $version = ([xml](Get-Content $csproj)).Project.PropertyGroup.Version | Where-Object { $_ } | Select-Object -First 1
 dotnet build $csproj -c Release "-p:GameDir=$($GameDir.TrimEnd('\'))"
 if ($LASTEXITCODE -ne 0) { throw "dotnet build nie powiódł się" }
+# Wspólne menu naszych modów. Kod pochodzi z szablonu modów, tu jest jego kopia. Wersja jest w menu\menu.json.
+$menuVersion = ([System.IO.File]::ReadAllText((Join-Path $root "menu\menu.json")) | ConvertFrom-Json).wersja
+if (-not [System.IO.File]::ReadAllText((Join-Path $root "menu\MenuInfo.g.cs")).Contains("`"$menuVersion`"")) { throw "menu\MenuInfo.g.cs ma inną wersję niż menu\menu.json" }
+dotnet build (Join-Path $root "menu\Menu.csproj") -c Release "-p:GameDir=$($GameDir.TrimEnd('\'))" "-p:DataDir=$($GameDir.TrimEnd('\'))\Hollow Knight Silksong_Data" "-p:Version=$menuVersion" -p:MenuGra=silksong
+if ($LASTEXITCODE -ne 0) { throw "dotnet build menu nie powiódł się" }
+$menu = Join-Path $root "build\menu\PikselytMenu.dll"
 $plugin = Join-Path $root "dist\SilksongPL\SilksongPL.dll"
 $texts = Join-Path $root "spolszczenie.txt"
 
@@ -54,14 +60,14 @@ if (Test-Path $release) { Remove-Item $release -Recurse -Force }
 
 $easy = Join-Path $release "SilksongPL-$version"
 New-Item -ItemType Directory -Force $easy | Out-Null
-Copy-Item $plugin, $texts, $bepZip, "$root\LICENSE", "$root\THIRD-PARTY-NOTICES.md" $easy
+Copy-Item $plugin, $menu, $texts, $bepZip, "$root\LICENSE", "$root\THIRD-PARTY-NOTICES.md" $easy
 Copy-Item "$root\installer\*" $easy
 New-Zip $easy "$easy.zip"
 
 $light = Join-Path $release "SilksongPL-$version-sam-plugin"
 $pluginDir = Join-Path $light "BepInEx\plugins\SilksongPL"
 New-Item -ItemType Directory -Force $pluginDir | Out-Null
-Copy-Item $plugin, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1", "$root\installer\Odinstaluj.bat", "$root\installer\install.sh", "$root\installer\uninstall.ps1" $pluginDir
+Copy-Item $plugin, $menu, $texts, "$root\LICENSE", "$root\packaging\CZYTAJ-sam-plugin.txt", "$root\installer\Aktualizuj.bat", "$root\installer\update.ps1", "$root\installer\Odinstaluj.bat", "$root\installer\install.sh", "$root\installer\uninstall.ps1" $pluginDir
 New-Zip $light "$light.zip"
 
 # Instalator w jednym pliku: paczka z instalatorem wbudowana w mały program, który ją rozpakowuje i uruchamia install.ps1.

@@ -1,5 +1,11 @@
 # Zmiany
 
+## 2.2.0 (w przygotowaniu)
+
+* Zakładka Mody pokazuje listę modów, a ustawienia spolszczenia mają w niej własny ekran. Inne nasze mody dopiszą się do tej samej listy.
+* Zakładka jest teraz osobnym plikiem `PikselytMenu.dll`, wspólnym dla naszych modów. Instalator wgrywa go razem ze spolszczeniem.
+* Dotychczasowe ustawienia zostają.
+
 ## Poprawki tekstów po 2.1.4
 
 Już w repozytorium, trafią do następnego wydania. `Aktualizuj.bat` pobiera je od razu.

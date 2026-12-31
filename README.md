@@ -15,7 +15,7 @@
 * **Klawisz F3: polski i oryginał na zmianę.** W każdej chwili, także w środku rozmowy, jednym klawiszem zamieniasz polski tekst na oryginalny i z powrotem. Zmienia się kwestia na ekranie, kolejne kwestie tej rozmowy, podpowiedzi przycisków, tytuły obszarów, mapa i ekwipunek. Przydaje się, gdy chcesz zobaczyć, jak coś brzmi w oryginale, albo sprawdzić nazwę przed zajrzeniem do wiki.
 * **Nazwy własne po polsku albo oryginalne.** Wolisz Shellwood od Skorupiego Boru? Jeden przełącznik zostawia nazwy miejsc, postaci i przedmiotów po angielsku, a reszta zdania dalej jest po polsku.
 * **Polskie litery w foncie gry.** Font dialogów nie ma większości polskich liter. Mod składa je z części tego samego fontu, więc ą, ę czy ś wyglądają jak reszta tekstu.
-* **Ustawienia w menu gry.** Zakładka Mody w menu głównym i w opcjach, także z menu pauzy. Bez grzebania w plikach.
+* **Ustawienia w menu gry.** Zakładka Mody w menu głównym i w opcjach, także z menu pauzy. Bez grzebania w plikach. Jeśli zainstalujesz inne nasze mody, ich opcje będą w tej samej zakładce.
 * **Instalację i aktualizację jednym kliknięciem.** `Zainstaluj.bat` sam znajduje grę (Steam albo GOG), a `Aktualizuj.bat` pobiera nowe wydanie i na życzenie najświeższe poprawki tekstów.
 * **Odporność na aktualizacje gry.** Mod nie podmienia plików gry, więc po łatce gra dalej się uruchamia. Jego części (tłumaczenie, klawisz F3, zakładka Mody) startują osobno: gdy łatka zepsuje jedną, pozostałe działają. Nowe teksty z łatki zostają po angielsku, a mod wypisuje je do pliku `brakujace-teksty.txt`.
 * **Nietknięte pliki gry i zapisy.** Mod działa obok gry i odinstalowuje się jednym skryptem.
@@ -102,7 +102,7 @@ Zamknij grę i kliknij dwukrotnie `Odinstaluj.bat`. Jeśli BepInEx wgrał ten in
 
 ## Ustawienia
 
-W grze, w **Mody** w menu głównym albo w **Opcje > Mody** (działa też z menu pauzy). Przy wyłączonym spolszczeniu zakładka nazywa się *Mods*.
+W grze, w **Mody > Silksong po polsku** w menu głównym albo w **Opcje > Mody > Silksong po polsku** (działa też z menu pauzy). Przy wyłączonym spolszczeniu zakładka nazywa się *Mods*.
 
 <p align="center"><img src="docs/menu.png" alt="Zakładka Mody w opcjach gry" width="660"></p>
 
@@ -112,7 +112,7 @@ W grze, w **Mody** w menu głównym albo w **Opcje > Mody** (działa też z menu
 | **Nazwy własne** | *Po polsku*: Skorupi Bór, Dzwonna Bestia. *Oryginalne*: Shellwood, Bell Beast, a reszta zdania dalej po polsku |
 | **Szybkie przełączanie** | klawisz **F3** w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu |
 
-Zmiana w zakładce działa od następnego wyświetlonego tekstu, bez restartu gry. Klawisz F3 działa od razu: podmienia kwestię, która jest na ekranie, i wszystkie następne, więc łatwo porównać tłumaczenie z oryginałem. Inny klawisz ustawisz w pliku `BepInEx\config\pikselyt.silksong.pl.cfg` (pole `Klawisz`).
+Zmiana działa od razu, bez restartu gry. Klawisz F3 podmienia kwestię, która jest na ekranie, i wszystkie następne, więc łatwo porównać tłumaczenie z oryginałem. Inny klawisz ustawisz w pliku `BepInEx\config\pikselyt.silksong.pl.cfg` (pole `Klawisz`).
 
 ## Linux, Steam Deck i macOS (eksperymentalnie)
 

@@ -1,18 +1,20 @@
 using System;
 using System.IO;
 using BepInEx;
+using BepInEx.Configuration;
 using HarmonyLib;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace SilksongPL
 {
-    [BepInPlugin(Id, "Silksong po polsku", "2.1.4")]
+    [BepInPlugin(Id, "Silksong po polsku", "2.2.0")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Id = "pikselyt.silksong.pl";
 
         private readonly Harmony harmony = new Harmony(Id);
-        private UnityEngine.InputSystem.Key hotkey;
+        private bool liveSwitchWorks;
 
         /// <summary>
         /// Części moda startują osobno. Gdy aktualizacja gry zepsuje jedną (zwykle tę,
@@ -22,8 +24,7 @@ namespace SilksongPL
         {
             bool texts = Start("tłumaczenie", StartTexts);
             Start("polskie znaki w czcionkach", PolishFont.Install);
-            bool hotkeyWorks = Start("szybkie przełączanie", StartLiveSwitch);
-            Start("zakładka Mody", () => StartModsMenu(hotkeyWorks));
+            Start("szybkie przełączanie", StartLiveSwitch);
             if (texts) Log.Info("wczytano tekstów: " + PolishText.Count);
         }
 
@@ -39,12 +40,17 @@ namespace SilksongPL
 
         private void StartTexts()
         {
-            var on = Config.Bind("Spolszczenie", "Wlaczone", true, "Polskie teksty całej gry i dodatku Sea of Sorrow (gra musi być ustawiona na angielski).");
-            var names = Config.Bind("Spolszczenie", "OryginalneNazwy", false, "Nazwy własne (miejsca, postacie, przedmioty) zostają po angielsku, reszta tekstu jest po polsku.");
+            // Tagi mówią wspólnemu menu (PikselytMenu.dll), jak pokazać opcję. Zmiana z menu, klawisza albo kodu przychodzi przez SettingChanged.
+            var on = Config.Bind("Spolszczenie", "Wlaczone", true, new ConfigDescription(
+                "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.", null, "nazwa=Spolszczenie", "zakladka=Mods|Mody"));
+            var names = Config.Bind("Spolszczenie", "OryginalneNazwy", false, new ConfigDescription(
+                "Miejsca, postacie i przedmioty, na przykład Skorupi Bór albo Shellwood.", null, "nazwa=Nazwy własne", "wartosci=Po polsku|Oryginalne"));
             PolishText.Enabled = on.Value;
             PolishText.EnabledChanged = v => on.Value = v;
+            on.SettingChanged += (s, e) => { PolishText.Enabled = on.Value; RefreshShown(); };
             PolishText.OriginalNames = names.Value;
             PolishText.OriginalNamesChanged = v => names.Value = v;
+            names.SettingChanged += (s, e) => { PolishText.OriginalNames = names.Value; RefreshShown(); };
             string folder = Path.GetDirectoryName(typeof(Plugin).Assembly.Location);
             PolishText.Load(Path.Combine(folder, "spolszczenie.txt"));
             MissingTexts.File = Path.Combine(folder, "brakujace-teksty.txt");
@@ -53,30 +59,21 @@ namespace SilksongPL
 
         private void StartLiveSwitch()
         {
-            var hotkeyOn = Config.Bind("Spolszczenie", "PrzelaczanieKlawiszem", true, "Klawisz, który w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.");
-            hotkey = Config.Bind("Spolszczenie", "Klawisz", UnityEngine.InputSystem.Key.F3, "Klawisz szybkiego przełączania.").Value;
-            LiveSwitch.HotkeyEnabled = hotkeyOn.Value;
-            LiveSwitch.HotkeyEnabledChanged = v => hotkeyOn.Value = v;
+            Key hotkey = Config.Bind("Spolszczenie", "Klawisz", Key.F3, new ConfigDescription("Klawisz szybkiego przełączania.", null, "nazwa=Szybkie przełączanie")).Value;
             LiveSwitch.Hotkey = hotkey;
             LiveSwitch.Install(harmony);
+            liveSwitchWorks = true;
+            var hotkeyOn = Config.Bind("Spolszczenie", "PrzelaczanieKlawiszem", true, new ConfigDescription(
+                "Klawisz w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.", null, "nazwa=Szybkie przełączanie", "wartosci=Wyłączone|Klawisz " + hotkey));
+            LiveSwitch.HotkeyEnabled = hotkeyOn.Value;
+            hotkeyOn.SettingChanged += (s, e) => LiveSwitch.HotkeyEnabled = hotkeyOn.Value;
         }
 
-        private void StartModsMenu(bool hotkeyWorks)
+        /// <summary>Po zmianie ustawień napisy na ekranie od razu pokazują nowy stan.</summary>
+        private void RefreshShown()
         {
-            ModsMenu.AddOption("Spolszczenie", "Cała gra i dodatek Sea of Sorrow po polsku. Wymaga angielskiej wersji gry.",
-                new[] { "Wyłączone", "Włączone" }, () => PolishText.Enabled ? 1 : 0, i => PolishText.SetEnabled(i == 1));
-            ModsMenu.AddOption("Nazwy własne", "Miejsca, postacie i przedmioty, na przykład Skorupi Bór albo Shellwood.",
-                new[] { "Po polsku", "Oryginalne" }, () => PolishText.OriginalNames ? 1 : 0, i => PolishText.SetOriginalNames(i == 1));
-            ModsMenu.Title = () => PolishText.Enabled ? "Mody" : "Mods";
-            if (hotkeyWorks)
-            {
-                ModsMenu.AddOption("Szybkie przełączanie", "Klawisz w każdej chwili przełącza polski i oryginalny tekst, także w otwartym dialogu.",
-                    new[] { "Wyłączone", "Klawisz " + hotkey }, () => LiveSwitch.HotkeyEnabled ? 1 : 0, i => LiveSwitch.SetHotkeyEnabled(i == 1));
-                ModsMenu.Changed = LiveSwitch.RefreshShown;
-                LiveSwitch.Toggled = ModsMenu.Refresh;
-                LiveSwitch.OwnScreen = () => ModsMenu.Screen ? ModsMenu.Screen.transform : null;
-            }
-            ModsMenu.Install(harmony);
+            if (liveSwitchWorks) LiveSwitch.RefreshShown();
+            else if (GameManager.SilentInstance) GameManager.SilentInstance.RefreshLocalization();
         }
     }
 

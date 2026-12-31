@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Reflection;
 using HarmonyLib;
 using TeamCherry.Localization;
@@ -33,18 +34,7 @@ namespace SilksongPL
         private static List<DialogueBox.DialogueLine> shownLines;
 
         public static bool HotkeyEnabled = true;
-        public static Action<bool> HotkeyEnabledChanged;
         public static Key Hotkey = Key.F3;
-        /// <summary>Klawisz zmienił ustawienie: zakładka Mody musi pokazać nową wartość.</summary>
-        public static Action Toggled;
-        /// <summary>Ekran zakładki Mody: jego napisy odświeża sama zakładka.</summary>
-        public static Func<Transform> OwnScreen;
-
-        public static void SetHotkeyEnabled(bool on)
-        {
-            HotkeyEnabled = on;
-            HotkeyEnabledChanged?.Invoke(on);
-        }
 
         public static void Remember(string text, string sheet, string key)
         {
@@ -79,13 +69,8 @@ namespace SilksongPL
             if (HotkeyEnabled && keyboard != null && keyboard[Hotkey].wasPressedThisFrame) Toggle();
         }
 
-        /// <summary>Przełącza spolszczenie i od razu odświeża to, co jest na ekranie.</summary>
-        public static void Toggle()
-        {
-            PolishText.SetEnabled(!PolishText.Enabled);
-            Toggled?.Invoke();
-            RefreshShown();
-        }
+        /// <summary>Zmienia ustawienie, a jego zmiana odświeża napisy na ekranie i zakładkę Mody.</summary>
+        public static void Toggle() => PolishText.SetEnabled(!PolishText.Enabled);
 
         /// <summary>
         /// Po każdej zmianie ustawień (klawiszem albo w zakładce Mody) doprowadza napisy na ekranie do nowego stanu:
@@ -113,15 +98,16 @@ namespace SilksongPL
         private static int SwitchTexts(TMP_Text dialogue)
         {
             if (places == null) FindPlaces();
-            // wiersze zakładki Mody mają własne napisy, których nie wolno brać za teksty gry
-            Transform own = OwnScreen?.Invoke();
+            // ekrany zakładki Mody (PikselytMenu.dll) mają własne napisy, których nie wolno brać za teksty gry
+            Canvas canvas = UIManager.instance ? UIManager.instance.UICanvas : null;
+            Transform[] own = canvas ? canvas.transform.Cast<Transform>().Where(t => t.name.StartsWith("PikselytMenu", StringComparison.Ordinal)).ToArray() : new Transform[0];
             int switched = 0;
             foreach (TMP_Text t in FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 if (t != dialogue && InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
             foreach (TMPro.TMP_Text t in FindObjectsByType<TMPro.TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 if (InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
             foreach (UnityEngine.UI.Text t in FindObjectsByType<UnityEngine.UI.Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-                if (!(own && t.transform.IsChildOf(own)) && InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
+                if (!own.Any(t.transform.IsChildOf) && InOtherLanguage(t.text, out string text)) { t.text = text; switched++; }
             return switched;
         }
 

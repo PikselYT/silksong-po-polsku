@@ -121,7 +121,7 @@ $game = Find-GameDir
 if (-not $game) { $game = Select-GameDir }
 Write-Host "Folder gry: $game"
 
-foreach ($f in 'SilksongPL.dll', 'spolszczenie.txt') {
+foreach ($f in 'SilksongPL.dll', 'PikselytMenu.dll', 'spolszczenie.txt') {
     if (-not (Test-Path (Join-Path $Here $f))) { Fail "Obok instalatora brakuje pliku $f. Najpierw rozpakuj całe archiwum." }
 }
 $hasBepInEx = Test-Path (Join-Path $game "BepInEx\core\BepInEx.dll")
@@ -145,7 +145,7 @@ try {
         Set-Content -Path (Join-Path $game "BepInEx\.installed_by_silksongpl") -Value "BepInEx 5.4.23.6" -Encoding ASCII
     }
     New-Item -ItemType Directory -Force $dest | Out-Null
-    Copy-Item (Join-Path $Here "SilksongPL.dll"), (Join-Path $Here "spolszczenie.txt") $dest -Force
+    Copy-Item (Join-Path $Here "SilksongPL.dll"), (Join-Path $Here "PikselytMenu.dll"), (Join-Path $Here "spolszczenie.txt") $dest -Force
     # aktualizacja i odinstalowanie leżą obok moda, żeby były pod ręką także bez tej paczki (instalator .exe jej nie zostawia)
     foreach ($f in 'Aktualizuj.bat', 'update.ps1', 'Odinstaluj.bat', 'uninstall.ps1') { if (Test-Path (Join-Path $Here $f)) { Copy-Item (Join-Path $Here $f) $dest -Force } }
 } catch [System.UnauthorizedAccessException] {

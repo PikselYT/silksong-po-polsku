@@ -98,6 +98,10 @@ foreach ($p in (Join-Path $bepInEx "plugins\SilksongPL"), (Join-Path $bepInEx "c
     if (Test-Path $p) { Remove-Item $p -Recurse -Force }
 }
 Write-Host "Spolszczenie usunięte."
+# ustawienia wspólnego menu znikają z ostatnim modem, który je niósł
+$menuConfig = Join-Path $bepInEx "config\pikselyt.silksong.menu.cfg"
+$otherMenu = Get-ChildItem (Join-Path $bepInEx "plugins") -Recurse -Filter "PikselytMenu.dll" -ErrorAction SilentlyContinue | Select-Object -First 1
+if (-not $otherMenu -and (Test-Path $menuConfig)) { Remove-Item $menuConfig -Force }
 
 $plugins = Join-Path $bepInEx "plugins"
 $otherMods = (Test-Path $plugins) -and (Get-ChildItem $plugins -Force | Select-Object -First 1)

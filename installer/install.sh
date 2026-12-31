@@ -127,6 +127,10 @@ if [ "$uninstall" = 1 ]; then {
   if [ "$dry_run" = 1 ]; then echo "[próba] usunąłbym '$dest'"; exit 0; fi
   rm -rf "$dest"
   echo "Spolszczenie usunięte."
+  # ustawienia wspólnego menu znikają z ostatnim modem, który je niósł
+  if [ -z "$(find "$game_dir/BepInEx/plugins" -name PikselytMenu.dll -print 2>/dev/null)" ]; then
+    rm -f "$game_dir/BepInEx/config/pikselyt.silksong.menu.cfg"
+  fi
   if [ -f "$game_dir/$MARKER" ]; then
     rm -rf "$game_dir/BepInEx"
     rm -f "$game_dir/winhttp.dll" "$game_dir/doorstop_config.ini" "$game_dir/.doorstop_version" \
@@ -138,7 +142,7 @@ if [ "$uninstall" = 1 ]; then {
   exit 0
 }; fi
 
-for f in SilksongPL.dll spolszczenie.txt; do
+for f in SilksongPL.dll PikselytMenu.dll spolszczenie.txt; do
   [ -f "$here/$f" ] || fail "Obok skryptu brakuje pliku $f. Najpierw rozpakuj całe archiwum."
 done
 
@@ -186,7 +190,7 @@ else
 fi
 
 mkdir -p "$dest"
-cp "$here/SilksongPL.dll" "$here/spolszczenie.txt" "$dest/"
+cp "$here/SilksongPL.dll" "$here/PikselytMenu.dll" "$here/spolszczenie.txt" "$dest/"
 for f in install.sh; do [ -f "$here/$f" ] && cp "$here/$f" "$dest/"; done
 chmod +x "$dest/install.sh" 2>/dev/null || true
 
